@@ -93,6 +93,7 @@ https://de.indeed.com/viewjob?jk=fa2838bc8c407c19
 https://de.indeed.com/viewjob?jk=fa392a5969af59b6
 https://de.indeed.com/viewjob?jk=fc8a68a27e48422b
 https://de.indeed.com/viewjob?jk=fd1f745fe74a76ce
+https://de.indeed.com/viewjob?jk=fe4c555d2d291915
 https://de.indeed.com/viewjob?jk=fec5bcbc5178218f
 https://de.indeed.com/viewjob?jk=fecddb59e8fec288
 https://de.indeed.com/viewjob?jk=fef21c44b5d8616c
@@ -487,6 +488,7 @@ https://nl.indeed.com/viewjob?jk=7c69c836c504aad4
 https://nl.indeed.com/viewjob?jk=7e5ea4daca62948f
 https://nl.indeed.com/viewjob?jk=8071f9a32f12436b
 https://nl.indeed.com/viewjob?jk=892388385f6532e0
+https://nl.indeed.com/viewjob?jk=8ef6b256809243ce
 https://nl.indeed.com/viewjob?jk=9171c0e941a7008f
 https://nl.indeed.com/viewjob?jk=95c2f1c898dfcae8
 https://nl.indeed.com/viewjob?jk=9666b13210eec6a9
@@ -549,6 +551,7 @@ https://www.naukri.com/job-listings-business-analyst-banking-domain-pwc-india-mu
 https://www.naukri.com/job-listings-business-analyst-banking-hexaware-technologies-bengaluru-9-to-12-years-271126015618
 https://www.naukri.com/job-listings-business-analyst-bdo-india-mumbai-all-areas-1-to-5-years-180926012041
 https://www.naukri.com/job-listings-business-analyst-blackbuck-bengaluru-1-to-4-years-251126036613
+https://www.naukri.com/job-listings-business-analyst-bonzer-business-solutions-bbs-delhi-ncr-mumbai-all-areas-0-to-1-years-291126003777
 https://www.naukri.com/job-listings-business-analyst-bridge-global-kochi-5-to-8-years-011026013488
 https://www.naukri.com/job-listings-business-analyst-calypso-it-mumbai-kiya-ai-mumbai-all-areas-8-to-12-years-271126036893
 https://www.naukri.com/job-listings-business-analyst-capital-markets-securities-lending-anlage-infotech-bengaluru-mumbai-all-areas-8-to-12-years-251126033194
