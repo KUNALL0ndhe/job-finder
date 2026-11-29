@@ -252,6 +252,7 @@ https://in.indeed.com/viewjob?jk=4b9298491698997f
 https://in.indeed.com/viewjob?jk=4b972822df1aeaee
 https://in.indeed.com/viewjob?jk=4ba77557c9aea042
 https://in.indeed.com/viewjob?jk=4bd6e14113b8dc98
+https://in.indeed.com/viewjob?jk=4c52ce7949969370
 https://in.indeed.com/viewjob?jk=4c7873b2cc7f0736
 https://in.indeed.com/viewjob?jk=4ce6332d4445f0b6
 https://in.indeed.com/viewjob?jk=4cff5d5cc93fbcd9
@@ -682,6 +683,7 @@ https://www.naukri.com/job-listings-business-finance-senior-analyst-deutsche-ban
 https://www.naukri.com/job-listings-business-operations-analyst-konnectark-hyderabad-4-to-9-years-271126040131
 https://www.naukri.com/job-listings-business-system-analyst-sql-iris-software-chennai-delhi-ncr-6-to-8-years-301026017303
 https://www.naukri.com/job-listings-buyer-analyst-procurement-operations-order-management-quess-it-solutions-pune-2-to-6-years-021126024703
+https://www.naukri.com/job-listings-buyside-equity-research-analyst-intellectual-capital-hr-consulting-delhi-ncr-mumbai-all-areas-3-to-8-years-291126004314
 https://www.naukri.com/job-listings-campaign-management-sr-analyst-accenture-solutions-pvt-ltd-mumbai-4-to-9-years-261126938997
 https://www.naukri.com/job-listings-capital-markets-operations-analyst-accenture-solutions-pvt-ltd-bengaluru-3-to-5-years-251126920890
 https://www.naukri.com/job-listings-capital-markets-operations-sr-analyst-accenture-solutions-pvt-ltd-bengaluru-5-to-8-years-251126921188
@@ -694,6 +696,7 @@ https://www.naukri.com/job-listings-corporate-action-associate-bangalore-kiya-ai
 https://www.naukri.com/job-listings-corporate-action-associate-chennai-kiya-ai-chennai-1-to-3-years-271026026443
 https://www.naukri.com/job-listings-corporate-treasury-operations-ct-settlements-analyst-goldman-sachs-bengaluru-2-to-5-years-201126504477
 https://www.naukri.com/job-listings-cpq-senior-analyst-acs-song-accenture-solutions-pvt-ltd-hyderabad-3-to-5-years-271126918354
+https://www.naukri.com/job-listings-credit-analyst-intellectual-capital-hr-consulting-mumbai-all-areas-3-to-6-years-111126017442
 https://www.naukri.com/job-listings-credit-analyst-intellectual-capital-hr-consulting-mumbai-all-areas-5-to-10-years-261126012342
 https://www.naukri.com/job-listings-credit-analyst-project-finance-infra-finance-1-years-pune-hybrid-crescendo-global-leadership-hiring-india-pune-1-to-4-years-281126009668
 https://www.naukri.com/job-listings-d365-finance-operations-test-analyst-prisam-infotech-hyderabad-chennai-7-to-12-years-261126020056
@@ -705,7 +708,10 @@ https://www.naukri.com/job-listings-delivery-operations-senior-analyst-accenture
 https://www.naukri.com/job-listings-e2e-perfect-store-sr-analyst-temporary-pepsico-global-business-services-india-llp-hyderabad-gurugram-5-to-10-years-261126931670
 https://www.naukri.com/job-listings-equity-advisor-dealer-cross-sales-mutual-funds-insurance-avani-consulting-kolkata-delhi-ncr-mumbai-all-areas-2-to-6-years-261126041084
 https://www.naukri.com/job-listings-equity-research-analyst-buy-side-ventura-securities-thane-2-to-5-years-271126051400
+https://www.naukri.com/job-listings-equity-research-analyst-capital-goods-intellectual-capital-hr-consulting-mumbai-all-areas-5-to-10-years-291126004338
 https://www.naukri.com/job-listings-equity-research-analyst-crisil-mumbai-chennai-2-to-6-years-271126037396
+https://www.naukri.com/job-listings-equity-research-analyst-pharma-intellectual-capital-hr-consulting-mumbai-all-areas-4-to-7-years-291126004352
+https://www.naukri.com/job-listings-equity-research-analyst-reit-invit-intellectual-capital-hr-consulting-mumbai-all-areas-5-to-10-years-291126004347
 https://www.naukri.com/job-listings-equity-research-analyst-systematix-shares-stocks-mumbai-3-to-8-years-271126048718
 https://www.naukri.com/job-listings-esg-analyst-gist-advisory-pvt-ltd-mumbai-0-to-1-years-251126504530
 https://www.naukri.com/job-listings-esg-analyst-gist-advisory-pvt-ltd-noida-0-to-1-years-261126506128
@@ -749,6 +755,7 @@ https://www.naukri.com/job-listings-fund-accounting-lead-associate-vice-presiden
 https://www.naukri.com/job-listings-fund-accounting-manager-senior-manager-black-and-white-business-solutions-bengaluru-8-to-10-years-251126011572
 https://www.naukri.com/job-listings-fund-analyst-accountant-aif-leading-nbfc-hindco-recruitment-consultants-gurugram-2-to-7-years-271126947394
 https://www.naukri.com/job-listings-fund-manager-aif-fatakpay-digital-mumbai-10-to-12-years-271126013515
+https://www.naukri.com/job-listings-fund-manager-intellectual-capital-hr-consulting-delhi-ncr-1-to-3-years-291126004329
 https://www.naukri.com/job-listings-fund-raising-manager-hindco-recruitment-consultants-bengaluru-5-to-10-years-271126955621
 https://www.naukri.com/job-listings-fund-raising-manager-hindco-recruitment-consultants-gurugram-5-to-10-years-271126947062
 https://www.naukri.com/job-listings-fund-raising-manager-hindco-recruitment-consultants-mumbai-5-to-10-years-271126954850
@@ -758,6 +765,7 @@ https://www.naukri.com/job-listings-gbs-financial-planning-analyst-fp-a-sgs-indi
 https://www.naukri.com/job-listings-general-ledger-accounting-analyst-i-ecolab-global-services-private-limited-pune-1-to-4-years-261126942350
 https://www.naukri.com/job-listings-genome-analyst-lifecell-chennai-0-to-5-years-050626005086
 https://www.naukri.com/job-listings-global-banking-markets-ops-liquidity-trade-management-analyst-goldman-sachs-hyderabad-2-to-5-years-171126504791
+https://www.naukri.com/job-listings-head-of-equity-research-intellectual-capital-hr-consulting-mumbai-all-areas-10-to-16-years-171126034979
 https://www.naukri.com/job-listings-hedge-fund-account-analyst-edrushti-it-services-hyderabad-3-to-8-years-271126044953
 https://www.naukri.com/job-listings-hiring-analyst-for-kyc-aml-trigger-education-services-new-delhi-gurugram-delhi-ncr-0-to-0-years-230426010631
 https://www.naukri.com/job-listings-hiring-analyst-for-kyc-aml-trigger-education-services-noida-gurugram-0-to-0-years-200826030185
@@ -773,6 +781,7 @@ https://www.naukri.com/job-listings-inside-sales-sr-analyst-accenture-solutions-
 https://www.naukri.com/job-listings-internal-auditor-analyst-senior-analyst-manager-f2f-interview-symphoni-hr-navi-mumbai-5-to-10-years-271126011172
 https://www.naukri.com/job-listings-international-voice-senior-analyst-nlb-services-noida-0-to-5-years-080926015935
 https://www.naukri.com/job-listings-international-voice-sr-analyst-nlb-services-noida-1-to-6-years-231126007800
+https://www.naukri.com/job-listings-investment-banking-analyst-intellectual-capital-hr-consulting-mumbai-all-areas-5-to-10-years-181126000033
 https://www.naukri.com/job-listings-investment-banking-analyst-trigger-education-services-nashik-pune-mumbai-all-areas-0-to-1-years-261126045070
 https://www.naukri.com/job-listings-investment-banking-analyst-trigger-education-services-new-delhi-gurugram-0-to-1-years-200826030400
 https://www.naukri.com/job-listings-investor-reporting-analyst-cognizant-hyderabad-chennai-bengaluru-2-to-7-years-061026030970
@@ -785,6 +794,9 @@ https://www.naukri.com/job-listings-lead-analyst-principal-analyst-associate-dir
 https://www.naukri.com/job-listings-lead-business-analyst-capital-markets-epam-systems-hyderabad-pune-bengaluru-8-to-12-years-061126026009
 https://www.naukri.com/job-listings-lead-business-analyst-capital-markets-initiatives-epam-systems-hyderabad-pune-bengaluru-8-to-12-years-061126026010
 https://www.naukri.com/job-listings-lead-business-analyst-corporate-actions-epam-systems-pune-8-to-12-years-061126026003
+https://www.naukri.com/job-listings-lead-equity-research-analyst-consumer-sector-intellectual-capital-hr-consulting-mumbai-all-areas-10-to-17-years-291126004507
+https://www.naukri.com/job-listings-lead-equity-research-analyst-healthcare-intellectual-capital-hr-consulting-mumbai-all-areas-8-to-13-years-291126004453
+https://www.naukri.com/job-listings-lead-equity-research-analyst-intellectual-capital-hr-consulting-mumbai-all-areas-10-to-16-years-181126000080
 https://www.naukri.com/job-listings-lead-risk-catastrophe-analyst-crescendo-global-leadership-hiring-india-gurugram-8-to-12-years-261126011958
 https://www.naukri.com/job-listings-lead-senior-business-analyst-capital-markets-epam-systems-hyderabad-pune-bengaluru-8-to-12-years-161026027429
 https://www.naukri.com/job-listings-lead-senior-business-analyst-corporate-actions-epam-systems-pune-8-to-12-years-161026027448
@@ -820,6 +832,7 @@ https://www.naukri.com/job-listings-portfolio-expert-mutual-funds-pms-aif-quickt
 https://www.naukri.com/job-listings-portfolio-expert-mutual-funds-pms-aif-quickturtle-new-delhi-7-to-10-years-271126943662
 https://www.naukri.com/job-listings-pricing-analyst-ii-conduent-business-services-india-llp-bengaluru-5-to-10-years-271126924134
 https://www.naukri.com/job-listings-pricing-analyst-ii-conduent-business-services-india-llp-bengaluru-5-to-10-years-271126927099
+https://www.naukri.com/job-listings-private-equity-fund-accounting-avp-apex-group-pune-gurugram-bengaluru-8-to-13-years-291126004320
 https://www.naukri.com/job-listings-procurement-practice-senior-analyst-accenture-solutions-pvt-ltd-gurugram-5-to-8-years-261126929903
 https://www.naukri.com/job-listings-procurement-practice-senior-analyst-accenture-solutions-pvt-ltd-gurugram-5-to-8-years-271126917714
 https://www.naukri.com/job-listings-product-closing-manager-mutual-funds-aif-and-pms-analah-capital-mumbai-3-to-8-years-271126052961
@@ -961,6 +974,7 @@ https://www.naukri.com/job-listings-urgent-hiring-sr-business-analyst-capital-ma
 https://www.naukri.com/job-listings-valuation-analyst-jobaaj-com-pune-gurugram-mumbai-all-areas-0-to-2-years-271126015603
 https://www.naukri.com/job-listings-vapt-red-teaming-analyst-nokia-solutions-and-networks-india-p-ltd-gurugram-5-to-8-years-261126913243
 https://www.naukri.com/job-listings-venture-analyst-bolstart-pune-1-to-2-years-271126919882
+https://www.naukri.com/job-listings-virtual-drive-for-private-equity-fund-accounting-avp-apex-group-gurugram-8-to-13-years-291126004202
 https://www.naukri.com/job-listings-wealth-advisor-mutual-fund-advisor-equentis-wealth-advisory-mumbai-all-areas-1-to-6-years-251126026792
 https://www.naukri.com/job-listings-wealth-advisor-mutual-fund-advisor-equentis-wealth-advisory-mumbai-all-areas-1-to-6-years-281026009331
 https://www.naukri.com/job-listings-wfm-real-time-analyst-i-teleperformance-global-business-private-limited-gurugram-0-to-5-years-281026925052
