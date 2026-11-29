@@ -308,6 +308,7 @@ https://in.indeed.com/viewjob?jk=8d1fba4f4fb157d5
 https://in.indeed.com/viewjob?jk=8d9e8a5cbe03b70d
 https://in.indeed.com/viewjob?jk=8e30e41f338b568f
 https://in.indeed.com/viewjob?jk=90bd8ed916065b7a
+https://in.indeed.com/viewjob?jk=91810b5bfb668dae
 https://in.indeed.com/viewjob?jk=9285a7dad509c9a0
 https://in.indeed.com/viewjob?jk=935407e5abe6bf29
 https://in.indeed.com/viewjob?jk=94414854d9fd0bf7
@@ -635,6 +636,7 @@ https://www.naukri.com/job-listings-director-senior-product-manager-artificial-i
 https://www.naukri.com/job-listings-director-senior-product-manager-artificial-intelligence-b2b-saas-l-consultbae-gurugram-6-to-10-years-261026916584
 https://www.naukri.com/job-listings-director-senior-product-manager-artificial-intelligence-b2b-saas-l-consultbae-mumbai-all-areas-6-to-10-years-261026916561
 https://www.naukri.com/job-listings-domain-consultant-business-analyst-functional-consultant-part-time-datagaps-hyderabad-6-to-11-years-251126028287
+https://www.naukri.com/job-listings-erp-pre-sales-business-analyst-oracle-netsuite-erp-metafygx-technologies-coimbatore-2-to-5-years-291126002669
 https://www.naukri.com/job-listings-expert-senior-business-analyst-ciklum-pune-chennai-bengaluru-5-to-10-years-301026015827
 https://www.naukri.com/job-listings-functional-product-analyst-aa-thakral-one-solutions-pvt-ltd-bengaluru-1-to-3-years-271126911778
 https://www.naukri.com/job-listings-genesys-product-owner-horizontal-integration-bengaluru-8-to-13-years-271126021010
@@ -643,7 +645,9 @@ https://www.naukri.com/job-listings-group-product-manager-gynecology-segment-sar
 https://www.naukri.com/job-listings-group-product-manager-medopharm-chennai-5-to-10-years-170626021308
 https://www.naukri.com/job-listings-group-product-manager-pharma-mnc-hindco-recruitment-consultants-bengaluru-5-to-10-years-271126955582
 https://www.naukri.com/job-listings-group-product-manager-pharma-mnc-hindco-recruitment-consultants-gurugram-5-to-10-years-271126947357
+https://www.naukri.com/job-listings-group-product-manager-pharma-mnc-hindco-recruitment-consultants-mumbai-5-to-10-years-271126955019
 https://www.naukri.com/job-listings-guidewire-business-analyst-p-c-4-years-gurugram-hybrid-crescendo-global-leadership-hiring-india-gurugram-4-to-8-years-261126045067
+https://www.naukri.com/job-listings-hcl-tech-product-owner-hcltech-noida-7-to-12-years-291126002897
 https://www.naukri.com/job-listings-hiring-business-analyst-need-candidates-from-service-based-company-technorucs-chennai-4-to-6-years-010726008698
 https://www.naukri.com/job-listings-hiring-for-product-manager-trading-platforms-stock-broking-only-mastertrust-new-delhi-1-to-3-years-231026030459
 https://www.naukri.com/job-listings-hiring-lead-business-analyst-bangalore-location-photon-bengaluru-8-to-13-years-271126039876
