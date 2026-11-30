@@ -465,6 +465,7 @@ https://in.indeed.com/viewjob?jk=f2502d2e12e2696f
 https://in.indeed.com/viewjob?jk=f3573bff52671684
 https://in.indeed.com/viewjob?jk=f5b1916034fedbe2
 https://in.indeed.com/viewjob?jk=f5c2a5575bd7740b
+https://in.indeed.com/viewjob?jk=f91ffd69985df56b
 https://in.indeed.com/viewjob?jk=f9d01c05487ad367
 https://in.indeed.com/viewjob?jk=fa7ca544801a991d
 https://in.indeed.com/viewjob?jk=facb3d4614f7a548
@@ -582,6 +583,7 @@ https://www.naukri.com/job-listings-business-analyst-data-governance-gurgaon-mor
 https://www.naukri.com/job-listings-business-analyst-data-management-healthcare-domain-forward-eye-technologies-pune-1-to-3-years-271126919226
 https://www.naukri.com/job-listings-business-analyst-databricks-analytics-ai-useready-chennai-bengaluru-delhi-ncr-8-to-10-years-271126014600
 https://www.naukri.com/job-listings-business-analyst-ecolab-global-services-pune-2-to-5-years-141026029620
+https://www.naukri.com/job-listings-business-analyst-emr-ehr-bridge-global-kochi-5-to-10-years-301126002001
 https://www.naukri.com/job-listings-business-analyst-executive-assistant-golden-opportunities-pvt-ltd-mumbai-andheri-2-to-5-years-281026916238
 https://www.naukri.com/job-listings-business-analyst-financial-products-mumbai-powai-hcltech-mumbai-pune-8-to-13-years-261126001661
 https://www.naukri.com/job-listings-business-analyst-for-econometrics-modelling-dev-solutions-gurugram-3-to-5-years-241126028351
@@ -675,6 +677,7 @@ https://www.naukri.com/job-listings-it-data-product-analyst-p2p-infosys-hyderaba
 https://www.naukri.com/job-listings-it-project-coordinator-female-business-analyst-it-bd-it-presales-aks-websoft-consulting-noida-new-delhi-delhi-ncr-0-to-1-years-180726010032
 https://www.naukri.com/job-listings-junior-product-manager-infoblox-bengaluru-1-to-3-years-121126021979
 https://www.naukri.com/job-listings-junior-product-manager-r-k-gems-surat-7-to-10-years-241126015444
+https://www.naukri.com/job-listings-junior-scrum-master-product-manager-nutanxt-technologies-pune-2-to-4-years-301126001948
 https://www.naukri.com/job-listings-lead-business-analyst-asset-management-data-reporting-epam-systems-chennai-coimbatore-jaipur-8-to-12-years-061126026022
 https://www.naukri.com/job-listings-lead-business-analyst-capital-markets-epam-systems-hyderabad-pune-bengaluru-8-to-12-years-061126026009
 https://www.naukri.com/job-listings-lead-business-analyst-capital-markets-initiatives-epam-systems-hyderabad-pune-bengaluru-8-to-12-years-061126026010

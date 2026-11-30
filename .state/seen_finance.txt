@@ -288,6 +288,7 @@ https://in.indeed.com/viewjob?jk=5fed1003b54253d0
 https://in.indeed.com/viewjob?jk=62b87b7769cacefa
 https://in.indeed.com/viewjob?jk=63d1ef3081423daa
 https://in.indeed.com/viewjob?jk=642d98e4858edcd1
+https://in.indeed.com/viewjob?jk=644d567cc79db168
 https://in.indeed.com/viewjob?jk=6463c4f7684f2ddf
 https://in.indeed.com/viewjob?jk=64799358b3c767bf
 https://in.indeed.com/viewjob?jk=64aa300249dc4d6e
@@ -752,6 +753,7 @@ https://www.naukri.com/job-listings-financial-planning-and-analyst-crisil-pune-c
 https://www.naukri.com/job-listings-flm-lrr-analyst-barclays-shared-services-chennai-0-to-8-years-271126503923
 https://www.naukri.com/job-listings-fp-a-analyst-anand-chemiceutics-pune-2-to-5-years-251126022236
 https://www.naukri.com/job-listings-fp-a-analyst-careernet-hyderabad-8-to-10-years-271126011688
+https://www.naukri.com/job-listings-fpa-analyst-careernet-hyderabad-8-to-12-years-301126002271
 https://www.naukri.com/job-listings-fraud-analyst-fraud-recovery-investment-banking-bfsi-bpo-csr-rivera-manpower-services-bengaluru-1-to-6-years-251126034154
 https://www.naukri.com/job-listings-fund-accountant-leading-nbfc-hindco-recruitment-consultants-gurugram-2-to-7-years-271126947407
 https://www.naukri.com/job-listings-fund-accountant-leading-nbfc-hindco-recruitment-consultants-mumbai-2-to-7-years-271126955059
@@ -844,6 +846,7 @@ https://www.naukri.com/job-listings-procurement-practice-senior-analyst-accentur
 https://www.naukri.com/job-listings-product-closing-manager-mutual-funds-aif-and-pms-analah-capital-mumbai-3-to-8-years-271126052961
 https://www.naukri.com/job-listings-product-pricing-analyst-te-connectivity-india-private-limited-bengaluru-0-to-2-years-281026917957
 https://www.naukri.com/job-listings-project-control-analyst-tekskills-hyderabad-chennai-bengaluru-4-to-9-years-251126024642
+https://www.naukri.com/job-listings-project-finance-analyst-assistant-manager-chennai-toshiba-jsw-power-systems-chennai-4-to-8-years-181126007309
 https://www.naukri.com/job-listings-project-finance-analyst-cp-o-hitachi-energy-india-limited-bengaluru-2-to-5-years-261126913499
 https://www.naukri.com/job-listings-project-management-business-analyst-kiya-ai-mumbai-all-areas-5-to-8-years-261126036598
 https://www.naukri.com/job-listings-quality-analyst-collections-recovery-fintech-cloud-noida-1-to-2-years-261126032553
@@ -896,6 +899,7 @@ https://www.naukri.com/job-listings-senior-analyst-eclerx-mumbai-all-areas-2-to-
 https://www.naukri.com/job-listings-senior-analyst-enterprise-incident-management-invesco-hyderabad-pvt-ltd-hyderabad-3-to-5-years-261126939739
 https://www.naukri.com/job-listings-senior-analyst-environmental-testing-air-stack-sludge-atmy-analytical-labs-private-limited-greater-noida-3-to-8-years-281126013479
 https://www.naukri.com/job-listings-senior-analyst-finance-bi-data-analytics-gxo-logistics-mumbai-all-areas-5-to-8-years-171126026349
+https://www.naukri.com/job-listings-senior-analyst-financial-planning-and-analysis-xpo-india-shared-services-pune-7-to-10-years-301126002296
 https://www.naukri.com/job-listings-senior-analyst-financial-services-hindco-recruitment-consultants-bengaluru-2-to-7-years-271126955717
 https://www.naukri.com/job-listings-senior-analyst-financial-services-hindco-recruitment-consultants-gurugram-2-to-7-years-271126946036
 https://www.naukri.com/job-listings-senior-analyst-fp-a-invesco-hyderabad-pvt-ltd-hyderabad-3-to-5-years-261126939734
