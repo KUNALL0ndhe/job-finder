@@ -4,6 +4,7 @@ https://de.indeed.com/viewjob?jk=0da3d3bef177dd88
 https://de.indeed.com/viewjob?jk=0e7423b89d2c51f0
 https://de.indeed.com/viewjob?jk=0f127b2204c5c898
 https://de.indeed.com/viewjob?jk=164148ce830e5674
+https://de.indeed.com/viewjob?jk=1c1ed90fdd7e30da
 https://de.indeed.com/viewjob?jk=1ca04898c037f31c
 https://de.indeed.com/viewjob?jk=1d0d510ad21fa7d6
 https://de.indeed.com/viewjob?jk=1fdd0c4310c11f98
@@ -12,6 +13,7 @@ https://de.indeed.com/viewjob?jk=330d97c8a9b662ef
 https://de.indeed.com/viewjob?jk=33eb755f52005318
 https://de.indeed.com/viewjob?jk=37090aa4b60a6fdd
 https://de.indeed.com/viewjob?jk=3776c997e62ff458
+https://de.indeed.com/viewjob?jk=395a7834993f68b6
 https://de.indeed.com/viewjob?jk=39ca90042eed1774
 https://de.indeed.com/viewjob?jk=3a2811774f7c4125
 https://de.indeed.com/viewjob?jk=3aee70bb9d64e75f
@@ -74,6 +76,7 @@ https://de.indeed.com/viewjob?jk=b55973ddc0f4ec8b
 https://de.indeed.com/viewjob?jk=b7f13a344ada08b4
 https://de.indeed.com/viewjob?jk=ba176e68d9d8c26b
 https://de.indeed.com/viewjob?jk=ba2547fefbefb9b7
+https://de.indeed.com/viewjob?jk=bd67f08a6430170d
 https://de.indeed.com/viewjob?jk=be6c2a2a5f6364cc
 https://de.indeed.com/viewjob?jk=bf1d8486f0e99447
 https://de.indeed.com/viewjob?jk=c21f277a73e20804
@@ -117,6 +120,7 @@ https://ie.indeed.com/viewjob?jk=5343eeef2dcb47af
 https://ie.indeed.com/viewjob?jk=576fd815251c75c4
 https://ie.indeed.com/viewjob?jk=58116783d8261079
 https://ie.indeed.com/viewjob?jk=5a04ec1394f06f20
+https://ie.indeed.com/viewjob?jk=5f2bb9658f250090
 https://ie.indeed.com/viewjob?jk=6100620079caaece
 https://ie.indeed.com/viewjob?jk=66697dc515c7459c
 https://ie.indeed.com/viewjob?jk=6f47648301124e39
@@ -136,6 +140,7 @@ https://in.indeed.com/viewjob?jk=014500880ac3378d
 https://in.indeed.com/viewjob?jk=014ba7c244e8c581
 https://in.indeed.com/viewjob?jk=01a962dda145a8b6
 https://in.indeed.com/viewjob?jk=01db0b1f8adf5e68
+https://in.indeed.com/viewjob?jk=02a21fa6111b5ac7
 https://in.indeed.com/viewjob?jk=02f8ca55f78675ba
 https://in.indeed.com/viewjob?jk=0392e8d9a0edfd69
 https://in.indeed.com/viewjob?jk=058a10069f80692a
@@ -144,6 +149,7 @@ https://in.indeed.com/viewjob?jk=075d023bac06e5f5
 https://in.indeed.com/viewjob?jk=076e2c9ec9ab0fc9
 https://in.indeed.com/viewjob?jk=07b0a7855b976823
 https://in.indeed.com/viewjob?jk=08424ce690729ede
+https://in.indeed.com/viewjob?jk=089b60161803f40a
 https://in.indeed.com/viewjob?jk=091f2f2a118ecc95
 https://in.indeed.com/viewjob?jk=09584563b541121b
 https://in.indeed.com/viewjob?jk=0a3403f04db62558
@@ -201,6 +207,7 @@ https://in.indeed.com/viewjob?jk=2f8ab328f3f9ecaf
 https://in.indeed.com/viewjob?jk=328307ff2e681968
 https://in.indeed.com/viewjob?jk=329f4f04250ded53
 https://in.indeed.com/viewjob?jk=341826e1d21b1f6d
+https://in.indeed.com/viewjob?jk=3418b5fc345bae6d
 https://in.indeed.com/viewjob?jk=341c2c55326368e0
 https://in.indeed.com/viewjob?jk=3499055cfeee841a
 https://in.indeed.com/viewjob?jk=34f2fb6a48f64d0c
@@ -433,6 +440,7 @@ https://in.indeed.com/viewjob?jk=bf7aa2f3e655a97e
 https://in.indeed.com/viewjob?jk=bff3906f81ef20e0
 https://in.indeed.com/viewjob?jk=c0468d0faf5a9f73
 https://in.indeed.com/viewjob?jk=c0e20c7fd52030e0
+https://in.indeed.com/viewjob?jk=c1afe5cf16355dd2
 https://in.indeed.com/viewjob?jk=c2dcc2e8f4e97c37
 https://in.indeed.com/viewjob?jk=c31028d70583964f
 https://in.indeed.com/viewjob?jk=c3a2a7ebb84ae23e
@@ -456,6 +464,7 @@ https://in.indeed.com/viewjob?jk=cb522d3528c4ae30
 https://in.indeed.com/viewjob?jk=cc4254a5fb36e4ec
 https://in.indeed.com/viewjob?jk=cc4719427e56aadf
 https://in.indeed.com/viewjob?jk=cd70dbc3160edf24
+https://in.indeed.com/viewjob?jk=cdd7687d6e53e2cd
 https://in.indeed.com/viewjob?jk=ce03def841b3ec91
 https://in.indeed.com/viewjob?jk=ce9ad253d950bd74
 https://in.indeed.com/viewjob?jk=d20dcfa11547298c
@@ -514,6 +523,8 @@ https://nl.indeed.com/viewjob?jk=0b509e5e9cb91ab0
 https://nl.indeed.com/viewjob?jk=0e2d47eefc4b4c01
 https://nl.indeed.com/viewjob?jk=17e89798f0e9ac50
 https://nl.indeed.com/viewjob?jk=1bcf20ea286b74ae
+https://nl.indeed.com/viewjob?jk=1c862b420f6ca4af
+https://nl.indeed.com/viewjob?jk=2023859f3e23a7ea
 https://nl.indeed.com/viewjob?jk=2304698aadbe686f
 https://nl.indeed.com/viewjob?jk=24e78b66d4afe118
 https://nl.indeed.com/viewjob?jk=273868735b0905f2
@@ -534,6 +545,7 @@ https://nl.indeed.com/viewjob?jk=5e2b53a14552006a
 https://nl.indeed.com/viewjob?jk=6344776509c25ce7
 https://nl.indeed.com/viewjob?jk=64504bcfef71e4c6
 https://nl.indeed.com/viewjob?jk=6621ead11eb6c51d
+https://nl.indeed.com/viewjob?jk=6f3e75df3ad866c3
 https://nl.indeed.com/viewjob?jk=733ac58105491461
 https://nl.indeed.com/viewjob?jk=79cc7cc1698a99a7
 https://nl.indeed.com/viewjob?jk=7b47061a5fba3d49
@@ -852,6 +864,7 @@ https://www.naukri.com/job-listings-product-manager-digital-health-benovymed-hea
 https://www.naukri.com/job-listings-product-manager-epam-systems-coimbatore-jaipur-bengaluru-10-to-13-years-261026030203
 https://www.naukri.com/job-listings-product-manager-everest-industries-mumbai-all-areas-2-to-5-years-261126017740
 https://www.naukri.com/job-listings-product-manager-experian-services-india-private-limited-hyderabad-4-to-9-years-031126919460
+https://www.naukri.com/job-listings-product-manager-experian-services-india-private-limited-hyderabad-5-to-10-years-031126915134
 https://www.naukri.com/job-listings-product-manager-ey-gurugram-delhi-ncr-6-to-11-years-291026036941
 https://www.naukri.com/job-listings-product-manager-finance-tax-and-ap-sampoorna-consultants-chennai-7-to-12-years-131126011700
 https://www.naukri.com/job-listings-product-manager-fire-hi-tides-consulting-delhi-ncr-6-to-11-years-241126029205
@@ -888,6 +901,7 @@ https://www.naukri.com/job-listings-product-manager-mutual-funds-choice-internat
 https://www.naukri.com/job-listings-product-manager-navlakha-management-services-mumbai-all-areas-5-to-10-years-261126032982
 https://www.naukri.com/job-listings-product-manager-oncology-eris-mumbai-all-areas-3-to-5-years-090326013245
 https://www.naukri.com/job-listings-product-manager-operations-the-sleep-company-mumbai-3-to-6-years-280726004384
+https://www.naukri.com/job-listings-product-manager-personal-loans-kotak-mahindra-bank-mumbai-5-to-8-years-031126012151
 https://www.naukri.com/job-listings-product-manager-policy-inclusion-bharat-banking-retail-assets-axis-bank-mumbai-all-areas-8-to-12-years-151026033987
 https://www.naukri.com/job-listings-product-manager-power-systems-saas-eiris-innovations-pune-8-to-13-years-261126019452
 https://www.naukri.com/job-listings-product-manager-pragma-edge-software-services-hyderabad-8-to-13-years-251126029721
@@ -908,6 +922,7 @@ https://www.naukri.com/job-listings-product-manager-senior-product-manager-cardi
 https://www.naukri.com/job-listings-product-manager-senior-product-manager-phenom-people-hyderabad-3-to-8-years-281026034423
 https://www.naukri.com/job-listings-product-manager-servo-automation-augusta-infotech-pune-10-to-15-years-261126011847
 https://www.naukri.com/job-listings-product-manager-sindhuja-micro-credit-noida-3-to-8-years-301126022298
+https://www.naukri.com/job-listings-product-manager-sj-hiring-solutions-thane-mumbai-mumbai-suburban-thane-2-to-5-years-301126036644
 https://www.naukri.com/job-listings-product-manager-small-large-domestic-appliances-crompton-crompton-greaves-consumer-electricals-mumbai-all-areas-5-to-8-years-281026003071
 https://www.naukri.com/job-listings-product-manager-strategy-roadmap-forward-eye-technologies-noida-5-to-10-years-271126919068
 https://www.naukri.com/job-listings-product-manager-strategy-roadmap-forward-eye-technologies-pune-2-to-5-years-271126918818
@@ -954,6 +969,7 @@ https://www.naukri.com/job-listings-sciative-solutions-product-manager-ai-saas-i
 https://www.naukri.com/job-listings-senior-analyst-rpa-business-analyst-thryve-digital-health-llp-hyderabad-chennai-5-to-9-years-261126941973
 https://www.naukri.com/job-listings-senior-associate-nfs-product-manager-national-payments-corporation-of-india-npci-mumbai-2-to-6-years-261126033951
 https://www.naukri.com/job-listings-senior-business-analyst-accounting-insurance-bdo-india-mumbai-all-areas-8-to-13-years-091026026859
+https://www.naukri.com/job-listings-senior-business-analyst-advisory-and-proposition-aladdin-wealth-luxoft-india-llp-mumbai-pune-chennai-5-to-9-years-031126918663
 https://www.naukri.com/job-listings-senior-business-analyst-arise-career-technology-pune-5-to-9-years-210726015567
 https://www.naukri.com/job-listings-senior-business-analyst-bajaj-finance-limited-bengaluru-4-to-6-years-051126935114
 https://www.naukri.com/job-listings-senior-business-analyst-bajaj-finance-limited-pune-1-to-3-years-261126941846
@@ -981,6 +997,7 @@ https://www.naukri.com/job-listings-senior-business-analyst-success-catalyst-tec
 https://www.naukri.com/job-listings-senior-business-analyst-sunbrilo-technologies-pvt-ltd-pune-9-to-14-years-281126014755
 https://www.naukri.com/job-listings-senior-business-analyst-thyrocare-navi-mumbai-3-to-6-years-061126012188
 https://www.naukri.com/job-listings-senior-business-analyst-valuelabs-pune-5-to-10-years-261126010009
+https://www.naukri.com/job-listings-senior-business-analyst-with-azure-devops-luxoft-india-llp-mumbai-pune-chennai-8-to-13-years-031126918606
 https://www.naukri.com/job-listings-senior-data-business-analyst-finance-insurance-data-solution-coforge-hyderabad-pune-greater-noida-6-to-11-years-301126017141
 https://www.naukri.com/job-listings-senior-data-product-owner-transactions-positions-books-and-record-lpl-financial-hyderabad-8-to-13-years-021126025301
 https://www.naukri.com/job-listings-senior-data-product-owner-wealth-management-participant-data-domain-lpl-financial-hyderabad-8-to-13-years-021126025348
