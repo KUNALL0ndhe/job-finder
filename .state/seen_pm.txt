@@ -1,5 +1,6 @@
 https://de.indeed.com/viewjob?jk=033312c5d0f4dc01
 https://de.indeed.com/viewjob?jk=047ab98bec7b7869
+https://de.indeed.com/viewjob?jk=088e3e22d9d95cdb
 https://de.indeed.com/viewjob?jk=0a2b034900f983e0
 https://de.indeed.com/viewjob?jk=0b085614ae7cc06c
 https://de.indeed.com/viewjob?jk=0da3d3bef177dd88
@@ -50,6 +51,7 @@ https://de.indeed.com/viewjob?jk=789edc6b611dc860
 https://de.indeed.com/viewjob?jk=79bd99a5d885602c
 https://de.indeed.com/viewjob?jk=7c2288d642351e5a
 https://de.indeed.com/viewjob?jk=7ebb4dcc71aa67f3
+https://de.indeed.com/viewjob?jk=811906bc44cdfea8
 https://de.indeed.com/viewjob?jk=825058d1a4b214a9
 https://de.indeed.com/viewjob?jk=82d1276f07e38797
 https://de.indeed.com/viewjob?jk=84856da434b1d7e7
@@ -350,6 +352,7 @@ https://in.indeed.com/viewjob?jk=79196597d0dc98a9
 https://in.indeed.com/viewjob?jk=794e8315fe452667
 https://in.indeed.com/viewjob?jk=79ad3c492204c151
 https://in.indeed.com/viewjob?jk=79bb981e6b439861
+https://in.indeed.com/viewjob?jk=79e49dc8949db0f2
 https://in.indeed.com/viewjob?jk=79f24d7dbf07ac36
 https://in.indeed.com/viewjob?jk=7a20918af20d300c
 https://in.indeed.com/viewjob?jk=7a9f28ed91c7f5bd
@@ -379,6 +382,7 @@ https://in.indeed.com/viewjob?jk=88f09db92c100296
 https://in.indeed.com/viewjob?jk=89793dce81c2340b
 https://in.indeed.com/viewjob?jk=89b4b13b9c981433
 https://in.indeed.com/viewjob?jk=89c2c49c57ee4891
+https://in.indeed.com/viewjob?jk=89dd9bc0f28446ee
 https://in.indeed.com/viewjob?jk=8a9971f090938a13
 https://in.indeed.com/viewjob?jk=8abb8cfdd4778858
 https://in.indeed.com/viewjob?jk=8b1bd71ce2bd02da
@@ -586,6 +590,7 @@ https://in.indeed.com/viewjob?jk=ffb74335fb771c39
 https://nl.indeed.com/viewjob?jk=0a6e035ddce9c809
 https://nl.indeed.com/viewjob?jk=0b509e5e9cb91ab0
 https://nl.indeed.com/viewjob?jk=0e2d47eefc4b4c01
+https://nl.indeed.com/viewjob?jk=12c195df0f30d5ab
 https://nl.indeed.com/viewjob?jk=17e89798f0e9ac50
 https://nl.indeed.com/viewjob?jk=1bcf20ea286b74ae
 https://nl.indeed.com/viewjob?jk=1c862b420f6ca4af
@@ -736,6 +741,7 @@ https://www.naukri.com/job-listings-business-analyst-emr-ehr-bridge-global-kochi
 https://www.naukri.com/job-listings-business-analyst-espire-infolabs-gurugram-10-to-18-years-011226023612
 https://www.naukri.com/job-listings-business-analyst-executive-assistant-golden-opportunities-pvt-ltd-mumbai-andheri-2-to-5-years-281026916238
 https://www.naukri.com/job-listings-business-analyst-finacle-inspirisys-navi-mumbai-4-to-9-years-301126007801
+https://www.naukri.com/job-listings-business-analyst-finance-ai-digital-transformation-hitachi-energy-bengaluru-9-to-14-years-011226033548
 https://www.naukri.com/job-listings-business-analyst-finance-healthcare-analytics-apollo-hospitals-chennai-5-to-10-years-280226013482
 https://www.naukri.com/job-listings-business-analyst-financial-products-mumbai-powai-hcltech-mumbai-pune-8-to-13-years-261126001661
 https://www.naukri.com/job-listings-business-analyst-first-meridian-business-services-hyderabad-pune-bengaluru-8-to-12-years-011226018915
