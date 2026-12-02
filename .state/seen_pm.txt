@@ -23,6 +23,7 @@ https://de.indeed.com/viewjob?jk=3a2811774f7c4125
 https://de.indeed.com/viewjob?jk=3aee70bb9d64e75f
 https://de.indeed.com/viewjob?jk=3b47258b4b289829
 https://de.indeed.com/viewjob?jk=41cbf5d2c794bbeb
+https://de.indeed.com/viewjob?jk=48d0c691badeb966
 https://de.indeed.com/viewjob?jk=48da9c9f62f28289
 https://de.indeed.com/viewjob?jk=4a28832105d7b9c5
 https://de.indeed.com/viewjob?jk=4a58c9aab5bc701b
@@ -50,6 +51,7 @@ https://de.indeed.com/viewjob?jk=775dcf50017994c8
 https://de.indeed.com/viewjob?jk=77d7c5ea08f5c3fd
 https://de.indeed.com/viewjob?jk=789edc6b611dc860
 https://de.indeed.com/viewjob?jk=79bd99a5d885602c
+https://de.indeed.com/viewjob?jk=7a86aa91e8cca8ba
 https://de.indeed.com/viewjob?jk=7c2288d642351e5a
 https://de.indeed.com/viewjob?jk=7ebb4dcc71aa67f3
 https://de.indeed.com/viewjob?jk=811906bc44cdfea8
@@ -135,6 +137,7 @@ https://ie.indeed.com/viewjob?jk=10bc1c400df6660a
 https://ie.indeed.com/viewjob?jk=12c564e8a9f89d6f
 https://ie.indeed.com/viewjob?jk=282503145ea2eea8
 https://ie.indeed.com/viewjob?jk=2f20e37df4f0c08c
+https://ie.indeed.com/viewjob?jk=3bfd0beeade1e72a
 https://ie.indeed.com/viewjob?jk=40b1010c65802f9e
 https://ie.indeed.com/viewjob?jk=4416983a53a62fde
 https://ie.indeed.com/viewjob?jk=4e2892bd39fa18ff
@@ -280,6 +283,7 @@ https://in.indeed.com/viewjob?jk=453b30e577063fc5
 https://in.indeed.com/viewjob?jk=45b05dfd19e29256
 https://in.indeed.com/viewjob?jk=45dafad291b9391c
 https://in.indeed.com/viewjob?jk=460a7b5f4473cac9
+https://in.indeed.com/viewjob?jk=48adc458b6d017da
 https://in.indeed.com/viewjob?jk=49289d363951a8be
 https://in.indeed.com/viewjob?jk=4a9a0386d1505ae6
 https://in.indeed.com/viewjob?jk=4b972822df1aeaee
@@ -439,6 +443,7 @@ https://in.indeed.com/viewjob?jk=9f3dfd98473dc6bb
 https://in.indeed.com/viewjob?jk=9fe63847048390a3
 https://in.indeed.com/viewjob?jk=9fe9b3b10b8041ab
 https://in.indeed.com/viewjob?jk=a09c5027d6e245cf
+https://in.indeed.com/viewjob?jk=a0e70c2417477454
 https://in.indeed.com/viewjob?jk=a18c84252a0b7ce1
 https://in.indeed.com/viewjob?jk=a1ae6ce5ab9ca813
 https://in.indeed.com/viewjob?jk=a1f0d1782061420d
@@ -622,6 +627,7 @@ https://nl.indeed.com/viewjob?jk=4b48ca3f5ceb40f4
 https://nl.indeed.com/viewjob?jk=4d5b21dce2256712
 https://nl.indeed.com/viewjob?jk=528e726a6fbde618
 https://nl.indeed.com/viewjob?jk=55ffafc831a3d530
+https://nl.indeed.com/viewjob?jk=598ff50708276715
 https://nl.indeed.com/viewjob?jk=5e2b53a14552006a
 https://nl.indeed.com/viewjob?jk=6344776509c25ce7
 https://nl.indeed.com/viewjob?jk=64504bcfef71e4c6
@@ -646,6 +652,7 @@ https://nl.indeed.com/viewjob?jk=ac893dac8d1f5f79
 https://nl.indeed.com/viewjob?jk=affa1dbd016d52c9
 https://nl.indeed.com/viewjob?jk=b790ee965104d72b
 https://nl.indeed.com/viewjob?jk=b94ea1535d75043b
+https://nl.indeed.com/viewjob?jk=cdda2c08ded4c2e0
 https://nl.indeed.com/viewjob?jk=d2e0aff20d6a95fe
 https://nl.indeed.com/viewjob?jk=d90a7b39146e8a0d
 https://nl.indeed.com/viewjob?jk=d9da71eda9f440f8
@@ -1115,6 +1122,7 @@ https://www.naukri.com/job-listings-sales-and-product-manager-supreme-textiles-j
 https://www.naukri.com/job-listings-sales-and-product-manager-webreinvent-technologies-gurugram-2-to-5-years-301126022936
 https://www.naukri.com/job-listings-salesforce-business-analyst-hexaware-technologies-pune-chennai-bengaluru-4-to-6-years-011226032506
 https://www.naukri.com/job-listings-salesforce-business-analyst-seasearcher-india-chennai-4-to-9-years-271126056898
+https://www.naukri.com/job-listings-sap-ecc-p2p-module-owner-business-analyst-vysoftinc-hyderabad-10-to-15-years-021226000565
 https://www.naukri.com/job-listings-sap-product-manager-logistics-execution-bengaluru-hr-central-bengaluru-8-to-10-years-301126008193
 https://www.naukri.com/job-listings-sap-product-manager-logistics-execution-ravin-software-solutions-bengaluru-8-to-12-years-261126028347
 https://www.naukri.com/job-listings-sap-product-manager-logistics-execution-thoucentric-bengaluru-8-to-13-years-261126042551
