@@ -14,6 +14,7 @@ https://de.indeed.com/viewjob?jk=1fdd0c4310c11f98
 https://de.indeed.com/viewjob?jk=21021c560f630bcd
 https://de.indeed.com/viewjob?jk=2ffe2684373d0c59
 https://de.indeed.com/viewjob?jk=330d97c8a9b662ef
+https://de.indeed.com/viewjob?jk=33af24ff75467788
 https://de.indeed.com/viewjob?jk=33eb755f52005318
 https://de.indeed.com/viewjob?jk=37090aa4b60a6fdd
 https://de.indeed.com/viewjob?jk=3776c997e62ff458
@@ -29,8 +30,10 @@ https://de.indeed.com/viewjob?jk=48d0c691badeb966
 https://de.indeed.com/viewjob?jk=48da9c9f62f28289
 https://de.indeed.com/viewjob?jk=4a28832105d7b9c5
 https://de.indeed.com/viewjob?jk=4a58c9aab5bc701b
+https://de.indeed.com/viewjob?jk=4c9f5d14cefd6772
 https://de.indeed.com/viewjob?jk=4f1d4f8ef70d2761
 https://de.indeed.com/viewjob?jk=4f5c8a9e6beeec5f
+https://de.indeed.com/viewjob?jk=5112c1ad7bd50d1e
 https://de.indeed.com/viewjob?jk=55ce453f2d44f3f3
 https://de.indeed.com/viewjob?jk=562408813fcd870f
 https://de.indeed.com/viewjob?jk=569f8e35a61e6164
@@ -214,7 +217,9 @@ https://in.indeed.com/viewjob?jk=102da205e266655e
 https://in.indeed.com/viewjob?jk=114ef3d60448c8e2
 https://in.indeed.com/viewjob?jk=1196ba6a02e5fee2
 https://in.indeed.com/viewjob?jk=11a64da3c094d7bd
+https://in.indeed.com/viewjob?jk=1205585752b0ae82
 https://in.indeed.com/viewjob?jk=120faca40cec00cc
+https://in.indeed.com/viewjob?jk=132af432fa96c531
 https://in.indeed.com/viewjob?jk=134a6301c4935dce
 https://in.indeed.com/viewjob?jk=137099b68ae346dc
 https://in.indeed.com/viewjob?jk=13df2d77b2e0ff49
@@ -434,11 +439,13 @@ https://in.indeed.com/viewjob?jk=8ce5f9819591c99c
 https://in.indeed.com/viewjob?jk=8d1fba4f4fb157d5
 https://in.indeed.com/viewjob?jk=8d9e8a5cbe03b70d
 https://in.indeed.com/viewjob?jk=8e30e41f338b568f
+https://in.indeed.com/viewjob?jk=90ab8ff7ac9abde9
 https://in.indeed.com/viewjob?jk=90bd8ed916065b7a
 https://in.indeed.com/viewjob?jk=91810b5bfb668dae
 https://in.indeed.com/viewjob?jk=9285a7dad509c9a0
 https://in.indeed.com/viewjob?jk=935407e5abe6bf29
 https://in.indeed.com/viewjob?jk=94414854d9fd0bf7
+https://in.indeed.com/viewjob?jk=94a530ccd54dfa64
 https://in.indeed.com/viewjob?jk=94e92eba3e9b5b1b
 https://in.indeed.com/viewjob?jk=94ea92c821e04abf
 https://in.indeed.com/viewjob?jk=94ebe939dc7067dd
@@ -629,6 +636,7 @@ https://in.indeed.com/viewjob?jk=f3573bff52671684
 https://in.indeed.com/viewjob?jk=f5b1916034fedbe2
 https://in.indeed.com/viewjob?jk=f5c2a5575bd7740b
 https://in.indeed.com/viewjob?jk=f62c7e92e28c1d9c
+https://in.indeed.com/viewjob?jk=f73f5d806f610240
 https://in.indeed.com/viewjob?jk=f91ffd69985df56b
 https://in.indeed.com/viewjob?jk=f9d01c05487ad367
 https://in.indeed.com/viewjob?jk=fa575d47b4b7bee6
@@ -652,6 +660,7 @@ https://nl.indeed.com/viewjob?jk=2304698aadbe686f
 https://nl.indeed.com/viewjob?jk=24e78b66d4afe118
 https://nl.indeed.com/viewjob?jk=273868735b0905f2
 https://nl.indeed.com/viewjob?jk=27d5ca1e46b1944d
+https://nl.indeed.com/viewjob?jk=28c2771c66620c5a
 https://nl.indeed.com/viewjob?jk=3812ccb0ec8f85eb
 https://nl.indeed.com/viewjob?jk=3a540c5ea98a6c0b
 https://nl.indeed.com/viewjob?jk=428e9f208935507e
@@ -1269,6 +1278,7 @@ https://www.naukri.com/job-listings-senior-business-analyst-wroots-global-hydera
 https://www.naukri.com/job-listings-senior-data-business-analyst-finance-insurance-data-solution-coforge-hyderabad-pune-greater-noida-6-to-11-years-301126017141
 https://www.naukri.com/job-listings-senior-data-product-owner-transactions-positions-books-and-record-lpl-financial-hyderabad-8-to-13-years-021126025301
 https://www.naukri.com/job-listings-senior-data-product-owner-wealth-management-participant-data-domain-lpl-financial-hyderabad-8-to-13-years-021126025348
+https://www.naukri.com/job-listings-senior-data-scientist-business-analyst-ba-nlb-services-noida-greater-noida-delhi-ncr-10-to-20-years-021226055160
 https://www.naukri.com/job-listings-senior-digital-product-manager-u-s-bancorp-india-private-limited-chennai-8-to-12-years-021226922826
 https://www.naukri.com/job-listings-senior-lead-digital-product-manager-access-entitlements-platform-wells-fargo-international-solutions-private-ltd-bengaluru-6-to-11-years-261126942146
 https://www.naukri.com/job-listings-senior-payroll-executive-product-management-ascent-staffing-solutions-bengaluru-3-to-6-years-271126022159
