@@ -19,6 +19,7 @@ https://de.indeed.com/viewjob?jk=29067d266c392110
 https://de.indeed.com/viewjob?jk=2e408d1243857fd4
 https://de.indeed.com/viewjob?jk=49a493123dfdfed3
 https://de.indeed.com/viewjob?jk=49ccc5dbc1b44aa8
+https://de.indeed.com/viewjob?jk=562408813fcd870f
 https://de.indeed.com/viewjob?jk=5a8b8ef0ac956db4
 https://de.indeed.com/viewjob?jk=631b6d854c490d93
 https://de.indeed.com/viewjob?jk=688c9b86e50d2df6
@@ -44,6 +45,7 @@ https://de.indeed.com/viewjob?jk=deaba01a77c98ada
 https://de.indeed.com/viewjob?jk=e8b3bdf37c3dbe6b
 https://de.indeed.com/viewjob?jk=e99473646d681a45
 https://de.indeed.com/viewjob?jk=ea6fa1af5deee787
+https://de.indeed.com/viewjob?jk=ef0cb980e3a70ba6
 https://ie.indeed.com/viewjob?jk=0093dbe210769633
 https://ie.indeed.com/viewjob?jk=029f0783e383d7ce
 https://ie.indeed.com/viewjob?jk=087edbaff199d773
@@ -1046,6 +1048,7 @@ https://www.naukri.com/job-listings-hiring-financial-analyst-sovereign-institute
 https://www.naukri.com/job-listings-hiring-for-business-analyst-finance-healthcare-domain-hcltech-hyderabad-chennai-bengaluru-8-to-13-years-011226023444
 https://www.naukri.com/job-listings-hiring-for-financial-analyst-cognizant-hyderabad-7-to-11-years-251126025160
 https://www.naukri.com/job-listings-hiring-for-team-manager-financial-analyst-finance-and-mis-cognizant-hyderabad-12-to-15-years-291026028287
+https://www.naukri.com/job-listings-hiring-mutual-fund-advisor-belapur-navi-mumbai-graduate-fresher-hy-fly-consultancy-thane-navi-mumbai-mumbai-all-areas-0-to-5-years-021226011459
 https://www.naukri.com/job-listings-hiring-mutual-fund-advisor-ghansoli-navi-mumbai-hy-fly-consultancy-thane-navi-mumbai-mumbai-all-areas-0-to-5-years-011226015240
 https://www.naukri.com/job-listings-hiring-quality-analyst-bpo-apollo-health-axis-hyderabad-1-to-5-years-171026015078
 https://www.naukri.com/job-listings-hiring-r2r-accounting-analyst-french-language-chennai-trigent-software-chennai-4-to-9-years-181126033056
@@ -1145,13 +1148,17 @@ https://www.naukri.com/job-listings-product-closing-manager-mutual-funds-aif-and
 https://www.naukri.com/job-listings-product-pricing-analyst-te-connectivity-india-private-limited-bengaluru-0-to-2-years-281026917957
 https://www.naukri.com/job-listings-production-support-analyst-application-support-engineer-trianz-hyderabad-4-to-8-years-011226016538
 https://www.naukri.com/job-listings-project-analyst-forensics-national-asu-forensics-ernst-young-llp-noida-1-to-5-years-011226929264
+https://www.naukri.com/job-listings-project-analyst-forensics-national-investigations-compliance-ernst-young-llp-bengaluru-3-to-8-years-021226910533
 https://www.naukri.com/job-listings-project-analyst-pas-wkfa-national-cns-pc-talent-ernst-young-llp-pune-6-to-11-years-011226929253
 https://www.naukri.com/job-listings-project-control-analyst-tekskills-hyderabad-chennai-bengaluru-4-to-9-years-251126024642
 https://www.naukri.com/job-listings-project-finance-analyst-assistant-manager-chennai-toshiba-jsw-power-systems-chennai-4-to-8-years-181126007309
 https://www.naukri.com/job-listings-project-finance-analyst-cp-o-hitachi-energy-india-limited-bengaluru-2-to-5-years-261126913499
 https://www.naukri.com/job-listings-project-management-business-analyst-kiya-ai-mumbai-all-areas-5-to-8-years-261126036598
+https://www.naukri.com/job-listings-project-senior-analyst-forensics-investigations-compliance-ernst-young-llp-bengaluru-3-to-8-years-021226910694
 https://www.naukri.com/job-listings-project-senior-analyst-forensics-national-asu-forensics-ernst-young-llp-bengaluru-4-to-9-years-011226929313
 https://www.naukri.com/job-listings-project-senior-analyst-forensics-national-asu-forensics-ernst-young-llp-gurugram-4-to-9-years-011226929136
+https://www.naukri.com/job-listings-project-senior-analyst-investigations-compliance-ernst-young-llp-bengaluru-2-to-7-years-021226910758
+https://www.naukri.com/job-listings-quality-analyst-call-center-bpo-sector-ibtevolve-ahmedabad-2-to-5-years-021226011439
 https://www.naukri.com/job-listings-quality-analyst-collections-recovery-fintech-cloud-noida-1-to-2-years-261126032553
 https://www.naukri.com/job-listings-quality-analyst-email-process-r3-consultant-bengaluru-1-to-6-years-261126013622
 https://www.naukri.com/job-listings-quality-analyst-imarque-solutions-chennai-1-to-4-years-261126019595
