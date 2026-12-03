@@ -299,6 +299,7 @@ https://in.indeed.com/viewjob?jk=2ea2d1e2411ee037
 https://in.indeed.com/viewjob?jk=2ed8552b82d1b1ac
 https://in.indeed.com/viewjob?jk=2f69d07496997157
 https://in.indeed.com/viewjob?jk=2f8ab328f3f9ecaf
+https://in.indeed.com/viewjob?jk=3229f60ce251e8b3
 https://in.indeed.com/viewjob?jk=328307ff2e681968
 https://in.indeed.com/viewjob?jk=3284d4730887c91d
 https://in.indeed.com/viewjob?jk=329f4f04250ded53
@@ -537,6 +538,7 @@ https://in.indeed.com/viewjob?jk=9d909577a535d817
 https://in.indeed.com/viewjob?jk=9de2b97127539eb3
 https://in.indeed.com/viewjob?jk=9e0bf5f0ef1d47e7
 https://in.indeed.com/viewjob?jk=9f3dfd98473dc6bb
+https://in.indeed.com/viewjob?jk=9f53d8c052ece1c4
 https://in.indeed.com/viewjob?jk=9fe63847048390a3
 https://in.indeed.com/viewjob?jk=9fe9b3b10b8041ab
 https://in.indeed.com/viewjob?jk=9ffaf0efd5c9b534
@@ -775,6 +777,7 @@ https://nl.indeed.com/viewjob?jk=6f3e75df3ad866c3
 https://nl.indeed.com/viewjob?jk=7155c08e503e45fe
 https://nl.indeed.com/viewjob?jk=733ac58105491461
 https://nl.indeed.com/viewjob?jk=79cc7cc1698a99a7
+https://nl.indeed.com/viewjob?jk=7a8e07a4843d82b0
 https://nl.indeed.com/viewjob?jk=7b47061a5fba3d49
 https://nl.indeed.com/viewjob?jk=7c69c836c504aad4
 https://nl.indeed.com/viewjob?jk=7dc85b71827ce4f9
@@ -1281,6 +1284,7 @@ https://www.naukri.com/job-listings-product-manager-industrial-operations-analyt
 https://www.naukri.com/job-listings-product-manager-instaweb-labs-pvt-ltd-mumbai-malad-1-to-5-years-271126918562
 https://www.naukri.com/job-listings-product-manager-insurance-lkp-securities-mumbai-mumbai-suburban-navi-mumbai-2-to-7-years-261126020288
 https://www.naukri.com/job-listings-product-manager-intern-cloutgency-chennai-0-to-1-years-201126501575
+https://www.naukri.com/job-listings-product-manager-intern-impact-guru-bengaluru-0-to-1-years-031226946058
 https://www.naukri.com/job-listings-product-manager-intern-impact-guru-pune-0-to-1-years-031226946038
 https://www.naukri.com/job-listings-product-manager-intern-sonalika-tractors-new-delhi-0-to-1-years-231126020252
 https://www.naukri.com/job-listings-product-manager-intern-tracelink-inc-pune-0-to-3-years-031226500750
@@ -1414,6 +1418,7 @@ https://www.naukri.com/job-listings-senior-business-analyst-erp-implementation-g
 https://www.naukri.com/job-listings-senior-business-analyst-guidewire-epam-systems-hyderabad-pune-chennai-5-to-8-years-051126025561
 https://www.naukri.com/job-listings-senior-business-analyst-harbinger-systems-pune-8-to-12-years-021226018604
 https://www.naukri.com/job-listings-senior-business-analyst-harbinger-systems-pune-8-to-13-years-021226044361
+https://www.naukri.com/job-listings-senior-business-analyst-i-insurity-solutions-india-private-limited-noida-5-to-10-years-041226000491
 https://www.naukri.com/job-listings-senior-business-analyst-inchcape-shipping-services-pune-chennai-6-to-11-years-011226026072
 https://www.naukri.com/job-listings-senior-business-analyst-infinityquest-it-services-bengaluru-5-to-10-years-011226029052
 https://www.naukri.com/job-listings-senior-business-analyst-intellect-design-arena-mumbai-mumbai-all-areas-10-to-12-years-271126036782
