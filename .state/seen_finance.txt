@@ -733,11 +733,13 @@ https://in.indeed.com/viewjob?jk=cd61fe4aa4cb0a2b
 https://in.indeed.com/viewjob?jk=cd6298cbd91b0265
 https://in.indeed.com/viewjob?jk=cd6698c8b18e0022
 https://in.indeed.com/viewjob?jk=cd91c43dc77c4b8e
+https://in.indeed.com/viewjob?jk=cdb343019345724d
 https://in.indeed.com/viewjob?jk=cde71ea83c55895f
 https://in.indeed.com/viewjob?jk=cdfa7204231b988c
 https://in.indeed.com/viewjob?jk=ce9fbb849a1e7462
 https://in.indeed.com/viewjob?jk=ced31c3f618aba7b
 https://in.indeed.com/viewjob?jk=cefca6ab9bf8094a
+https://in.indeed.com/viewjob?jk=cf5ac44af9498e83
 https://in.indeed.com/viewjob?jk=cfa416331d463802
 https://in.indeed.com/viewjob?jk=cfaf14e39ff9139a
 https://in.indeed.com/viewjob?jk=cfcad14da4d8b1fc
@@ -1133,6 +1135,7 @@ https://www.naukri.com/job-listings-esg-analyst-gist-advisory-pvt-ltd-noida-mumb
 https://www.naukri.com/job-listings-esg-research-analyst-crisil-pune-gurugram-chennai-3-to-8-years-271126025750
 https://www.naukri.com/job-listings-execution-analyst-myprocurement-ptp-quess-it-solutions-pune-4-to-9-years-170926023660
 https://www.naukri.com/job-listings-executive-finance-analyst-collabera-talent-solutions-vadodara-3-to-8-years-170226032471
+https://www.naukri.com/job-listings-ey-is-hiring-for-data-breach-review-analyst-ey-noida-1-to-6-years-041226000034
 https://www.naukri.com/job-listings-eyp-dna-senior-analyst-ernst-young-llp-bengaluru-4-to-9-years-011226928232
 https://www.naukri.com/job-listings-finance-analyst-ar-billing-invoice-generation-ncr-corporation-india-pvt-ltd-mumbai-1-to-6-years-170826007973
 https://www.naukri.com/job-listings-finance-analyst-fp-a-aspire-succeed-hr-pune-3-to-8-years-230926913080
@@ -1546,6 +1549,7 @@ https://www.naukri.com/job-listings-senior-analyst-lead-accounts-receivables-cas
 https://www.naukri.com/job-listings-senior-analyst-liquidity-risk-reporting-crisil-limited-mumbai-pune-6-to-8-years-271126017019
 https://www.naukri.com/job-listings-senior-analyst-liquidity-risk-reporting-crisil-limited-pune-6-to-8-years-271126017019
 https://www.naukri.com/job-listings-senior-analyst-logistics-controller-global-scf-fp-a-kraft-heinz-bengaluru-7-to-10-years-271126056077
+https://www.naukri.com/job-listings-senior-analyst-market-research-and-business-intelligence-european-company-hyderabad-chennai-bengaluru-4-to-9-years-041226000233
 https://www.naukri.com/job-listings-senior-analyst-metro-global-solution-center-pune-5-to-9-years-011226026627
 https://www.naukri.com/job-listings-senior-analyst-otm-spotshine-consulting-delhi-hyderabad-8-to-12-years-251126027284
 https://www.naukri.com/job-listings-senior-analyst-otm-spotshine-consulting-delhi-pune-bengaluru-delhi-ncr-5-to-7-years-251126016689
