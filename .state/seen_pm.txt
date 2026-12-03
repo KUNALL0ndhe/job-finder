@@ -267,6 +267,7 @@ https://in.indeed.com/viewjob?jk=28999f9cde833c63
 https://in.indeed.com/viewjob?jk=2cea6c8dbf30fd93
 https://in.indeed.com/viewjob?jk=2dbc2f94f3bb73c6
 https://in.indeed.com/viewjob?jk=2ea2d1e2411ee037
+https://in.indeed.com/viewjob?jk=2ed8552b82d1b1ac
 https://in.indeed.com/viewjob?jk=2f69d07496997157
 https://in.indeed.com/viewjob?jk=2f8ab328f3f9ecaf
 https://in.indeed.com/viewjob?jk=328307ff2e681968
@@ -301,6 +302,7 @@ https://in.indeed.com/viewjob?jk=400e473ef17bc8ee
 https://in.indeed.com/viewjob?jk=41b8c4bd422d70a7
 https://in.indeed.com/viewjob?jk=41fd5beb078d674b
 https://in.indeed.com/viewjob?jk=42b1fd17fcbb610a
+https://in.indeed.com/viewjob?jk=42c91fa404b3f327
 https://in.indeed.com/viewjob?jk=43058c3913199389
 https://in.indeed.com/viewjob?jk=43914c93b0d7889b
 https://in.indeed.com/viewjob?jk=44bc83d95e419c5c
@@ -438,6 +440,7 @@ https://in.indeed.com/viewjob?jk=8a9971f090938a13
 https://in.indeed.com/viewjob?jk=8abb8cfdd4778858
 https://in.indeed.com/viewjob?jk=8b1bd71ce2bd02da
 https://in.indeed.com/viewjob?jk=8b2a97bb9a3c439c
+https://in.indeed.com/viewjob?jk=8b487972df91852f
 https://in.indeed.com/viewjob?jk=8b8be16ac0ea9bcb
 https://in.indeed.com/viewjob?jk=8b8ef1f9eeb98d58
 https://in.indeed.com/viewjob?jk=8ba27f43a7cc2b94
@@ -558,6 +561,7 @@ https://in.indeed.com/viewjob?jk=bff3906f81ef20e0
 https://in.indeed.com/viewjob?jk=c0468d0faf5a9f73
 https://in.indeed.com/viewjob?jk=c0e20c7fd52030e0
 https://in.indeed.com/viewjob?jk=c1afe5cf16355dd2
+https://in.indeed.com/viewjob?jk=c2c49da008ae62fa
 https://in.indeed.com/viewjob?jk=c2ce7c2ec1e905c8
 https://in.indeed.com/viewjob?jk=c2dcc2e8f4e97c37
 https://in.indeed.com/viewjob?jk=c31028d70583964f
@@ -584,6 +588,7 @@ https://in.indeed.com/viewjob?jk=cacd9c2dfcc89299
 https://in.indeed.com/viewjob?jk=cb522d3528c4ae30
 https://in.indeed.com/viewjob?jk=cc4254a5fb36e4ec
 https://in.indeed.com/viewjob?jk=cc4719427e56aadf
+https://in.indeed.com/viewjob?jk=cc93f46c6dd5ebbe
 https://in.indeed.com/viewjob?jk=cd70dbc3160edf24
 https://in.indeed.com/viewjob?jk=cdd7687d6e53e2cd
 https://in.indeed.com/viewjob?jk=ce03def841b3ec91
@@ -656,6 +661,7 @@ https://in.indeed.com/viewjob?jk=fa7ca544801a991d
 https://in.indeed.com/viewjob?jk=fa8c34bd357fd35b
 https://in.indeed.com/viewjob?jk=facb3d4614f7a548
 https://in.indeed.com/viewjob?jk=fbc8c9ab03e458fa
+https://in.indeed.com/viewjob?jk=fc89adc52764e04a
 https://in.indeed.com/viewjob?jk=fd4fcf4e539246c7
 https://in.indeed.com/viewjob?jk=fe07c69819d12f9e
 https://in.indeed.com/viewjob?jk=fe2e87a4217ba9b8
@@ -1314,6 +1320,7 @@ https://www.naukri.com/job-listings-senior-product-manager-oyo-gurugram-5-to-8-y
 https://www.naukri.com/job-listings-senior-product-manager-tanla-platforms-hyderabad-5-to-10-years-021226025783
 https://www.naukri.com/job-listings-senior-product-manager-wells-fargo-international-solutions-private-ltd-bengaluru-4-to-9-years-021226913011
 https://www.naukri.com/job-listings-senior-product-owner-careernet-hyderabad-chennai-bengaluru-7-to-12-years-261126037936
+https://www.naukri.com/job-listings-senior-product-owner-digital-lending-los-forward-mumbai-7-to-10-years-050926006669
 https://www.naukri.com/job-listings-senior-product-owner-liquidity-management-bounteous-gurugram-12-to-18-years-261126040373
 https://www.naukri.com/job-listings-senior-product-owner-mallow-technologies-karur-coimbatore-5-to-10-years-261126034266
 https://www.naukri.com/job-listings-senior-product-owner-service-and-supervision-ivr-lpl-financial-hyderabad-8-to-12-years-031126011818
@@ -1351,6 +1358,7 @@ https://www.naukri.com/job-listings-tech-s-and-t-product-manager-senior-gdsf02-e
 https://www.naukri.com/job-listings-technical-business-analyst-conduent-delhi-ncr-0-to-0-years-271126926240
 https://www.naukri.com/job-listings-technical-business-analyst-ibytes-bits-bots-chennai-0-to-2-years-201126026963
 https://www.naukri.com/job-listings-technical-business-analyst-navi-mumbai-celebal-technologies-navi-mumbai-6-to-11-years-041126029392
+https://www.naukri.com/job-listings-technical-business-analyst-tenarai-technologies-private-limited-bengaluru-7-to-12-years-031226011267
 https://www.naukri.com/job-listings-technical-business-analyst-virtusa-chennai-6-to-8-years-301126033535
 https://www.naukri.com/job-listings-technical-lead-product-manager-ukg-noida-8-to-13-years-301026028820
 https://www.naukri.com/job-listings-technical-product-management-intern-klimb-mumbai-0-to-1-years-251126504705
