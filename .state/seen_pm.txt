@@ -236,6 +236,7 @@ https://in.indeed.com/viewjob?jk=177c7667ced3ad05
 https://in.indeed.com/viewjob?jk=17d0e726f531f637
 https://in.indeed.com/viewjob?jk=18667e51017fb25f
 https://in.indeed.com/viewjob?jk=1a71f7e9687751bf
+https://in.indeed.com/viewjob?jk=1a7ca9e48abd05b4
 https://in.indeed.com/viewjob?jk=1abef048bde54c8e
 https://in.indeed.com/viewjob?jk=1bc8941027dbf7f8
 https://in.indeed.com/viewjob?jk=1be1002999905b86
@@ -349,6 +350,7 @@ https://in.indeed.com/viewjob?jk=57e386b7f117cd17
 https://in.indeed.com/viewjob?jk=581f0585bd7f28ee
 https://in.indeed.com/viewjob?jk=5a4b5152032bc407
 https://in.indeed.com/viewjob?jk=5c815b3a634cb90e
+https://in.indeed.com/viewjob?jk=5d97be062423dd62
 https://in.indeed.com/viewjob?jk=5df0bcc52035cd38
 https://in.indeed.com/viewjob?jk=5ee4865b28343eac
 https://in.indeed.com/viewjob?jk=605aa519889c9018
@@ -1156,6 +1158,7 @@ https://www.naukri.com/job-listings-product-manager-intern-cloutgency-chennai-0-
 https://www.naukri.com/job-listings-product-manager-intern-sonalika-tractors-new-delhi-0-to-1-years-231126020252
 https://www.naukri.com/job-listings-product-manager-inverter-mijas-consultants-jaipur-mumbai-all-areas-6-to-11-years-271126010230
 https://www.naukri.com/job-listings-product-manager-invok-hr-nagpur-10-to-15-years-271126013278
+https://www.naukri.com/job-listings-product-manager-iot-cloud-platform-kone-elevator-india-pvt-ltd-chennai-6-to-11-years-031226012266
 https://www.naukri.com/job-listings-product-manager-js-jobstick-technologies-hyderabad-chennai-16-to-22-years-261126031799
 https://www.naukri.com/job-listings-product-manager-kemin-industries-chennai-10-to-15-years-281026033632
 https://www.naukri.com/job-listings-product-manager-kotak-mahindra-bank-bengaluru-3-to-6-years-011226018298
@@ -1290,6 +1293,7 @@ https://www.naukri.com/job-listings-senior-business-analyst-solution-designer-pr
 https://www.naukri.com/job-listings-senior-business-analyst-success-catalyst-tech-services-mumbai-all-areas-8-to-13-years-301126004427
 https://www.naukri.com/job-listings-senior-business-analyst-sunbrilo-technologies-pvt-ltd-pune-9-to-14-years-281126014755
 https://www.naukri.com/job-listings-senior-business-analyst-team-lead-naukri-assist-new-delhi-gurugram-7-to-10-years-021226020835
+https://www.naukri.com/job-listings-senior-business-analyst-techno-functional-tech-mahindra-hyderabad-navi-mumbai-12-to-20-years-031226012120
 https://www.naukri.com/job-listings-senior-business-analyst-thyrocare-navi-mumbai-3-to-6-years-061126012188
 https://www.naukri.com/job-listings-senior-business-analyst-valuelabs-pune-5-to-10-years-261126010009
 https://www.naukri.com/job-listings-senior-business-analyst-virtual-gain-technology-pune-5-to-7-years-021226013492

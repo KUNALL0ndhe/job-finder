@@ -413,6 +413,7 @@ https://in.indeed.com/viewjob?jk=63d1ef3081423daa
 https://in.indeed.com/viewjob?jk=642d98e4858edcd1
 https://in.indeed.com/viewjob?jk=644d567cc79db168
 https://in.indeed.com/viewjob?jk=6463c4f7684f2ddf
+https://in.indeed.com/viewjob?jk=647734f0eb0890b8
 https://in.indeed.com/viewjob?jk=64799358b3c767bf
 https://in.indeed.com/viewjob?jk=64aa300249dc4d6e
 https://in.indeed.com/viewjob?jk=64cd52f70b85d339
@@ -680,6 +681,7 @@ https://in.indeed.com/viewjob?jk=c477b021e297b7d7
 https://in.indeed.com/viewjob?jk=c498294505fa5ac2
 https://in.indeed.com/viewjob?jk=c4f14dfc34c41ca6
 https://in.indeed.com/viewjob?jk=c5fad96d53cd7b08
+https://in.indeed.com/viewjob?jk=c5fed9479074dc7c
 https://in.indeed.com/viewjob?jk=c6143890b874786e
 https://in.indeed.com/viewjob?jk=c921ec27ab5d2c71
 https://in.indeed.com/viewjob?jk=cbbe39f1f3fe9c2d
@@ -692,6 +694,7 @@ https://in.indeed.com/viewjob?jk=cd6298cbd91b0265
 https://in.indeed.com/viewjob?jk=cd6698c8b18e0022
 https://in.indeed.com/viewjob?jk=cd91c43dc77c4b8e
 https://in.indeed.com/viewjob?jk=cde71ea83c55895f
+https://in.indeed.com/viewjob?jk=cdfa7204231b988c
 https://in.indeed.com/viewjob?jk=ce9fbb849a1e7462
 https://in.indeed.com/viewjob?jk=ced31c3f618aba7b
 https://in.indeed.com/viewjob?jk=cefca6ab9bf8094a
@@ -803,6 +806,7 @@ https://in.indeed.com/viewjob?jk=fd8344a1bba184e2
 https://in.indeed.com/viewjob?jk=fd8494d0075f311a
 https://in.indeed.com/viewjob?jk=fdd74841e155dee9
 https://in.indeed.com/viewjob?jk=fedba4476bdeab3e
+https://in.indeed.com/viewjob?jk=fef980889208d591
 https://in.indeed.com/viewjob?jk=ff06deb47302ff0b
 https://in.indeed.com/viewjob?jk=ff0a04a3942cac8a
 https://nl.indeed.com/viewjob?jk=02e8094c51f4a640
@@ -852,6 +856,7 @@ https://nl.indeed.com/viewjob?jk=f5891ec096e63e44
 https://nl.indeed.com/viewjob?jk=feaa6397f7ab6cf7
 https://www.naukri.com/job-listings-accounting-analyst-excel-financial-reporting-conduent-bengaluru-3-to-8-years-271126924147
 https://www.naukri.com/job-listings-accounting-and-finance-analyst-payglocal-pune-1-to-3-years-261126038088
+https://www.naukri.com/job-listings-accounting-and-reporting-analyst-abb-india-limited-bengaluru-0-to-2-years-031226011795
 https://www.naukri.com/job-listings-accounting-and-reporting-sr-analyst-abb-india-limited-bengaluru-5-to-8-years-011226031555
 https://www.naukri.com/job-listings-accounting-reporting-analyst-careernet-hyderabad-5-to-7-years-261126023516
 https://www.naukri.com/job-listings-accounting-reporting-analyst-intercompany-abb-india-limited-bengaluru-0-to-2-years-021226025483
@@ -1177,6 +1182,7 @@ https://www.naukri.com/job-listings-hiring-quality-analyst-bpo-apollo-health-axi
 https://www.naukri.com/job-listings-hiring-r2r-accounting-analyst-french-language-chennai-trigent-software-chennai-4-to-9-years-181126033056
 https://www.naukri.com/job-listings-hr-tools-analyst-teleperformance-global-business-private-limited-gurugram-1-to-2-years-281026924931
 https://www.naukri.com/job-listings-hris-workday-analyst-sigma-allied-services-bengaluru-3-to-8-years-301126003466
+https://www.naukri.com/job-listings-immediate-hiring-for-financial-analyst-ratnadeep-retail-limited-hyderabad-10-to-15-years-031226011608
 https://www.naukri.com/job-listings-immediate-openings-with-private-equity-fund-accounting-ifinsol-global-mumbai-all-areas-12-to-22-years-011226022604
 https://www.naukri.com/job-listings-inbound-sales-management-senior-analyst-voice-accenture-solutions-pvt-ltd-hyderabad-5-to-8-years-301126912614
 https://www.naukri.com/job-listings-indirect-tax-senior-analyst-nielseniq-india-pune-4-to-9-years-080826000194
@@ -1194,6 +1200,7 @@ https://www.naukri.com/job-listings-investment-banking-analyst-trigger-education
 https://www.naukri.com/job-listings-investor-relations-and-fundraising-debt-angels-venture-private-limited-mumbai-5-to-10-years-021226021080
 https://www.naukri.com/job-listings-investor-reporting-analyst-cgi-hyderabad-1-to-5-years-031126010833
 https://www.naukri.com/job-listings-investor-reporting-analyst-cognizant-hyderabad-chennai-bengaluru-2-to-7-years-061026030970
+https://www.naukri.com/job-listings-invoice-processing-analyst-accounts-payable-kiya-ai-mumbai-0-to-2-years-031226012421
 https://www.naukri.com/job-listings-it-service-desk-analyst-ii-teleperformance-global-business-private-limited-gurugram-1-to-2-years-261126917356
 https://www.naukri.com/job-listings-jr-equity-research-analyst-female-candidates-preferred-3a-financial-services-mumbai-0-to-4-years-141126014158
 https://www.naukri.com/job-listings-junior-research-analyst-ap-invoicing-night-shift-confidential-hyderabad-0-to-1-years-291026906147
@@ -1256,6 +1263,7 @@ https://www.naukri.com/job-listings-mt-hyperpersonalization-analyst-accenture-so
 https://www.naukri.com/job-listings-multi-assets-index-quant-research-analyst-msci-services-mumbai-1-to-3-years-261126028278
 https://www.naukri.com/job-listings-murex-business-analyst-luxoft-india-llp-hyderabad-3-to-8-years-021226950569
 https://www.naukri.com/job-listings-murex-business-analyst-luxoft-india-llp-hyderabad-8-to-13-years-021226950889
+https://www.naukri.com/job-listings-mutual-fund-advisor-belapur-navi-mumbai-freshers-exp-hy-fly-consultancy-thane-navi-mumbai-mumbai-all-areas-0-to-5-years-031226012576
 https://www.naukri.com/job-listings-mutual-fund-manager-digner-finlease-investment-new-delhi-1-to-6-years-310726024319
 https://www.naukri.com/job-listings-mutual-fund-specialist-direct-marketing-noida-sec-2-smc-insurance-brokers-noida-2-to-4-years-021226017587
 https://www.naukri.com/job-listings-nism-research-analyst-stockyaari-technologies-noida-1-to-5-years-010926019268
@@ -1558,6 +1566,7 @@ https://www.naukri.com/job-listings-valuation-analyst-jobaaj-com-pune-gurugram-m
 https://www.naukri.com/job-listings-vapt-red-teaming-analyst-nokia-solutions-and-networks-india-p-ltd-gurugram-5-to-8-years-261126913243
 https://www.naukri.com/job-listings-venture-analyst-bolstart-pune-1-to-2-years-271126919882
 https://www.naukri.com/job-listings-virtual-drive-for-private-equity-fund-accounting-avp-apex-group-gurugram-8-to-13-years-291126004202
+https://www.naukri.com/job-listings-virtual-relationship-manager-mumbai-leading-mutual-fund-company-rekrut-india-mumbai-all-areas-2-to-7-years-031226012325
 https://www.naukri.com/job-listings-vp-fund-raising-investor-relations-aquilon-capital-mumbai-10-to-15-years-301126002755
 https://www.naukri.com/job-listings-walkin-drive-mutual-fund-operations-kfin-technologies-kfin-technologies-hyderabad-0-to-5-years-021226025429
 https://www.naukri.com/job-listings-wam-aladdin-interface-analysts-senior-ernst-young-llp-bengaluru-3-to-6-years-011226928443
