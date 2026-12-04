@@ -82,6 +82,7 @@ https://ie.indeed.com/viewjob?jk=4604085560982304
 https://ie.indeed.com/viewjob?jk=461101b5f2aa0e58
 https://ie.indeed.com/viewjob?jk=47ac6a9b4075903e
 https://ie.indeed.com/viewjob?jk=4db15403eab2612e
+https://ie.indeed.com/viewjob?jk=4e84a4878cad4d8a
 https://ie.indeed.com/viewjob?jk=4ea1aa5eca461df0
 https://ie.indeed.com/viewjob?jk=4ec90383e943c63e
 https://ie.indeed.com/viewjob?jk=50a11262ee1c61df
@@ -352,6 +353,7 @@ https://in.indeed.com/viewjob?jk=3c23341b87ec6519
 https://in.indeed.com/viewjob?jk=3c3ac42fe231121c
 https://in.indeed.com/viewjob?jk=3c8e2e2917aa4a80
 https://in.indeed.com/viewjob?jk=3c98d5d2fc47c5df
+https://in.indeed.com/viewjob?jk=3ccb16029457da69
 https://in.indeed.com/viewjob?jk=3cea3756ac30b115
 https://in.indeed.com/viewjob?jk=3d0e46bd345c0833
 https://in.indeed.com/viewjob?jk=3d19c652892b6cc4
@@ -919,6 +921,7 @@ https://nl.indeed.com/viewjob?jk=263b66a526036cf6
 https://nl.indeed.com/viewjob?jk=289c0f705573c36f
 https://nl.indeed.com/viewjob?jk=31a71250eabc1bc7
 https://nl.indeed.com/viewjob?jk=33084d1e55e4c3ff
+https://nl.indeed.com/viewjob?jk=344357e7e8dddf2e
 https://nl.indeed.com/viewjob?jk=3671bb0098092173
 https://nl.indeed.com/viewjob?jk=3a540c5ea98a6c0b
 https://nl.indeed.com/viewjob?jk=438a7439e682a1e0
@@ -1021,6 +1024,7 @@ https://www.naukri.com/job-listings-analyst-jr-analyst-fund-monitoring-rating-as
 https://www.naukri.com/job-listings-analyst-kaar-technologies-chennai-0-to-2-years-271126043595
 https://www.naukri.com/job-listings-analyst-kennect-mumbai-0-to-2-years-271126941472
 https://www.naukri.com/job-listings-analyst-kennect-mumbai-surya-nagar-mumbai-vikhroli-west-0-to-2-years-261126922930
+https://www.naukri.com/job-listings-analyst-latentview-panipat-yamunanagar-faridabad-sonipat-gurugram-hisar-1-to-5-years-041226504887
 https://www.naukri.com/job-listings-analyst-nab-gurugram-2-to-9-years-191126501504
 https://www.naukri.com/job-listings-analyst-policy-management-uw-services-ops-axa-global-business-services-private-limited-bengaluru-1-to-4-years-261126941806
 https://www.naukri.com/job-listings-analyst-proxy-voting-invesco-hyderabad-pvt-ltd-hyderabad-1-to-3-years-261126939727
@@ -1033,6 +1037,7 @@ https://www.naukri.com/job-listings-analyst-senior-analyst-r1-rcm-gurugram-1-to-
 https://www.naukri.com/job-listings-analyst-senior-analyst-r1-rcm-noida-gurugram-0-to-4-years-031226021363
 https://www.naukri.com/job-listings-analyst-senior-analyst-r1-rcm-noida-new-delhi-gurugram-1-to-4-years-031226048003
 https://www.naukri.com/job-listings-analyst-senior-analyst-role-for-rcm-candidate-us-health-care-r1-rcm-noida-1-to-5-years-041226023692
+https://www.naukri.com/job-listings-analyst-shubham-housing-development-finance-gurugram-0-to-2-years-290726033470
 https://www.naukri.com/job-listings-analyst-shubham-housing-development-finance-gurugram-4-to-8-years-290726033470
 https://www.naukri.com/job-listings-analyst-special-gov-customers-tata-communications-ltd-mumbai-2-to-4-years-281026912265
 https://www.naukri.com/job-listings-analyst-sr-analyst-corporate-trust-and-transfer-anaptyss-noida-2-to-7-years-041226503880
@@ -1311,7 +1316,9 @@ https://www.naukri.com/job-listings-fpa-analyst-careernet-hyderabad-8-to-12-year
 https://www.naukri.com/job-listings-fpa-financial-analyst-careernet-hyderabad-8-to-13-years-241126011250
 https://www.naukri.com/job-listings-fraud-analyst-fraud-recovery-investment-banking-bfsi-bpo-csr-rivera-manpower-services-bengaluru-1-to-6-years-251126034154
 https://www.naukri.com/job-listings-fraud-chargeback-dispute-analyst-us-banking-process-shashwath-solution-pune-0-to-3-years-031226934037
+https://www.naukri.com/job-listings-fraud-chargeback-dispute-analyst-us-banking-process-shashwath-solution-pune-0-to-3-years-041226927569
 https://www.naukri.com/job-listings-fraud-chargeback-dispute-analyst-us-banking-process-shashwath-solution-pune-5-to-7-years-031226933958
+https://www.naukri.com/job-listings-fraud-chargeback-dispute-analyst-us-banking-process-shashwath-solution-pune-5-to-7-years-041226927089
 https://www.naukri.com/job-listings-front-office-investment-senior-analyst-careernet-hyderabad-3-to-5-years-021226020802
 https://www.naukri.com/job-listings-front-office-investment-senior-analyst-careernet-hyderabad-3-to-5-years-231126007340
 https://www.naukri.com/job-listings-functional-business-analyst-exp-fund-accounting-hybrid-intelli-search-services-mumbai-all-areas-3-to-8-years-161026014642
@@ -1492,6 +1499,7 @@ https://www.naukri.com/job-listings-mutual-fund-specialist-direct-marketing-noid
 https://www.naukri.com/job-listings-mutual-funds-operations-jrk-stock-broking-kolkata-2-to-6-years-031226021087
 https://www.naukri.com/job-listings-mutual-funds-research-professional-shashwath-solution-noida-3-to-8-years-031226930980
 https://www.naukri.com/job-listings-mutual-funds-research-professional-shashwath-solution-pune-3-to-8-years-041226925679
+https://www.naukri.com/job-listings-mutual-funds-research-professional-shashwath-solution-pune-3-to-8-years-041226927006
 https://www.naukri.com/job-listings-mutual-funds-research-professional-shashwath-solution-pune-6-to-10-years-031226934014
 https://www.naukri.com/job-listings-nism-research-analyst-stockyaari-technologies-noida-1-to-5-years-010926019268
 https://www.naukri.com/job-listings-ntt-data-ii-hiring-ii-senior-fund-accountant-private-equity-ntt-data-inc-hyderabad-gurugram-6-to-8-years-041226014763
@@ -1591,6 +1599,7 @@ https://www.naukri.com/job-listings-representative-i-securities-operations-fis-g
 https://www.naukri.com/job-listings-research-analyst-api-usv-navi-mumbai-mumbai-all-areas-5-to-10-years-031226026272
 https://www.naukri.com/job-listings-research-analyst-commercial-underwriting-2-years-chennai-crescendo-global-leadership-hiring-india-chennai-1-to-6-years-181126013426
 https://www.naukri.com/job-listings-research-analyst-commodity-fundamental-research-mirae-asset-sharekhan-mumbai-all-areas-5-to-10-years-041226011059
+https://www.naukri.com/job-listings-research-analyst-consultant-non-it-shashwath-solution-bengaluru-0-to-1-years-041226926878
 https://www.naukri.com/job-listings-research-analyst-consultant-shashwath-solution-pune-0-to-5-years-031226934016
 https://www.naukri.com/job-listings-research-analyst-consultant-shashwath-solution-pune-10-to-14-years-041226927290
 https://www.naukri.com/job-listings-research-analyst-consultant-shashwath-solution-pune-8-to-12-years-031226933555
@@ -1608,6 +1617,7 @@ https://www.naukri.com/job-listings-research-analyst-qps-bioserve-hyderabad-0-to
 https://www.naukri.com/job-listings-research-analyst-share-brother-financial-services-ahmedabad-0-to-2-years-110826029452
 https://www.naukri.com/job-listings-research-analyst-shashwath-solution-noida-15-to-19-years-031226930969
 https://www.naukri.com/job-listings-research-analyst-shashwath-solution-pune-0-to-1-years-031226933887
+https://www.naukri.com/job-listings-research-analyst-shashwath-solution-pune-0-to-1-years-041226926875
 https://www.naukri.com/job-listings-research-analyst-shashwath-solution-pune-15-to-19-years-041226926786
 https://www.naukri.com/job-listings-research-analyst-zigram-gurugram-0-to-1-years-140426019387
 https://www.naukri.com/job-listings-revenue-analyst-talentstream-bengaluru-1-to-5-years-021226051798
@@ -1804,6 +1814,7 @@ https://www.naukri.com/job-listings-sr-analyst-infra-security-lead-shashwath-sol
 https://www.naukri.com/job-listings-sr-analyst-infra-security-lead-shashwath-solution-pune-1-to-2-years-031226934098
 https://www.naukri.com/job-listings-sr-analyst-infra-security-lead-shashwath-solution-pune-5-to-8-years-041226925451
 https://www.naukri.com/job-listings-sr-analyst-infra-security-lead-shashwath-solution-pune-5-to-8-years-041226926224
+https://www.naukri.com/job-listings-sr-analyst-infra-security-lead-shashwath-solution-pune-5-to-8-years-041226927537
 https://www.naukri.com/job-listings-sr-analyst-instrumentation-gc-ms-ms-india-new-delhi-3-to-8-years-281026004171
 https://www.naukri.com/job-listings-sr-analyst-international-voice-nlb-services-noida-1-to-6-years-030726017740
 https://www.naukri.com/job-listings-sr-analyst-inventory-analytics-general-mills-mumbai-2-to-3-years-261126000450

@@ -115,6 +115,7 @@ https://de.indeed.com/viewjob?jk=b7f13a344ada08b4
 https://de.indeed.com/viewjob?jk=ba176e68d9d8c26b
 https://de.indeed.com/viewjob?jk=ba2547fefbefb9b7
 https://de.indeed.com/viewjob?jk=bd67f08a6430170d
+https://de.indeed.com/viewjob?jk=bdf38cfd56c81fa5
 https://de.indeed.com/viewjob?jk=be6c2a2a5f6364cc
 https://de.indeed.com/viewjob?jk=be922fc468ffa599
 https://de.indeed.com/viewjob?jk=bf1d8486f0e99447
@@ -254,6 +255,7 @@ https://in.indeed.com/viewjob?jk=120faca40cec00cc
 https://in.indeed.com/viewjob?jk=132af432fa96c531
 https://in.indeed.com/viewjob?jk=134a6301c4935dce
 https://in.indeed.com/viewjob?jk=137099b68ae346dc
+https://in.indeed.com/viewjob?jk=13888f50f3da92a4
 https://in.indeed.com/viewjob?jk=13c4edc642e05a9e
 https://in.indeed.com/viewjob?jk=13df2d77b2e0ff49
 https://in.indeed.com/viewjob?jk=140aaa378018143a
@@ -312,6 +314,7 @@ https://in.indeed.com/viewjob?jk=2ea2d1e2411ee037
 https://in.indeed.com/viewjob?jk=2ed8552b82d1b1ac
 https://in.indeed.com/viewjob?jk=2f69d07496997157
 https://in.indeed.com/viewjob?jk=2f8ab328f3f9ecaf
+https://in.indeed.com/viewjob?jk=319fc726f0533f17
 https://in.indeed.com/viewjob?jk=3229f60ce251e8b3
 https://in.indeed.com/viewjob?jk=328307ff2e681968
 https://in.indeed.com/viewjob?jk=3284d4730887c91d
@@ -600,6 +603,7 @@ https://in.indeed.com/viewjob?jk=aaa88f28c76cdc9c
 https://in.indeed.com/viewjob?jk=ab0a0f119c68a6fe
 https://in.indeed.com/viewjob?jk=ab94143bfe460253
 https://in.indeed.com/viewjob?jk=abbfd879f0facec7
+https://in.indeed.com/viewjob?jk=abe20b561c75ca6a
 https://in.indeed.com/viewjob?jk=abe6e4dacdc9213f
 https://in.indeed.com/viewjob?jk=ac18eeff3b0c2578
 https://in.indeed.com/viewjob?jk=ac5668a8974cf683
@@ -659,6 +663,7 @@ https://in.indeed.com/viewjob?jk=c2dcc2e8f4e97c37
 https://in.indeed.com/viewjob?jk=c31028d70583964f
 https://in.indeed.com/viewjob?jk=c3a2a7ebb84ae23e
 https://in.indeed.com/viewjob?jk=c46afc68ace0cb3d
+https://in.indeed.com/viewjob?jk=c474c69a3b36654e
 https://in.indeed.com/viewjob?jk=c480f4ab5384df56
 https://in.indeed.com/viewjob?jk=c56ce607ea46662d
 https://in.indeed.com/viewjob?jk=c5fafab58b8be9e0
@@ -1134,6 +1139,7 @@ https://www.naukri.com/job-listings-cognizant-is-hiring-guidewire-business-analy
 https://www.naukri.com/job-listings-consultant-business-analyst-us-healthcare-thryve-digital-health-llp-chennai-9-to-14-years-031226925286
 https://www.naukri.com/job-listings-control-monitoring-business-analyst-national-payments-corporation-of-india-npci-mumbai-2-to-6-years-031226049355
 https://www.naukri.com/job-listings-crm-business-analyst-shashwath-solution-noida-2-to-4-years-031226933243
+https://www.naukri.com/job-listings-crm-business-analyst-shashwath-solution-noida-2-to-4-years-041226926690
 https://www.naukri.com/job-listings-crm-business-analyst-shashwath-solution-pune-2-to-4-years-041226926548
 https://www.naukri.com/job-listings-data-business-analyst-bct-consulting-bengaluru-5-to-7-years-011226011355
 https://www.naukri.com/job-listings-data-product-manager-data-and-ai-net-connect-bengaluru-7-to-8-years-051126027325
@@ -1191,6 +1197,7 @@ https://www.naukri.com/job-listings-immediate-opportunity-for-business-analyst-a
 https://www.naukri.com/job-listings-india-business-analyst-inchcape-shipping-services-india-pvt-ltd-chennai-8-to-13-years-011226502267
 https://www.naukri.com/job-listings-it-business-analyst-codriva-technologies-noida-4-to-6-years-301126019819
 https://www.naukri.com/job-listings-it-business-analyst-product-lead-shashwath-solution-noida-8-to-13-years-031226933198
+https://www.naukri.com/job-listings-it-business-analyst-product-lead-shashwath-solution-pune-4-to-7-years-041226927574
 https://www.naukri.com/job-listings-it-business-analyst-reserve-bank-information-technology-mumbai-navi-mumbai-1-to-2-years-041126023798
 https://www.naukri.com/job-listings-it-business-analyst-us-healthcare-shearwater-health-chennai-5-to-10-years-070826023933
 https://www.naukri.com/job-listings-it-business-analyst-vassar-labs-hyderabad-3-to-8-years-031226027439
@@ -1533,6 +1540,7 @@ https://www.naukri.com/job-listings-senior-business-analyst-intellect-design-are
 https://www.naukri.com/job-listings-senior-business-analyst-investment-banking-epam-systems-pune-5-to-8-years-061126026029
 https://www.naukri.com/job-listings-senior-business-analyst-learningmate-solutions-kolkata-mumbai-7-to-10-years-041126028609
 https://www.naukri.com/job-listings-senior-business-analyst-logistic-immediate-joiner-only-skills-bridge-bengaluru-7-to-10-years-271126018189
+https://www.naukri.com/job-listings-senior-business-analyst-neo-tech-consulting-services-mumbai-all-areas-5-to-8-years-041226032306
 https://www.naukri.com/job-listings-senior-business-analyst-nightshift-programmers-io-jaipur-6-to-10-years-261126018352
 https://www.naukri.com/job-listings-senior-business-analyst-nobroker-bengaluru-4-to-7-years-011226014758
 https://www.naukri.com/job-listings-senior-business-analyst-oracle-fusion-erp-epm-nlb-services-noida-5-to-10-years-011226014513
