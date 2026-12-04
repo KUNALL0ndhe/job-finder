@@ -214,6 +214,8 @@ https://in.indeed.com/viewjob?jk=0392e8d9a0edfd69
 https://in.indeed.com/viewjob?jk=03c9e8917af7de9a
 https://in.indeed.com/viewjob?jk=04648520c4446a94
 https://in.indeed.com/viewjob?jk=058a10069f80692a
+https://in.indeed.com/viewjob?jk=06bc3ae96a9e9fed
+https://in.indeed.com/viewjob?jk=06c5baa139062512
 https://in.indeed.com/viewjob?jk=0757a50089e877a2
 https://in.indeed.com/viewjob?jk=075d023bac06e5f5
 https://in.indeed.com/viewjob?jk=076e2c9ec9ab0fc9
@@ -273,6 +275,7 @@ https://in.indeed.com/viewjob?jk=1a8c96ea6bc46db4
 https://in.indeed.com/viewjob?jk=1abef048bde54c8e
 https://in.indeed.com/viewjob?jk=1af9c8e7794f4fad
 https://in.indeed.com/viewjob?jk=1bc8941027dbf7f8
+https://in.indeed.com/viewjob?jk=1bd021d95dca77cb
 https://in.indeed.com/viewjob?jk=1be1002999905b86
 https://in.indeed.com/viewjob?jk=1bf6df63885218cc
 https://in.indeed.com/viewjob?jk=1cfc5ec23b9f054c
@@ -405,6 +408,7 @@ https://in.indeed.com/viewjob?jk=57e386b7f117cd17
 https://in.indeed.com/viewjob?jk=581f0585bd7f28ee
 https://in.indeed.com/viewjob?jk=58bb6e686c3066f3
 https://in.indeed.com/viewjob?jk=5a4b5152032bc407
+https://in.indeed.com/viewjob?jk=5bb5c0a7f34b1e40
 https://in.indeed.com/viewjob?jk=5bf3449dafd493bd
 https://in.indeed.com/viewjob?jk=5c815b3a634cb90e
 https://in.indeed.com/viewjob?jk=5d0ddcdd6deae1f4
@@ -543,6 +547,7 @@ https://in.indeed.com/viewjob?jk=94a530ccd54dfa64
 https://in.indeed.com/viewjob?jk=94e92eba3e9b5b1b
 https://in.indeed.com/viewjob?jk=94ea92c821e04abf
 https://in.indeed.com/viewjob?jk=94ebe939dc7067dd
+https://in.indeed.com/viewjob?jk=9589414b31c3ed0d
 https://in.indeed.com/viewjob?jk=95ac905bf297a0e4
 https://in.indeed.com/viewjob?jk=95cad75934798038
 https://in.indeed.com/viewjob?jk=96e280f9718cb0c7
@@ -624,6 +629,7 @@ https://in.indeed.com/viewjob?jk=b5044a0fc6c37410
 https://in.indeed.com/viewjob?jk=b58fd14d7ea625c9
 https://in.indeed.com/viewjob?jk=b62704bb7013b497
 https://in.indeed.com/viewjob?jk=b6ac1ca09e6a577d
+https://in.indeed.com/viewjob?jk=b6eede4ccc7f3d65
 https://in.indeed.com/viewjob?jk=b6efa054ad4240e5
 https://in.indeed.com/viewjob?jk=b737094f3f9ef566
 https://in.indeed.com/viewjob?jk=b7eabffe0bb24e0e
@@ -643,6 +649,7 @@ https://in.indeed.com/viewjob?jk=bd318e3709228224
 https://in.indeed.com/viewjob?jk=bd77bef35146c43b
 https://in.indeed.com/viewjob?jk=bd868786c22ca8f0
 https://in.indeed.com/viewjob?jk=bdd19ff99413a480
+https://in.indeed.com/viewjob?jk=be046743d54189f0
 https://in.indeed.com/viewjob?jk=be1b4eb49f68d313
 https://in.indeed.com/viewjob?jk=be53330bba7fd13b
 https://in.indeed.com/viewjob?jk=be69a4151420b09b
@@ -1474,6 +1481,7 @@ https://www.naukri.com/job-listings-product-owner-accenture-solutions-pvt-ltd-pu
 https://www.naukri.com/job-listings-product-owner-amtech-software-bengaluru-4-to-9-years-201126030843
 https://www.naukri.com/job-listings-product-owner-autosar-adas-international-shift-6-pm-to-3-am-aptiv-bengaluru-10-to-15-years-251126015878
 https://www.naukri.com/job-listings-product-owner-callesto-hyderabad-10-to-15-years-261126030906
+https://www.naukri.com/job-listings-product-owner-card-fraud-payments-authentication-synechron-technologies-pvt-ltd-pune-bengaluru-10-to-13-years-041226931284
 https://www.naukri.com/job-listings-product-owner-cgi-bengaluru-8-to-13-years-041126017317
 https://www.naukri.com/job-listings-product-owner-devops-alstom-transportation-bengaluru-10-to-20-years-301126035529
 https://www.naukri.com/job-listings-product-owner-embedded-automotive-larsen-toubro-l-t-pune-11-to-20-years-241126026239
