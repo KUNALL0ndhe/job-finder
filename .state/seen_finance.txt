@@ -339,6 +339,7 @@ https://in.indeed.com/viewjob?jk=31733547ff3fe555
 https://in.indeed.com/viewjob?jk=319203256f3312fe
 https://in.indeed.com/viewjob?jk=323e4722288fa6e8
 https://in.indeed.com/viewjob?jk=32c7711287fe0b11
+https://in.indeed.com/viewjob?jk=32fbb7a47050029f
 https://in.indeed.com/viewjob?jk=334c22b5dfe7260f
 https://in.indeed.com/viewjob?jk=338fb9eb53b807c2
 https://in.indeed.com/viewjob?jk=33eab4c5c81cfb2d
@@ -844,6 +845,7 @@ https://in.indeed.com/viewjob?jk=dcd8e932d8b5f277
 https://in.indeed.com/viewjob?jk=dd469977dc0ba1b4
 https://in.indeed.com/viewjob?jk=dd9239a8067177b4
 https://in.indeed.com/viewjob?jk=ddee307da46b4e21
+https://in.indeed.com/viewjob?jk=dec7e6c4006f26ff
 https://in.indeed.com/viewjob?jk=dfa61ed5d2647000
 https://in.indeed.com/viewjob?jk=e07199a9821d216e
 https://in.indeed.com/viewjob?jk=e0d526b97cf57640
@@ -1472,6 +1474,7 @@ https://www.naukri.com/job-listings-lead-business-analyst-solenis-hyderabad-5-to
 https://www.naukri.com/job-listings-lead-equity-research-analyst-consumer-sector-intellectual-capital-hr-consulting-mumbai-all-areas-10-to-17-years-291126004507
 https://www.naukri.com/job-listings-lead-equity-research-analyst-healthcare-intellectual-capital-hr-consulting-mumbai-all-areas-8-to-13-years-291126004453
 https://www.naukri.com/job-listings-lead-equity-research-analyst-intellectual-capital-hr-consulting-mumbai-all-areas-10-to-16-years-181126000080
+https://www.naukri.com/job-listings-lead-product-data-analyst-pegasus-knowledge-solutions-pksi-hyderabad-bengaluru-10-to-20-years-290726034980
 https://www.naukri.com/job-listings-lead-risk-catastrophe-analyst-crescendo-global-leadership-hiring-india-gurugram-8-to-12-years-261126011958
 https://www.naukri.com/job-listings-lead-senior-business-analyst-capital-markets-epam-systems-hyderabad-pune-bengaluru-8-to-12-years-161026027429
 https://www.naukri.com/job-listings-lead-senior-business-analyst-corporate-actions-epam-systems-pune-8-to-12-years-161026027448
