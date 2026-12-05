@@ -367,6 +367,7 @@ https://in.indeed.com/viewjob?jk=3b9702be40cc77ad
 https://in.indeed.com/viewjob?jk=3bee11d98c334fe7
 https://in.indeed.com/viewjob?jk=3c23341b87ec6519
 https://in.indeed.com/viewjob?jk=3c3ac42fe231121c
+https://in.indeed.com/viewjob?jk=3c550909950339e7
 https://in.indeed.com/viewjob?jk=3c8e2e2917aa4a80
 https://in.indeed.com/viewjob?jk=3c98d5d2fc47c5df
 https://in.indeed.com/viewjob?jk=3ccb16029457da69
@@ -687,6 +688,7 @@ https://in.indeed.com/viewjob?jk=a6fff63e2cf6f478
 https://in.indeed.com/viewjob?jk=a70920eac662317c
 https://in.indeed.com/viewjob?jk=a7235129c2b7ced7
 https://in.indeed.com/viewjob?jk=a76c9870681f98a1
+https://in.indeed.com/viewjob?jk=a7aaf25f653ccd8a
 https://in.indeed.com/viewjob?jk=a80a676bee32fdd1
 https://in.indeed.com/viewjob?jk=a8270a6151b1de1c
 https://in.indeed.com/viewjob?jk=a831b0ab7d25455a
@@ -788,6 +790,7 @@ https://in.indeed.com/viewjob?jk=c57e2a2b5a01fc7d
 https://in.indeed.com/viewjob?jk=c5fad96d53cd7b08
 https://in.indeed.com/viewjob?jk=c5fed9479074dc7c
 https://in.indeed.com/viewjob?jk=c6143890b874786e
+https://in.indeed.com/viewjob?jk=c6f947b78a122430
 https://in.indeed.com/viewjob?jk=c79f9f0f1c2adb60
 https://in.indeed.com/viewjob?jk=c921ec27ab5d2c71
 https://in.indeed.com/viewjob?jk=cb09ba67382ea8b9
@@ -1233,6 +1236,7 @@ https://www.naukri.com/job-listings-delivery-operations-analyst-accenture-soluti
 https://www.naukri.com/job-listings-delivery-operations-senior-analyst-accenture-solutions-pvt-ltd-bengaluru-5-to-8-years-041226923661
 https://www.naukri.com/job-listings-delivery-operations-senior-analyst-accenture-solutions-pvt-ltd-bengaluru-5-to-8-years-261126929938
 https://www.naukri.com/job-listings-delivery-operations-senior-analyst-accenture-solutions-pvt-ltd-bengaluru-5-to-8-years-271126917942
+https://www.naukri.com/job-listings-delivery-operations-senior-analyst-accenture-solutions-pvt-ltd-gurugram-5-to-8-years-041226923746
 https://www.naukri.com/job-listings-delivery-operations-senior-analyst-accenture-solutions-pvt-ltd-gurugram-5-to-8-years-251126919403
 https://www.naukri.com/job-listings-derivative-trade-support-crisil-mumbai-pune-4-to-7-years-011226019415
 https://www.naukri.com/job-listings-digital-content-management-sr-analyst-accenture-solutions-pvt-ltd-mumbai-5-to-8-years-041226923320
