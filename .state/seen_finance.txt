@@ -390,6 +390,7 @@ https://in.indeed.com/viewjob?jk=410ebacef80aa68d
 https://in.indeed.com/viewjob?jk=411915488fbbeeeb
 https://in.indeed.com/viewjob?jk=413a4480f5b6177c
 https://in.indeed.com/viewjob?jk=4178cef6b05cbf91
+https://in.indeed.com/viewjob?jk=41fd1bb202b02241
 https://in.indeed.com/viewjob?jk=425f7df9426afccf
 https://in.indeed.com/viewjob?jk=430bdcc11ab3a439
 https://in.indeed.com/viewjob?jk=4311641686c3ab10
@@ -428,6 +429,7 @@ https://in.indeed.com/viewjob?jk=4ce6332d4445f0b6
 https://in.indeed.com/viewjob?jk=4cff5d5cc93fbcd9
 https://in.indeed.com/viewjob?jk=4dc737f9b76e28e2
 https://in.indeed.com/viewjob?jk=4dc9a433abc0998f
+https://in.indeed.com/viewjob?jk=4dd14743a09517ef
 https://in.indeed.com/viewjob?jk=4de4da21068be7fe
 https://in.indeed.com/viewjob?jk=4e6b14486a9b0275
 https://in.indeed.com/viewjob?jk=4eae2519a43dcbf9
@@ -1199,6 +1201,7 @@ https://www.naukri.com/job-listings-collateral-operations-analyst-natwest-digita
 https://www.naukri.com/job-listings-collection-semi-voice-senior-analyst-us-shift-7-pm-4-am-oracle-bengaluru-2-to-5-years-010621001810
 https://www.naukri.com/job-listings-commercial-credit-analyst-required-in-mnc-rotational-shift-sigma-allied-services-chenani-1-to-3-years-041226020234
 https://www.naukri.com/job-listings-commodity-analyst-motilal-oswal-financial-services-mofsl-mumbai-all-areas-2-to-7-years-011226014109
+https://www.naukri.com/job-listings-commodity-research-analyst-master-capital-service-ltd-central-delhi-mastertrust-new-delhi-2-to-7-years-051226013359
 https://www.naukri.com/job-listings-commodity-technical-research-analyst-ventura-securities-thane-3-to-6-years-211026004410
 https://www.naukri.com/job-listings-compliance-control-testing-analyst-nlb-services-bengaluru-10-to-20-years-011226011656
 https://www.naukri.com/job-listings-consultant-fund-solutions-restructuring-india-kroll-llc-mumbai-new-delhi-2-to-5-years-261126911447
@@ -1372,6 +1375,7 @@ https://www.naukri.com/job-listings-fraud-chargeback-dispute-analyst-us-banking-
 https://www.naukri.com/job-listings-fraud-chargeback-dispute-analyst-us-banking-process-shashwath-solution-pune-5-to-7-years-031226933958
 https://www.naukri.com/job-listings-fraud-chargeback-dispute-analyst-us-banking-process-shashwath-solution-pune-5-to-7-years-041226927089
 https://www.naukri.com/job-listings-french-language-expert-senior-analyst-kyc-aml-eclerx-navi-mumbai-1-to-5-years-041226032724
+https://www.naukri.com/job-listings-front-office-investment-lead-analyst-careernet-hyderabad-5-to-8-years-051226012630
 https://www.naukri.com/job-listings-front-office-investment-senior-analyst-careernet-hyderabad-3-to-5-years-021226020802
 https://www.naukri.com/job-listings-front-office-investment-senior-analyst-careernet-hyderabad-3-to-5-years-231126007340
 https://www.naukri.com/job-listings-functional-business-analyst-exp-fund-accounting-hybrid-intelli-search-services-mumbai-all-areas-3-to-8-years-161026014642
@@ -1480,6 +1484,7 @@ https://www.naukri.com/job-listings-kyc-analyst-international-kyc-tp-chennai-1-t
 https://www.naukri.com/job-listings-kyc-analyst-periodic-review-kiya-ai-mumbai-suburban-thane-navi-mumbai-4-to-5-years-291026030158
 https://www.naukri.com/job-listings-l2-monitoring-analyst-curl-tech-bengaluru-3-to-6-years-261126034004
 https://www.naukri.com/job-listings-lead-analyst-ar-fmc-technologies-india-pvt-ltd-noida-3-to-7-years-261026925226
+https://www.naukri.com/job-listings-lead-analyst-investment-middle-office-operations-careernet-hyderabad-5-to-8-years-051226012608
 https://www.naukri.com/job-listings-lead-analyst-principal-analyst-associate-director-credit-quadrangle-gurugram-5-to-10-years-251126021632
 https://www.naukri.com/job-listings-lead-analyst-senior-analyst-crisil-limited-mumbai-pune-chennai-7-to-12-years-041226012290
 https://www.naukri.com/job-listings-lead-business-analyst-capital-markets-credit-risk-epam-systems-gurugram-bengaluru-8-to-12-years-021226047746
@@ -1923,6 +1928,7 @@ https://www.naukri.com/job-listings-team-manager-digital-sales-sbi-securities-sb
 https://www.naukri.com/job-listings-team-member-senior-team-member-private-equity-fund-accounting-coforge-hyderabad-1-to-5-years-211026025636
 https://www.naukri.com/job-listings-techno-functional-business-analyst-mumbai-andheri-east-intelli-search-services-mumbai-all-areas-3-to-8-years-141126007472
 https://www.naukri.com/job-listings-technology-market-research-analyst-greyb-mohali-1-to-4-years-021226047641
+https://www.naukri.com/job-listings-territory-manager-aditya-birla-sun-life-pension-funds-gurgaon-aditya-birla-sun-life-pension-fund-management-ltd-gurugram-4-to-5-years-051226013617
 https://www.naukri.com/job-listings-test-analyst-workday-finance-cognizant-chennai-6-to-8-years-041226033045
 https://www.naukri.com/job-listings-tev-analyst-stalwarts-servicios-mumbai-all-areas-5-to-10-years-011226025527
 https://www.naukri.com/job-listings-tl-senior-analyst-fp-a-golden-opportunities-gurugram-2-to-7-years-031126921614
