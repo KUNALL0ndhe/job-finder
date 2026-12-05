@@ -507,6 +507,7 @@ https://in.indeed.com/viewjob?jk=6b6c85111fcc1fb6
 https://in.indeed.com/viewjob?jk=6c1eefd59ef8ea0f
 https://in.indeed.com/viewjob?jk=6c279759502a45ff
 https://in.indeed.com/viewjob?jk=6c899f458890b772
+https://in.indeed.com/viewjob?jk=6c9e16d7b538fa88
 https://in.indeed.com/viewjob?jk=6cade090bf6be575
 https://in.indeed.com/viewjob?jk=6d571766495e7fff
 https://in.indeed.com/viewjob?jk=6db786cab9128f88
@@ -1349,6 +1350,7 @@ https://www.naukri.com/job-listings-financial-planning-analyst-capgemini-pune-2-
 https://www.naukri.com/job-listings-financial-planning-analyst-conviction-hr-gurugram-4-to-6-years-041226032014
 https://www.naukri.com/job-listings-financial-planning-analyst-female-candidates-only-amphenol-socapex-pune-5-to-10-years-271126039307
 https://www.naukri.com/job-listings-financial-planning-analyst-freshers-new-delhi-white-bulb-technologies-india-new-delhi-0-to-0-years-271126042701
+https://www.naukri.com/job-listings-financial-planning-analyst-future-domain-gurugram-9-to-14-years-051226014586
 https://www.naukri.com/job-listings-financial-planning-analyst-gp-strategies-chennai-4-to-8-years-011226016639
 https://www.naukri.com/job-listings-financial-planning-analyst-husk-power-systems-noida-4-to-9-years-101126006929
 https://www.naukri.com/job-listings-financial-planning-analyst-imaginators-try-going-beyond-gurugram-delhi-ncr-5-to-8-years-041226030803
@@ -1702,6 +1704,7 @@ https://www.naukri.com/job-listings-sales-prog-incentive-mgmt-sr-analyst-inc-acc
 https://www.naukri.com/job-listings-sales-quality-analyst-regalix-bengaluru-5-to-10-years-041226032021
 https://www.naukri.com/job-listings-sap-fico-senior-analyst-ab2-consulting-pune-9-to-14-years-041226022417
 https://www.naukri.com/job-listings-sbi-home-loan-sales-officer-sbicap-securities-sbicap-securities-bhavnagar-ahmedabad-rajkot-1-to-6-years-031226040943
+https://www.naukri.com/job-listings-sbi-securities-hiring-for-home-loan-sales-executive-jharkhand-sbicap-securities-deoghar-jamshedpur-ranchi-1-to-6-years-051226014728
 https://www.naukri.com/job-listings-sbi-securities-hiring-nri-relationship-manager-i-pune-sbicap-securities-pune-2-to-5-years-021226015526
 https://www.naukri.com/job-listings-securities-lending-analyst-apexon-hyderabad-1-to-5-years-241126016042
 https://www.naukri.com/job-listings-securities-operations-associate-ii-fis-global-business-solutions-india-pvt-ltd-hyderabad-1-to-3-years-031126928822

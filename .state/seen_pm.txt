@@ -501,6 +501,7 @@ https://in.indeed.com/viewjob?jk=7ac6a41ef899af27
 https://in.indeed.com/viewjob?jk=7ace1fd7fb1c6f1c
 https://in.indeed.com/viewjob?jk=7b7c557dcef766c7
 https://in.indeed.com/viewjob?jk=7c2a313a5a80bd53
+https://in.indeed.com/viewjob?jk=7c398dd1343ac5f2
 https://in.indeed.com/viewjob?jk=7cb5c5b431253c59
 https://in.indeed.com/viewjob?jk=7cc8b61a18a43d69
 https://in.indeed.com/viewjob?jk=7d0b17af3340f463
@@ -648,6 +649,7 @@ https://in.indeed.com/viewjob?jk=b420ada59d6bf060
 https://in.indeed.com/viewjob?jk=b5044a0fc6c37410
 https://in.indeed.com/viewjob?jk=b58fd14d7ea625c9
 https://in.indeed.com/viewjob?jk=b62704bb7013b497
+https://in.indeed.com/viewjob?jk=b638c37939c245a5
 https://in.indeed.com/viewjob?jk=b6ac1ca09e6a577d
 https://in.indeed.com/viewjob?jk=b6eede4ccc7f3d65
 https://in.indeed.com/viewjob?jk=b6efa054ad4240e5
@@ -903,9 +905,11 @@ https://nl.indeed.com/viewjob?jk=f3db8444fc346049
 https://nl.indeed.com/viewjob?jk=f66c4420b02b6268
 https://nl.indeed.com/viewjob?jk=f6f401cd63a24986
 https://www.naukri.com/job-listings-aem-product-manager-infinites-hr-services-pune-hyderabad-pune-bengaluru-8-to-11-years-301126007637
+https://www.naukri.com/job-listings-agm-dgm-product-manager-horizontal-turning-lathe-htl-ventures-hrd-centre-bengaluru-15-to-24-years-051226014734
 https://www.naukri.com/job-listings-ai-agent-product-manager-nxtwave-disruptive-technologies-hiring-for-client-noida-3-to-5-years-281126015106
 https://www.naukri.com/job-listings-ai-agent-product-manager-voice-ai-squadstack-noida-delhi-ncr-3-to-6-years-271126018761
 https://www.naukri.com/job-listings-ai-business-analyst-deloitte-shared-services-india-mumbai-all-areas-4-to-9-years-221026011189
+https://www.naukri.com/job-listings-ai-business-analyst-pan-india-capgemini-pune-bengaluru-mumbai-all-areas-12-to-16-years-051226014632
 https://www.naukri.com/job-listings-ai-ml-product-owner-data-analytics-bean-hr-consulting-noida-pune-delhi-ncr-18-to-24-years-301126034277
 https://www.naukri.com/job-listings-ai-product-analyst-platinus-technologies-private-limited-gurugram-2-to-6-years-301026925747
 https://www.naukri.com/job-listings-ai-product-analyst-platinus-technologies-private-limited-mumbai-2-to-6-years-301026925724
@@ -1053,6 +1057,7 @@ https://www.naukri.com/job-listings-business-analyst-iris-software-noida-pune-gu
 https://www.naukri.com/job-listings-business-analyst-itish-businesses-solutions-hyderabad-chennai-bengaluru-7-to-12-years-031226042558
 https://www.naukri.com/job-listings-business-analyst-jamsticks-india-bengaluru-2-to-6-years-150926025275
 https://www.naukri.com/job-listings-business-analyst-jarus-technologies-hyderabad-4-to-9-years-040425024090
+https://www.naukri.com/job-listings-business-analyst-justo-realfintech-mumbai-all-areas-4-to-7-years-051226014315
 https://www.naukri.com/job-listings-business-analyst-k-raheja-corp-mumbai-5-to-10-years-251126032343
 https://www.naukri.com/job-listings-business-analyst-kaycee-enterprises-gurugram-6-to-11-years-261126036282
 https://www.naukri.com/job-listings-business-analyst-kiya-ai-mumbai-navi-mumbai-5-to-10-years-021226014941
@@ -1421,6 +1426,7 @@ https://www.naukri.com/job-listings-product-manager-i-principal-global-services-
 https://www.naukri.com/job-listings-product-manager-ibig-hdfc-bank-limited-mumbai-0-to-1-years-031226022483
 https://www.naukri.com/job-listings-product-manager-ifieldsmart-technology-llp-nashik-5-to-10-years-161126016575
 https://www.naukri.com/job-listings-product-manager-ii-technical-product-owner-7-eleven-corporate-services-bengaluru-5-to-7-years-261126043499
+https://www.naukri.com/job-listings-product-manager-immediate-joiners-navikenz-india-pune-gurugram-bengaluru-10-to-19-years-051226014236
 https://www.naukri.com/job-listings-product-manager-immediate-joiners-navikenz-india-pune-gurugram-bengaluru-10-to-20-years-031226039632
 https://www.naukri.com/job-listings-product-manager-impact-guru-bengaluru-5-to-14-years-031226942681
 https://www.naukri.com/job-listings-product-manager-indiamart-noida-3-to-5-years-041226017535
