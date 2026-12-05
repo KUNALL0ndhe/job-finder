@@ -802,6 +802,7 @@ https://in.indeed.com/viewjob?jk=c6143890b874786e
 https://in.indeed.com/viewjob?jk=c6f947b78a122430
 https://in.indeed.com/viewjob?jk=c79f9f0f1c2adb60
 https://in.indeed.com/viewjob?jk=c921ec27ab5d2c71
+https://in.indeed.com/viewjob?jk=c9e8c78b42d89af0
 https://in.indeed.com/viewjob?jk=cb09ba67382ea8b9
 https://in.indeed.com/viewjob?jk=cbbe39f1f3fe9c2d
 https://in.indeed.com/viewjob?jk=cc1e7565b26187ab
@@ -1160,6 +1161,7 @@ https://www.naukri.com/job-listings-business-analyst-loan-iq-processq-india-beng
 https://www.naukri.com/job-listings-business-analyst-newgen-mumbai-all-areas-3-to-4-years-301126005961
 https://www.naukri.com/job-listings-business-analyst-rampup-techno-solutions-chennai-0-to-1-years-301126005159
 https://www.naukri.com/job-listings-business-analyst-securities-leading-payments-wissen-technology-pvt-ltd-bangalore-rural-8-to-12-years-271126041288
+https://www.naukri.com/job-listings-business-analyst-sme-bangalore-orcapod-consulting-services-bengaluru-4-to-7-years-051226015894
 https://www.naukri.com/job-listings-business-analyst-techno-functional-mumbai-andheri-east-hybrid-intelli-search-services-mumbai-all-areas-3-to-8-years-131126010253
 https://www.naukri.com/job-listings-business-analyst-teleperformance-global-business-private-limited-gurugram-0-to-5-years-281026925193
 https://www.naukri.com/job-listings-business-analyst-trade-finance-supply-chain-finance-anyworks-in-bengaluru-9-to-10-years-271126920323
@@ -1460,6 +1462,7 @@ https://www.naukri.com/job-listings-insurance-operations-senior-analyst-accentur
 https://www.naukri.com/job-listings-internal-auditor-analyst-senior-analyst-manager-f2f-interview-symphoni-hr-navi-mumbai-5-to-10-years-271126011172
 https://www.naukri.com/job-listings-internal-control-senior-analyst-hitachi-energy-india-limited-bengaluru-2-to-4-years-031126912805
 https://www.naukri.com/job-listings-international-kyc-analyst-tp-chennai-1-to-3-years-170826016139
+https://www.naukri.com/job-listings-international-kyc-analyst-tp-chennai-1-to-4-years-080926028698
 https://www.naukri.com/job-listings-international-kyc-analyst-tp-chennai-1-to-5-years-170826015797
 https://www.naukri.com/job-listings-international-voice-senior-analyst-nlb-services-noida-0-to-5-years-080926015935
 https://www.naukri.com/job-listings-international-voice-sr-analyst-nlb-services-noida-1-to-6-years-231126007800

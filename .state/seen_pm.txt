@@ -769,6 +769,7 @@ https://in.indeed.com/viewjob?jk=e7668ac9b9654847
 https://in.indeed.com/viewjob?jk=e82fe926bdf48ee7
 https://in.indeed.com/viewjob?jk=e89a8ad73dc3085f
 https://in.indeed.com/viewjob?jk=e89b91d7bdd784ab
+https://in.indeed.com/viewjob?jk=e9272f80a96456ff
 https://in.indeed.com/viewjob?jk=e9706905cb547f0c
 https://in.indeed.com/viewjob?jk=e9a9d1867a3c050e
 https://in.indeed.com/viewjob?jk=e9b67e7db38f4d21
@@ -1147,6 +1148,7 @@ https://www.naukri.com/job-listings-business-analyst-shashwath-solution-pune-8-t
 https://www.naukri.com/job-listings-business-analyst-shree-ram-swaroop-digital-technology-pvt-ltd-lucknow-gurugram-3-to-6-years-250724010433
 https://www.naukri.com/job-listings-business-analyst-simplify-healthcare-pune-2-to-4-years-021226048630
 https://www.naukri.com/job-listings-business-analyst-simplify-healthcare-pune-3-to-6-years-011226030130
+https://www.naukri.com/job-listings-business-analyst-sme-bangalore-orcapod-consulting-services-bengaluru-4-to-7-years-051226015894
 https://www.naukri.com/job-listings-business-analyst-sme-in-life-insurance-shashwath-solution-noida-5-to-10-years-031226931076
 https://www.naukri.com/job-listings-business-analyst-software-development-vishleshan-software-mumbai-1-to-3-years-031226046765
 https://www.naukri.com/job-listings-business-analyst-specialist-sg-india-bengaluru-8-to-13-years-121126016872
@@ -1485,6 +1487,7 @@ https://www.naukri.com/job-listings-product-manager-redbus-bengaluru-2-to-5-year
 https://www.naukri.com/job-listings-product-manager-reliance-life-sciences-rls-navi-mumbai-4-to-9-years-251126033062
 https://www.naukri.com/job-listings-product-manager-retail-asset-cross-sell-bharat-banking-axis-bank-mumbai-all-areas-7-to-10-years-131026047476
 https://www.naukri.com/job-listings-product-manager-retention-apollo-hospitals-hyderabad-bengaluru-4-to-8-years-220426019354
+https://www.naukri.com/job-listings-product-manager-rusan-pharma-mumbai-3-to-8-years-051226015817
 https://www.naukri.com/job-listings-product-manager-sap-mdg-upman-placements-mumbai-suburban-navi-mumbai-mumbai-all-areas-8-to-13-years-251126029229
 https://www.naukri.com/job-listings-product-manager-scf-jana-small-finance-bank-bengaluru-5-to-8-years-031226027319
 https://www.naukri.com/job-listings-product-manager-scf-tyger-capital-private-limited-navi-mumbai-juinagar-4-to-7-years-251126923446
@@ -1658,6 +1661,7 @@ https://www.naukri.com/job-listings-senior-product-owner-liquidity-management-bo
 https://www.naukri.com/job-listings-senior-product-owner-mallow-technologies-karur-coimbatore-5-to-10-years-261126034266
 https://www.naukri.com/job-listings-senior-product-owner-service-and-supervision-ivr-lpl-financial-hyderabad-8-to-12-years-031126011818
 https://www.naukri.com/job-listings-senior-technical-product-manager-boku-mumbai-5-to-7-years-271126920524
+https://www.naukri.com/job-listings-senior-technical-product-manager-hcltech-noida-chennai-bengaluru-11-to-16-years-051226015810
 https://www.naukri.com/job-listings-senior-technical-product-manager-optum-global-solutions-india-private-limited-hyderabad-5-to-10-years-021226950182
 https://www.naukri.com/job-listings-senior-technical-product-manager-optum-global-solutions-india-private-limited-noida-7-to-11-years-301126911880
 https://www.naukri.com/job-listings-senior-technical-product-manager-optum-noida-hyderabad-gurugram-10-to-15-years-021126011160
