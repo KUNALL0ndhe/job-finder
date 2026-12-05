@@ -225,6 +225,7 @@ https://in.indeed.com/viewjob?jk=02f8ca55f78675ba
 https://in.indeed.com/viewjob?jk=0392e8d9a0edfd69
 https://in.indeed.com/viewjob?jk=03c9e8917af7de9a
 https://in.indeed.com/viewjob?jk=04648520c4446a94
+https://in.indeed.com/viewjob?jk=04c9254d22a09afb
 https://in.indeed.com/viewjob?jk=058a10069f80692a
 https://in.indeed.com/viewjob?jk=06bc3ae96a9e9fed
 https://in.indeed.com/viewjob?jk=06c5baa139062512
@@ -966,6 +967,7 @@ https://www.naukri.com/job-listings-business-analyst-banking-hexaware-technologi
 https://www.naukri.com/job-listings-business-analyst-banking-infogrowth-mumbai-all-areas-8-to-10-years-300326006121
 https://www.naukri.com/job-listings-business-analyst-bdo-india-delhi-ncr-5-to-8-years-041226021528
 https://www.naukri.com/job-listings-business-analyst-bdo-india-mumbai-all-areas-1-to-5-years-180926012041
+https://www.naukri.com/job-listings-business-analyst-bfsi-capital-market-team-mumbai-5-to-6-years-051226012255
 https://www.naukri.com/job-listings-business-analyst-bfsi-domain-valuedx-technologies-pune-3-to-6-years-011226023199
 https://www.naukri.com/job-listings-business-analyst-bicc-ergo-technology-services-mumbai-3-to-5-years-081026018082
 https://www.naukri.com/job-listings-business-analyst-bicc-ergo-technology-services-mumbai-3-to-6-years-081026018082
@@ -1122,6 +1124,7 @@ https://www.naukri.com/job-listings-business-analyst-sap-hybris-hyderabad-locati
 https://www.naukri.com/job-listings-business-analyst-search-advisers-services-guj-mumbai-3-to-6-years-271126021886
 https://www.naukri.com/job-listings-business-analyst-securities-leading-payments-wissen-technology-pvt-ltd-bangalore-rural-8-to-12-years-271126041288
 https://www.naukri.com/job-listings-business-analyst-selective-global-search-mumbai-1-to-4-years-021226021962
+https://www.naukri.com/job-listings-business-analyst-senior-business-analyst-vaps-technosoft-bengaluru-2-to-7-years-051226010505
 https://www.naukri.com/job-listings-business-analyst-servicenow-grc-vivid-edge-corp-bengaluru-5-to-8-years-301126017834
 https://www.naukri.com/job-listings-business-analyst-servicenow-itsm-cmdb-itam-reve-cloud-inc-bengaluru-5-to-8-years-261126912369
 https://www.naukri.com/job-listings-business-analyst-servicenow-itsm-cmdb-itam-reve-cloud-inc-bengaluru-bengaluru-5-to-8-years-261126917212
@@ -1595,6 +1598,7 @@ https://www.naukri.com/job-listings-senior-business-analyst-techno-functional-te
 https://www.naukri.com/job-listings-senior-business-analyst-thyrocare-navi-mumbai-3-to-6-years-061126012188
 https://www.naukri.com/job-listings-senior-business-analyst-valuelabs-pune-5-to-10-years-261126010009
 https://www.naukri.com/job-listings-senior-business-analyst-virtual-gain-technology-pune-5-to-7-years-021226013492
+https://www.naukri.com/job-listings-senior-business-analyst-virtusa-hyderabad-chennai-bengaluru-7-to-11-years-051226010412
 https://www.naukri.com/job-listings-senior-business-analyst-with-azure-devops-luxoft-india-llp-mumbai-pune-chennai-8-to-13-years-031126918606
 https://www.naukri.com/job-listings-senior-business-analyst-wroots-global-hyderabad-chennai-bengaluru-10-to-20-years-011226012658
 https://www.naukri.com/job-listings-senior-business-analyst-zen-data-shastra-bengaluru-3-to-7-years-031226034230

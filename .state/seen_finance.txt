@@ -251,6 +251,7 @@ https://in.indeed.com/viewjob?jk=1812ab44b955520b
 https://in.indeed.com/viewjob?jk=18b05401398b30fc
 https://in.indeed.com/viewjob?jk=18b5831e69b8777b
 https://in.indeed.com/viewjob?jk=1a2fc27edaea3e4a
+https://in.indeed.com/viewjob?jk=1abef048bde54c8e
 https://in.indeed.com/viewjob?jk=1ae879961c159d16
 https://in.indeed.com/viewjob?jk=1ae93e3b48ccd709
 https://in.indeed.com/viewjob?jk=1b880558ef13e021
@@ -755,6 +756,7 @@ https://in.indeed.com/viewjob?jk=b8e2f9a1e942cb1c
 https://in.indeed.com/viewjob?jk=b91b7a1b818d37f1
 https://in.indeed.com/viewjob?jk=b946b11d2b5c191e
 https://in.indeed.com/viewjob?jk=b965d7b73171f674
+https://in.indeed.com/viewjob?jk=b996b3dd6ceac7de
 https://in.indeed.com/viewjob?jk=b9a54a3955e2518f
 https://in.indeed.com/viewjob?jk=b9bf9beb03167278
 https://in.indeed.com/viewjob?jk=ba111851f827eff3
@@ -1127,6 +1129,7 @@ https://www.naukri.com/job-listings-brand-marketing-analyst-ws-atkins-india-priv
 https://www.naukri.com/job-listings-bu-fp-a-financial-analyst-cp-o-hitachi-energy-india-limited-bengaluru-6-to-10-years-031126918690
 https://www.naukri.com/job-listings-budget-analyst-aavas-financiers-jaipur-1-to-3-years-110226010249
 https://www.naukri.com/job-listings-business-advisory-senior-analyst-accenture-solutions-pvt-ltd-hyderabad-5-to-8-years-301126910911
+https://www.naukri.com/job-listings-business-analyst-bfsi-capital-market-team-mumbai-5-to-6-years-051226012255
 https://www.naukri.com/job-listings-business-analyst-black-turtle-mumbai-all-areas-3-to-8-years-301126036115
 https://www.naukri.com/job-listings-business-analyst-bridge-global-kochi-5-to-8-years-011026013488
 https://www.naukri.com/job-listings-business-analyst-calypso-coforge-gurugram-7-to-12-years-041226020997
@@ -1211,6 +1214,7 @@ https://www.naukri.com/job-listings-corporate-kyc-analyst-pwc-acceleration-cente
 https://www.naukri.com/job-listings-corporate-treasury-operations-ct-settlements-analyst-goldman-sachs-bengaluru-2-to-5-years-201126504477
 https://www.naukri.com/job-listings-cp-cost-analyst-syngenta-pune-3-to-7-years-301126008593
 https://www.naukri.com/job-listings-cpq-senior-analyst-acs-song-accenture-solutions-pvt-ltd-hyderabad-3-to-5-years-271126918354
+https://www.naukri.com/job-listings-credit-analyst-ca-fresher-s-ofb-tech-mumbai-0-to-1-years-051226012151
 https://www.naukri.com/job-listings-credit-analyst-ca-fresher-s-oxyzo-financial-services-gurugram-0-to-1-years-031226045380
 https://www.naukri.com/job-listings-credit-analyst-corporates-crisil-limited-pune-1-to-3-years-011226031635
 https://www.naukri.com/job-listings-credit-analyst-credit-estimates-crisil-limited-pune-1-to-3-years-011226031635
@@ -1614,6 +1618,7 @@ https://www.naukri.com/job-listings-quality-analyst-independent-recruitment-cons
 https://www.naukri.com/job-listings-quality-analyst-lead-generation-executive-team-leader-career-maker-consultancy-gurugram-1-to-5-years-271126931294
 https://www.naukri.com/job-listings-quality-analyst-lead-generation-executive-team-leader-career-maker-consultancy-noida-1-to-5-years-261126939234
 https://www.naukri.com/job-listings-quality-analyst-lead-generation-executive-team-leader-career-maker-consultancy-pune-1-to-5-years-271126931272
+https://www.naukri.com/job-listings-quality-analyst-policybazaar-gurugram-1-to-6-years-051226011486
 https://www.naukri.com/job-listings-quality-analyst-telecaller-fernandez-foundation-hyderabad-3-to-5-years-281126009274
 https://www.naukri.com/job-listings-quality-analyst-teleperformance-global-business-private-limited-gurugram-0-to-5-years-281026925187
 https://www.naukri.com/job-listings-quality-analyst-virtues-r-d-hyderabad-5-to-10-years-021226019203
@@ -1912,6 +1917,7 @@ https://www.naukri.com/job-listings-tcs-business-analyst-projects-business-analy
 https://www.naukri.com/job-listings-team-lead-ar-analyst-rapid-care-chennai-6-to-8-years-291126001076
 https://www.naukri.com/job-listings-team-lead-corporate-actions-factentry-data-solutions-private-limited-madurai-tiruppur-salem-chennai-tiruchirappalli-coimbatore-5-to-10-years-251126505320
 https://www.naukri.com/job-listings-team-lead-fund-accounting-mutual-fund-gravitas-technology-mumbai-all-areas-5-to-8-years-240326037108
+https://www.naukri.com/job-listings-team-lead-quality-analyst-shining-stars-institution-travels-bengaluru-1-to-6-years-051226012099
 https://www.naukri.com/job-listings-team-lead-sr-billing-analyst-only-immediate-joiners-venpa-staffing-bengaluru-7-to-12-years-070826013402
 https://www.naukri.com/job-listings-team-manager-digital-sales-sbi-securities-sbicap-securities-mumbai-3-to-5-years-251126030713
 https://www.naukri.com/job-listings-team-member-senior-team-member-private-equity-fund-accounting-coforge-hyderabad-1-to-5-years-211026025636
