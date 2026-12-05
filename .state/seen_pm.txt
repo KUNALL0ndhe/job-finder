@@ -11,6 +11,7 @@ https://de.indeed.com/viewjob?jk=1c1ed90fdd7e30da
 https://de.indeed.com/viewjob?jk=1ca04898c037f31c
 https://de.indeed.com/viewjob?jk=1ca3f5050907c47b
 https://de.indeed.com/viewjob?jk=1d0d510ad21fa7d6
+https://de.indeed.com/viewjob?jk=1f066de7f2a1efd2
 https://de.indeed.com/viewjob?jk=1fdd0c4310c11f98
 https://de.indeed.com/viewjob?jk=21021c560f630bcd
 https://de.indeed.com/viewjob?jk=2f7780ea7a875f7a
@@ -53,6 +54,7 @@ https://de.indeed.com/viewjob?jk=5e7ad5fa08f15ba3
 https://de.indeed.com/viewjob?jk=5f3a53e54d02cb8d
 https://de.indeed.com/viewjob?jk=5ffa64ece3f2038c
 https://de.indeed.com/viewjob?jk=613ed8bb619135b0
+https://de.indeed.com/viewjob?jk=61a5dcb99aa04407
 https://de.indeed.com/viewjob?jk=6394762ac8f24537
 https://de.indeed.com/viewjob?jk=64ae1bc98837071b
 https://de.indeed.com/viewjob?jk=68271942bab679ac
@@ -415,6 +417,7 @@ https://in.indeed.com/viewjob?jk=559dec85ee2cf506
 https://in.indeed.com/viewjob?jk=55d9e8d809517413
 https://in.indeed.com/viewjob?jk=55e02a40e3e2ac96
 https://in.indeed.com/viewjob?jk=578aaf6ef1b18c7f
+https://in.indeed.com/viewjob?jk=579d71efc138ab38
 https://in.indeed.com/viewjob?jk=57e386b7f117cd17
 https://in.indeed.com/viewjob?jk=581f0585bd7f28ee
 https://in.indeed.com/viewjob?jk=58bb6e686c3066f3
@@ -935,6 +938,7 @@ https://www.naukri.com/job-listings-associate-product-manager-vivaconnect-mumbai
 https://www.naukri.com/job-listings-associate-product-owner-bread-financial-bengaluru-1-to-2-years-261126507090
 https://www.naukri.com/job-listings-associate-technical-product-manager-interviewpanel-bengaluru-1-to-4-years-301126035731
 https://www.naukri.com/job-listings-avp-director-general-manager-manager-product-management-benovymed-healthcare-private-limited-gurugram-4-to-9-years-231126913704
+https://www.naukri.com/job-listings-avp-loan-iq-business-analyst-talent-hr-networks-bengaluru-5-to-10-years-051226009325
 https://www.naukri.com/job-listings-ba-sr-business-analyst-capital-markets-sql-regulatory-reporting-epam-systems-pune-gurugram-coimbatore-5-to-8-years-021226051075
 https://www.naukri.com/job-listings-basel-pra-regulatory-reporting-business-analyst-deloitte-shared-services-india-gurugram-8-to-13-years-021126014992
 https://www.naukri.com/job-listings-bfsi-and-business-analyst-orcapod-consulting-services-pune-10-to-16-years-011226016633
