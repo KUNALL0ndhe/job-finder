@@ -696,6 +696,7 @@ https://in.indeed.com/viewjob?jk=c0468d0faf5a9f73
 https://in.indeed.com/viewjob?jk=c0e20c7fd52030e0
 https://in.indeed.com/viewjob?jk=c137c4a8ce12cd60
 https://in.indeed.com/viewjob?jk=c1afe5cf16355dd2
+https://in.indeed.com/viewjob?jk=c2535f5266fbbd8f
 https://in.indeed.com/viewjob?jk=c2c49da008ae62fa
 https://in.indeed.com/viewjob?jk=c2ce7c2ec1e905c8
 https://in.indeed.com/viewjob?jk=c2dcc2e8f4e97c37
@@ -980,6 +981,7 @@ https://www.naukri.com/job-listings-business-analyst-arubhi-international-mumbai
 https://www.naukri.com/job-listings-business-analyst-associate-orcapod-consulting-services-gurugram-1-to-2-years-250826026522
 https://www.naukri.com/job-listings-business-analyst-automation-tester-visource-hr-bengaluru-4-to-8-years-301126036278
 https://www.naukri.com/job-listings-business-analyst-automotive-golden-opportunities-pvt-ltd-pune-chennai-bengaluru-6-to-11-years-261026906664
+https://www.naukri.com/job-listings-business-analyst-aviation-contact-center-training-environment-nlb-services-noida-8-to-12-years-061226003596
 https://www.naukri.com/job-listings-business-analyst-avp-natwest-digital-services-india-pvt-ltd-bengaluru-5-to-9-years-261126913163
 https://www.naukri.com/job-listings-business-analyst-b2b-integration-cma-cgm-chennai-mumbai-all-areas-6-to-8-years-271126016322
 https://www.naukri.com/job-listings-business-analyst-bajaj-finance-limited-pune-1-to-3-years-261126942363
@@ -1475,6 +1477,7 @@ https://www.naukri.com/job-listings-product-manager-microfinance-psl-skillventor
 https://www.naukri.com/job-listings-product-manager-msme-commercial-lending-newgen-noida-6-to-8-years-011226021972
 https://www.naukri.com/job-listings-product-manager-mutual-funds-choice-international-mumbai-3-to-5-years-251126029805
 https://www.naukri.com/job-listings-product-manager-navlakha-management-services-mumbai-all-areas-5-to-10-years-261126032982
+https://www.naukri.com/job-listings-product-manager-neo-wealth-bengaluru-mumbai-all-areas-3-to-8-years-061226003561
 https://www.naukri.com/job-listings-product-manager-new-data-solutions-power-products-bizdeed-hr-solutions-bengaluru-8-to-13-years-021226043760
 https://www.naukri.com/job-listings-product-manager-nexturn-hyderabad-bengaluru-6-to-11-years-031226032563
 https://www.naukri.com/job-listings-product-manager-nido-machineries-gurugram-6-to-10-years-041226012757
