@@ -510,6 +510,7 @@ https://in.indeed.com/viewjob?jk=7c398dd1343ac5f2
 https://in.indeed.com/viewjob?jk=7cb5c5b431253c59
 https://in.indeed.com/viewjob?jk=7cc8b61a18a43d69
 https://in.indeed.com/viewjob?jk=7d0b17af3340f463
+https://in.indeed.com/viewjob?jk=7dafd48fda304976
 https://in.indeed.com/viewjob?jk=7f25ee063fa54b97
 https://in.indeed.com/viewjob?jk=7f4b160bd84f29bc
 https://in.indeed.com/viewjob?jk=7f4c0a7834f81f2f
@@ -764,6 +765,7 @@ https://in.indeed.com/viewjob?jk=e108235e2d04d6c2
 https://in.indeed.com/viewjob?jk=e13319afbe621860
 https://in.indeed.com/viewjob?jk=e14c68723c6576f4
 https://in.indeed.com/viewjob?jk=e1c04b3f4eafc879
+https://in.indeed.com/viewjob?jk=e24c12d19009327b
 https://in.indeed.com/viewjob?jk=e2c0e0171d1dc05d
 https://in.indeed.com/viewjob?jk=e315ee92d87bbf5c
 https://in.indeed.com/viewjob?jk=e37d06d5c59e095f
@@ -1458,6 +1460,7 @@ https://www.naukri.com/job-listings-product-manager-invok-hr-nagpur-10-to-15-yea
 https://www.naukri.com/job-listings-product-manager-iot-cloud-platform-kone-elevator-india-pvt-ltd-chennai-6-to-11-years-031226012266
 https://www.naukri.com/job-listings-product-manager-js-jobstick-technologies-hyderabad-chennai-16-to-22-years-261126031799
 https://www.naukri.com/job-listings-product-manager-kemin-industries-chennai-10-to-15-years-281026033632
+https://www.naukri.com/job-listings-product-manager-knockzip-pvt-ltd-kolkata-3-to-8-years-061226002149
 https://www.naukri.com/job-listings-product-manager-kotak-mahindra-bank-bengaluru-3-to-6-years-011226018298
 https://www.naukri.com/job-listings-product-manager-krayr-solutions-hyderabad-3-to-8-years-041226021731
 https://www.naukri.com/job-listings-product-manager-krayr-solutions-hyderabad-6-to-11-years-041226021731
