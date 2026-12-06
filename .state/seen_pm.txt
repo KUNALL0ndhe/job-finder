@@ -164,6 +164,7 @@ https://de.indeed.com/viewjob?jk=e80d754be35c1030
 https://de.indeed.com/viewjob?jk=e9ea04beb1176352
 https://de.indeed.com/viewjob?jk=ea53bf094d0a1ea1
 https://de.indeed.com/viewjob?jk=efc4796688b4b916
+https://de.indeed.com/viewjob?jk=f038e3a2e7814a57
 https://de.indeed.com/viewjob?jk=f1c4294bf5039ad5
 https://de.indeed.com/viewjob?jk=f4a9c74c0f3c8a40
 https://de.indeed.com/viewjob?jk=f72eb046c88e667c
@@ -920,6 +921,7 @@ https://www.naukri.com/job-listings-agm-dgm-product-manager-horizontal-turning-l
 https://www.naukri.com/job-listings-ai-agent-product-manager-nxtwave-disruptive-technologies-hiring-for-client-noida-3-to-5-years-281126015106
 https://www.naukri.com/job-listings-ai-agent-product-manager-voice-ai-squadstack-noida-delhi-ncr-3-to-6-years-271126018761
 https://www.naukri.com/job-listings-ai-business-analyst-deloitte-shared-services-india-mumbai-all-areas-4-to-9-years-221026011189
+https://www.naukri.com/job-listings-ai-business-analyst-opusys-technologies-noida-0-to-1-years-061226002631
 https://www.naukri.com/job-listings-ai-business-analyst-pan-india-capgemini-pune-bengaluru-mumbai-all-areas-12-to-16-years-051226014632
 https://www.naukri.com/job-listings-ai-ml-product-owner-data-analytics-bean-hr-consulting-noida-pune-delhi-ncr-18-to-24-years-301126034277
 https://www.naukri.com/job-listings-ai-product-analyst-platinus-technologies-private-limited-gurugram-2-to-6-years-301026925747
@@ -1495,6 +1497,7 @@ https://www.naukri.com/job-listings-product-manager-pune-amor-management-consult
 https://www.naukri.com/job-listings-product-manager-r-k-bansal-finance-gurugram-3-to-7-years-261126016373
 https://www.naukri.com/job-listings-product-manager-ramaiah-capital-pvt-ltd-bengaluru-2-to-5-years-021226024478
 https://www.naukri.com/job-listings-product-manager-real-estate-b-placed-consulting-gurugram-8-to-12-years-301126017986
+https://www.naukri.com/job-listings-product-manager-really-connect-as-lucknow-5-to-10-years-061226002329
 https://www.naukri.com/job-listings-product-manager-recommendations-growth-iimjobs-info-edge-noida-4-to-6-years-091026027136
 https://www.naukri.com/job-listings-product-manager-redbus-bengaluru-2-to-5-years-011226030392
 https://www.naukri.com/job-listings-product-manager-reliance-life-sciences-rls-navi-mumbai-4-to-9-years-251126033062
