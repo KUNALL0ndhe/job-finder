@@ -173,9 +173,11 @@ https://ie.indeed.com/viewjob?jk=f70025625c127b10
 https://ie.indeed.com/viewjob?jk=f8d46256b7643eda
 https://ie.indeed.com/viewjob?jk=faa398ad774a2f79
 https://ie.indeed.com/viewjob?jk=fbfac0cdfe5ba61c
+https://ie.indeed.com/viewjob?jk=fe67db30977784b4
 https://ie.indeed.com/viewjob?jk=ffaaeada0f64576f
 https://in.indeed.com/viewjob?jk=00cd6de21b7b1a69
 https://in.indeed.com/viewjob?jk=011402d106a9d1c9
+https://in.indeed.com/viewjob?jk=0153daebfedec3b5
 https://in.indeed.com/viewjob?jk=017eef6b7a0707ee
 https://in.indeed.com/viewjob?jk=018adb5f8c72de01
 https://in.indeed.com/viewjob?jk=018d099d5f5f4e36
@@ -359,6 +361,7 @@ https://in.indeed.com/viewjob?jk=3229f60ce251e8b3
 https://in.indeed.com/viewjob?jk=323e4722288fa6e8
 https://in.indeed.com/viewjob?jk=32c7711287fe0b11
 https://in.indeed.com/viewjob?jk=32fbb7a47050029f
+https://in.indeed.com/viewjob?jk=3337da8e2ee15e70
 https://in.indeed.com/viewjob?jk=334c22b5dfe7260f
 https://in.indeed.com/viewjob?jk=338fb9eb53b807c2
 https://in.indeed.com/viewjob?jk=33eab4c5c81cfb2d
@@ -610,6 +613,7 @@ https://in.indeed.com/viewjob?jk=7feed3605c28b75a
 https://in.indeed.com/viewjob?jk=80dfbf40eca1f41c
 https://in.indeed.com/viewjob?jk=8136125cd75ddcff
 https://in.indeed.com/viewjob?jk=8143906161075c5f
+https://in.indeed.com/viewjob?jk=819d2b91bf4fa734
 https://in.indeed.com/viewjob?jk=81aefff795733e45
 https://in.indeed.com/viewjob?jk=8219326269d79c6b
 https://in.indeed.com/viewjob?jk=82e3afd9b316330a
@@ -1430,6 +1434,7 @@ https://www.naukri.com/job-listings-financial-analyst-tipping-mr-pink-gurugram-4
 https://www.naukri.com/job-listings-financial-analyst-uv-sankalp-enterprises-mumbai-mumbai-mumbai-suburban-mumbai-all-areas-1-to-6-years-041226027350
 https://www.naukri.com/job-listings-financial-analyst-voice-ais-business-solution-gurugram-1-to-5-years-081026050321
 https://www.naukri.com/job-listings-financial-analyst-walk-in-eclerx-pune-0-to-1-years-041226020174
+https://www.naukri.com/job-listings-financial-analyst-wenwomen-entrepreneur-network-mumbai-3-to-8-years-081226000452
 https://www.naukri.com/job-listings-financial-analyst-with-automation-intellics-global-services-pune-bengaluru-8-to-12-years-031226021038
 https://www.naukri.com/job-listings-financial-analyst-ws-atkins-india-private-limited-bengaluru-3-to-6-years-051126926802
 https://www.naukri.com/job-listings-financial-business-controller-fpna-analyst-team-lead-manager-demographic-hr-services-new-delhi-gurugram-delhi-ncr-10-to-20-years-221026011043
