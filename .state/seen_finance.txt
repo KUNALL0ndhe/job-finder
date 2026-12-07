@@ -217,6 +217,7 @@ https://in.indeed.com/viewjob?jk=0f4794f0bbd77288
 https://in.indeed.com/viewjob?jk=0f8aabf4f0f3392b
 https://in.indeed.com/viewjob?jk=1015d398dbd22613
 https://in.indeed.com/viewjob?jk=102da205e266655e
+https://in.indeed.com/viewjob?jk=102f4beec96c1bdc
 https://in.indeed.com/viewjob?jk=104ccfd056c2a048
 https://in.indeed.com/viewjob?jk=104f19e36c07cfe3
 https://in.indeed.com/viewjob?jk=10a61a96e2b42421
@@ -304,6 +305,7 @@ https://in.indeed.com/viewjob?jk=2684b077f92d19c2
 https://in.indeed.com/viewjob?jk=26e3e174ba61dd99
 https://in.indeed.com/viewjob?jk=2719b1c8cfdbf21a
 https://in.indeed.com/viewjob?jk=27ae961e7dfdefa1
+https://in.indeed.com/viewjob?jk=286ad1adeab40e74
 https://in.indeed.com/viewjob?jk=286eed4b93574c94
 https://in.indeed.com/viewjob?jk=2889fc75062f3eb1
 https://in.indeed.com/viewjob?jk=2944708e795ba64c
@@ -457,6 +459,7 @@ https://in.indeed.com/viewjob?jk=5298672d60624308
 https://in.indeed.com/viewjob?jk=52a59504417a1519
 https://in.indeed.com/viewjob?jk=535bd4db2dd6f6cd
 https://in.indeed.com/viewjob?jk=53a12e4528101533
+https://in.indeed.com/viewjob?jk=53b7fbca7dd9ec30
 https://in.indeed.com/viewjob?jk=543e4fbcca9af3cf
 https://in.indeed.com/viewjob?jk=544027d2f27b49bb
 https://in.indeed.com/viewjob?jk=553986489abe3bd0
@@ -679,6 +682,7 @@ https://in.indeed.com/viewjob?jk=9c533ce329585954
 https://in.indeed.com/viewjob?jk=9cfcdab78d44ccf2
 https://in.indeed.com/viewjob?jk=9d747c0a380d5081
 https://in.indeed.com/viewjob?jk=9e4c09450b590ec9
+https://in.indeed.com/viewjob?jk=9e96cb490aa8e12d
 https://in.indeed.com/viewjob?jk=9f241cbc9fd80e84
 https://in.indeed.com/viewjob?jk=9f294cc07d4060c9
 https://in.indeed.com/viewjob?jk=a0a49d49229cd2cd
@@ -725,6 +729,7 @@ https://in.indeed.com/viewjob?jk=aaa627ce1d5ccb2c
 https://in.indeed.com/viewjob?jk=abb9f54e6a664d5d
 https://in.indeed.com/viewjob?jk=ac09f1b2ceceee22
 https://in.indeed.com/viewjob?jk=ac5668a8974cf683
+https://in.indeed.com/viewjob?jk=ac90d83cff3ce34f
 https://in.indeed.com/viewjob?jk=acf1ec29afdd51f0
 https://in.indeed.com/viewjob?jk=ad6dd09833c5af94
 https://in.indeed.com/viewjob?jk=adc0926b9bcbd92a
@@ -815,6 +820,7 @@ https://in.indeed.com/viewjob?jk=c6f947b78a122430
 https://in.indeed.com/viewjob?jk=c79f9f0f1c2adb60
 https://in.indeed.com/viewjob?jk=c921ec27ab5d2c71
 https://in.indeed.com/viewjob?jk=c9e8c78b42d89af0
+https://in.indeed.com/viewjob?jk=ca1845ee4fc8aeb3
 https://in.indeed.com/viewjob?jk=cb09ba67382ea8b9
 https://in.indeed.com/viewjob?jk=cbbe39f1f3fe9c2d
 https://in.indeed.com/viewjob?jk=cc1e7565b26187ab
@@ -1050,6 +1056,7 @@ https://www.naukri.com/job-listings-aml-and-kyc-analyst-sightspectrum-hyderabad-
 https://www.naukri.com/job-listings-analyst-asset-movement-golden-opportunities-pvt-ltd-hyderabad-3-to-8-years-301026915206
 https://www.naukri.com/job-listings-analyst-associate-investment-banking-agri-chemicals-nuvama-wealth-and-investment-mumbai-all-areas-1-to-2-years-071226003919
 https://www.naukri.com/job-listings-analyst-associate-manager-qci-delhi-ncr-1-to-5-years-271126041861
+https://www.naukri.com/job-listings-analyst-audit-naukri-e-hire-campaign-pune-1-to-3-years-071226008663
 https://www.naukri.com/job-listings-analyst-bank-of-tokyo-mitsubishi-ufj-ltd-bengaluru-2-to-11-years-271126504811
 https://www.naukri.com/job-listings-analyst-business-consulting-risk-ami-cns-risk-ernst-young-llp-mumbai-3-to-8-years-011226929433
 https://www.naukri.com/job-listings-analyst-business-consulting-risk-chs-cns-risk-ernst-young-llp-gurugram-3-to-8-years-011226929329
@@ -1105,6 +1112,7 @@ https://www.naukri.com/job-listings-analyst-shubham-housing-development-finance-
 https://www.naukri.com/job-listings-analyst-special-gov-customers-tata-communications-ltd-mumbai-2-to-4-years-281026912265
 https://www.naukri.com/job-listings-analyst-sr-analyst-corporate-trust-and-transfer-anaptyss-noida-2-to-7-years-041226503880
 https://www.naukri.com/job-listings-analyst-trade-finance-power-gas-renewables-trafigura-mumbai-0-to-5-years-301126031499
+https://www.naukri.com/job-listings-analyst-tresvista-financial-services-gurugram-0-to-2-years-071226007210
 https://www.naukri.com/job-listings-analyst-tresvista-financial-services-pune-0-to-2-years-031226010947
 https://www.naukri.com/job-listings-analyst-vestas-chennai-5-to-9-years-061226002910
 https://www.naukri.com/job-listings-analyst-vivriti-capital-mumbai-1-to-6-years-251126503045
@@ -1192,6 +1200,7 @@ https://www.naukri.com/job-listings-business-development-financial-analyst-blue-
 https://www.naukri.com/job-listings-business-finance-analyst-k12-techno-services-bengaluru-1-to-4-years-250826012102
 https://www.naukri.com/job-listings-business-finance-analyst-mumbai-insolutionsglobal-in-solutions-global-isg-mumbai-3-to-4-years-021226016020
 https://www.naukri.com/job-listings-business-finance-senior-analyst-deutsche-bank-mumbai-all-areas-4-to-9-years-281126015671
+https://www.naukri.com/job-listings-business-intelligence-analyst-aarvi-encon-mumbai-all-areas-6-to-10-years-071226006272
 https://www.naukri.com/job-listings-business-operations-analyst-acceptance-network-reporting-fiserv-thane-pune-3-to-6-years-041226026787
 https://www.naukri.com/job-listings-business-operations-analyst-konnectark-hyderabad-4-to-9-years-271126040131
 https://www.naukri.com/job-listings-business-operations-analyst-least-cost-routing-lcr-support-function-fiserv-thane-pune-3-to-6-years-041226026087
@@ -1264,6 +1273,7 @@ https://www.naukri.com/job-listings-data-analyst-bangla-speaker-india-peroptyx-d
 https://www.naukri.com/job-listings-data-analyst-ey-pune-bengaluru-delhi-ncr-5-to-8-years-090926012020
 https://www.naukri.com/job-listings-data-analyst-finance-accounts-tgt-fuel-technologies-gurugram-2-to-3-years-031226031554
 https://www.naukri.com/job-listings-data-analyst-fresher-jobaaj-com-pune-bengaluru-mumbai-all-areas-0-to-2-years-071226002636
+https://www.naukri.com/job-listings-data-analyst-livetech-india-mumbai-0-to-1-years-071226016040
 https://www.naukri.com/job-listings-data-engineer-data-analyst-sql-python-excel-jero-technologies-mumbai-pune-5-to-10-years-271126922075
 https://www.naukri.com/job-listings-data-it-cost-analyst-bnp-paribas-chennai-5-to-10-years-041226015052
 https://www.naukri.com/job-listings-delivery-lead-delivery-manager-real-estate-fund-accounting-acuity-analytics-gurugram-bengaluru-4-to-9-years-121126035120
@@ -1380,6 +1390,7 @@ https://www.naukri.com/job-listings-financial-planning-analyst-future-domain-gur
 https://www.naukri.com/job-listings-financial-planning-analyst-gp-strategies-chennai-4-to-8-years-011226016639
 https://www.naukri.com/job-listings-financial-planning-analyst-husk-power-systems-noida-4-to-9-years-101126006929
 https://www.naukri.com/job-listings-financial-planning-analyst-imaginators-try-going-beyond-gurugram-delhi-ncr-5-to-8-years-041226030803
+https://www.naukri.com/job-listings-financial-planning-analyst-imaginators-try-going-beyond-new-delhi-gurugram-5-to-9-years-071226006422
 https://www.naukri.com/job-listings-financial-planning-analyst-imaginators-try-going-beyond-noida-gurugram-delhi-ncr-1-to-6-years-301126006433
 https://www.naukri.com/job-listings-financial-planning-analyst-msn-group-hyderabad-0-to-3-years-051226016569
 https://www.naukri.com/job-listings-financial-planning-analyst-think-people-solutions-hyderabad-bengaluru-6-to-11-years-301126001855
@@ -1598,6 +1609,7 @@ https://www.naukri.com/job-listings-mutual-funds-support-executive-customer-supp
 https://www.naukri.com/job-listings-nism-research-analyst-stockyaari-technologies-noida-1-to-5-years-010926019268
 https://www.naukri.com/job-listings-ntt-data-ii-hiring-ii-senior-fund-accountant-private-equity-ntt-data-inc-hyderabad-gurugram-6-to-8-years-041226014763
 https://www.naukri.com/job-listings-offboarding-analyst-ubs-india-hyderabad-3-to-8-years-041226502394
+https://www.naukri.com/job-listings-officer-credit-portfolio-intmd-analyst-crisil-limited-chennai-gurugram-3-to-7-years-071226007127
 https://www.naukri.com/job-listings-open-end-fund-analytics-specialist-performance-attribution-synechron-technologies-pvt-ltd-hyderabad-6-to-11-years-041226931570
 https://www.naukri.com/job-listings-opening-for-research-analyst-in-formulation-ar-d-department-biophore-hyderabad-2-to-6-years-261126015681
 https://www.naukri.com/job-listings-operations-analyst-barclays-shared-services-mumbai-2-to-5-years-161126503823
@@ -1718,12 +1730,14 @@ https://www.naukri.com/job-listings-research-analyst-shashwath-solution-noida-15
 https://www.naukri.com/job-listings-research-analyst-shashwath-solution-pune-0-to-1-years-031226933887
 https://www.naukri.com/job-listings-research-analyst-shashwath-solution-pune-0-to-1-years-041226926875
 https://www.naukri.com/job-listings-research-analyst-shashwath-solution-pune-15-to-19-years-041226926786
+https://www.naukri.com/job-listings-research-analyst-trainee-dart-info-services-bengaluru-0-to-1-years-071226007152
 https://www.naukri.com/job-listings-research-analyst-zigram-gurugram-0-to-1-years-140426019387
 https://www.naukri.com/job-listings-revenue-analyst-talentstream-bengaluru-1-to-5-years-021226051798
 https://www.naukri.com/job-listings-risk-analyst-construction-finance-mumbai-management-2000-placements-and-recruitments-mumbai-suburban-navi-mumbai-mumbai-all-areas-4-to-9-years-011226032628
 https://www.naukri.com/job-listings-risk-manager-mutual-fund-intellectual-capital-hr-consulting-mumbai-all-areas-5-to-10-years-021226050499
 https://www.naukri.com/job-listings-rms-independence-supervising-analyst-am-1-ernst-young-llp-gurugram-7-to-8-years-011226928146
 https://www.naukri.com/job-listings-roster-analyst-oyo-gurugram-3-to-6-years-051026013334
+https://www.naukri.com/job-listings-rtr-domain-sme-sr-analyst-role-us-uk-shifts-gurgaon-imaginators-try-going-beyond-gurugram-delhi-ncr-3-to-8-years-240625009974
 https://www.naukri.com/job-listings-s-c-global-network-ai-data-strategy-senior-analyst-accenture-solutions-pvt-ltd-pune-2-to-3-years-301126910338
 https://www.naukri.com/job-listings-s-c-gn-sc-e-vcr-rsvc-analyst-accenture-solutions-pvt-ltd-gurugram-1-to-3-years-191126923218
 https://www.naukri.com/job-listings-s-op-analyst-gemba-concepts-hyderabad-2-to-4-years-191126027385
@@ -1771,6 +1785,7 @@ https://www.naukri.com/job-listings-senior-analyst-business-consulting-risk-ami-
 https://www.naukri.com/job-listings-senior-analyst-business-valuation-role-anlage-infotech-gurugram-2-to-3-years-271126005824
 https://www.naukri.com/job-listings-senior-analyst-claim-specialist-black-and-white-business-solutions-mumbai-pune-bengaluru-3-to-5-years-011226011786
 https://www.naukri.com/job-listings-senior-analyst-claims-specialist-gallagher-mumbai-7-to-9-years-041226028666
+https://www.naukri.com/job-listings-senior-analyst-communications-qrate-solution-hyderabad-2-to-3-years-071226003871
 https://www.naukri.com/job-listings-senior-analyst-communications-qrate-solution-patna-2-to-3-years-071226003871
 https://www.naukri.com/job-listings-senior-analyst-cyber-security-operations-lpl-financial-hyderabad-7-to-11-years-021126025691
 https://www.naukri.com/job-listings-senior-analyst-data-compliance-dpdp-ifrs-3i-infotech-thane-4-to-9-years-011226013982
@@ -1809,6 +1824,7 @@ https://www.naukri.com/job-listings-senior-analyst-liquidity-risk-reporting-cris
 https://www.naukri.com/job-listings-senior-analyst-logistics-controller-global-scf-fp-a-kraft-heinz-bengaluru-7-to-10-years-271126056077
 https://www.naukri.com/job-listings-senior-analyst-market-research-and-business-intelligence-european-company-hyderabad-chennai-bengaluru-4-to-9-years-041226000233
 https://www.naukri.com/job-listings-senior-analyst-metro-global-solution-center-pune-5-to-9-years-011226026627
+https://www.naukri.com/job-listings-senior-analyst-nav-reconciliation-eclerx-navi-mumbai-1-to-3-years-071226009420
 https://www.naukri.com/job-listings-senior-analyst-otm-spotshine-consulting-delhi-hyderabad-8-to-12-years-251126027284
 https://www.naukri.com/job-listings-senior-analyst-otm-spotshine-consulting-delhi-pune-bengaluru-delhi-ncr-5-to-7-years-251126016689
 https://www.naukri.com/job-listings-senior-analyst-payroll-indian-bangalore-bdo-india-bengaluru-1-to-6-years-271126010795
@@ -1846,6 +1862,7 @@ https://www.naukri.com/job-listings-senior-analyst-workday-reporting-select-sour
 https://www.naukri.com/job-listings-senior-associate-private-equity-fund-accounting-apex-group-pune-gurugram-bengaluru-5-to-10-years-021226016216
 https://www.naukri.com/job-listings-senior-associate-product-operations-reference-data-intercontinental-exchange-ice-hyderabad-2-to-5-years-301126035741
 https://www.naukri.com/job-listings-senior-bcp-dr-analyst-cdk-global-hyderabad-6-to-11-years-011226032993
+https://www.naukri.com/job-listings-senior-benefits-realization-analyst-net-connect-bengaluru-6-to-9-years-071226006777
 https://www.naukri.com/job-listings-senior-business-analyst-advisory-and-proposition-aladdin-wealth-luxoft-india-llp-mumbai-pune-chennai-5-to-9-years-031126918663
 https://www.naukri.com/job-listings-senior-business-analyst-bajaj-finance-limited-pune-4-to-6-years-051126933831
 https://www.naukri.com/job-listings-senior-business-analyst-broadridge-capital-markets-kk-software-associates-pune-bengaluru-8-to-10-years-041226010767
@@ -1984,6 +2001,7 @@ https://www.naukri.com/job-listings-trade-support-analyst-with-capital-markets-e
 https://www.naukri.com/job-listings-trade-support-specialist-bcforward-bangalore-rural-bengaluru-2-to-7-years-251126025881
 https://www.naukri.com/job-listings-trade-transaction-reporting-analyst-natwest-digital-services-india-pvt-ltd-chennai-gurugram-bengaluru-chennai-bengaluru-gurugram-0-to-5-years-271126916664
 https://www.naukri.com/job-listings-transaction-analyst-fraud-investigation-tech-mahindra-chandigarh-hyderabad-0-to-5-years-261126034097
+https://www.naukri.com/job-listings-transaction-monitoring-analyst-bct-consulting-bengaluru-2-to-5-years-071226008863
 https://www.naukri.com/job-listings-transaction-monitoring-analyst-buzzworks-business-services-bengaluru-4-to-9-years-041226011297
 https://www.naukri.com/job-listings-transaction-monitoring-analyst-teamware-solutions-bengaluru-3-to-7-years-021226046977
 https://www.naukri.com/job-listings-transaction-monitoring-analyst-teamware-solutions-bengaluru-3-to-8-years-041226013453
