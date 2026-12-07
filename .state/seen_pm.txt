@@ -70,6 +70,7 @@ https://de.indeed.com/viewjob?jk=6cd530877b039b8f
 https://de.indeed.com/viewjob?jk=6e176b73c124f659
 https://de.indeed.com/viewjob?jk=769cba42adcf9ec8
 https://de.indeed.com/viewjob?jk=775dcf50017994c8
+https://de.indeed.com/viewjob?jk=77be4d75783d0803
 https://de.indeed.com/viewjob?jk=77d7c5ea08f5c3fd
 https://de.indeed.com/viewjob?jk=78867a50613beed8
 https://de.indeed.com/viewjob?jk=789edc6b611dc860
@@ -679,6 +680,7 @@ https://in.indeed.com/viewjob?jk=b38e09065ad8d3e3
 https://in.indeed.com/viewjob?jk=b3e45b3c37508f2b
 https://in.indeed.com/viewjob?jk=b420ada59d6bf060
 https://in.indeed.com/viewjob?jk=b5044a0fc6c37410
+https://in.indeed.com/viewjob?jk=b536b4204418f774
 https://in.indeed.com/viewjob?jk=b58fd14d7ea625c9
 https://in.indeed.com/viewjob?jk=b62704bb7013b497
 https://in.indeed.com/viewjob?jk=b638c37939c245a5
@@ -1009,6 +1011,7 @@ https://www.naukri.com/job-listings-business-analyst-1-squadstack-noida-1-to-3-y
 https://www.naukri.com/job-listings-business-analyst-5gen-educon-vijayawada-0-to-2-years-271126036951
 https://www.naukri.com/job-listings-business-analyst-accenture-solutions-pvt-ltd-bengaluru-3-to-8-years-251126920684
 https://www.naukri.com/job-listings-business-analyst-access-healthcare-chennai-4-to-6-years-011226012958
+https://www.naukri.com/job-listings-business-analyst-accounting-product-control-capco-pune-gurugram-bengaluru-7-to-12-years-071226032879
 https://www.naukri.com/job-listings-business-analyst-ai-products-digital-solutions-rodic-consultants-new-delhi-5-to-10-years-071226023684
 https://www.naukri.com/job-listings-business-analyst-airport-operations-digiquad-solutions-new-delhi-7-to-9-years-261126019310
 https://www.naukri.com/job-listings-business-analyst-ait-global-pune-3-to-8-years-011226032070
