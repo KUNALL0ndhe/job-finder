@@ -812,6 +812,7 @@ https://in.indeed.com/viewjob?jk=f1fc90a2516cb23a
 https://in.indeed.com/viewjob?jk=f2502d2e12e2696f
 https://in.indeed.com/viewjob?jk=f294972be693895c
 https://in.indeed.com/viewjob?jk=f3573bff52671684
+https://in.indeed.com/viewjob?jk=f460267d26b86960
 https://in.indeed.com/viewjob?jk=f489969b4367a88d
 https://in.indeed.com/viewjob?jk=f5b1916034fedbe2
 https://in.indeed.com/viewjob?jk=f5c2a5575bd7740b
@@ -874,6 +875,7 @@ https://nl.indeed.com/viewjob?jk=62694e0525d50316
 https://nl.indeed.com/viewjob?jk=6344776509c25ce7
 https://nl.indeed.com/viewjob?jk=64504bcfef71e4c6
 https://nl.indeed.com/viewjob?jk=6621ead11eb6c51d
+https://nl.indeed.com/viewjob?jk=6b69dfbb25ed22d4
 https://nl.indeed.com/viewjob?jk=6f3e75df3ad866c3
 https://nl.indeed.com/viewjob?jk=7155c08e503e45fe
 https://nl.indeed.com/viewjob?jk=733ac58105491461
@@ -1556,6 +1558,7 @@ https://www.naukri.com/job-listings-product-owner-embedded-automotive-larsen-tou
 https://www.naukri.com/job-listings-product-owner-engineering-applications-vanderlande-industries-private-limited-pune-11-to-15-years-021226020602
 https://www.naukri.com/job-listings-product-owner-exl-new-delhi-gurugram-delhi-ncr-7-to-12-years-251126008062
 https://www.naukri.com/job-listings-product-owner-exposure-to-ai-genai-healthcare-solutions-is-preferred-innova-solutions-noida-hyderabad-bengaluru-10-to-12-years-271126057046
+https://www.naukri.com/job-listings-product-owner-guidewire-insurance-crescendo-global-leadership-hiring-india-gurugram-5-to-9-years-071226002002
 https://www.naukri.com/job-listings-product-owner-hr-tech-workforce-platforms-srv-headhunt-surat-5-to-9-years-011226013068
 https://www.naukri.com/job-listings-product-owner-idexcel-hyderabad-10-to-12-years-021226026503
 https://www.naukri.com/job-listings-product-owner-impelsys-bengaluru-9-to-14-years-011126003139
