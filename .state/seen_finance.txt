@@ -126,6 +126,7 @@ https://ie.indeed.com/viewjob?jk=7a32b9c75cb51f56
 https://ie.indeed.com/viewjob?jk=7ca728193e6455c6
 https://ie.indeed.com/viewjob?jk=80da3eaf4d4230ff
 https://ie.indeed.com/viewjob?jk=84f8773aa969f45f
+https://ie.indeed.com/viewjob?jk=86c5e79e9f75b0fd
 https://ie.indeed.com/viewjob?jk=878d4d8eb2270063
 https://ie.indeed.com/viewjob?jk=8811041f2f7d2b48
 https://ie.indeed.com/viewjob?jk=8c2117d03b0caa78
@@ -549,6 +550,7 @@ https://in.indeed.com/viewjob?jk=6f31722cc61c3f57
 https://in.indeed.com/viewjob?jk=6f5228d15e099147
 https://in.indeed.com/viewjob?jk=6fff642aea1f759c
 https://in.indeed.com/viewjob?jk=7031ae2018882f47
+https://in.indeed.com/viewjob?jk=706d51ce5ca3940b
 https://in.indeed.com/viewjob?jk=706def555c181228
 https://in.indeed.com/viewjob?jk=708594c8ccf8e440
 https://in.indeed.com/viewjob?jk=708714fc80778b1a
@@ -596,6 +598,7 @@ https://in.indeed.com/viewjob?jk=7bb4023185873da7
 https://in.indeed.com/viewjob?jk=7c3f2f31b592d6d5
 https://in.indeed.com/viewjob?jk=7cc45fbec5744718
 https://in.indeed.com/viewjob?jk=7ccb1838daec98f4
+https://in.indeed.com/viewjob?jk=7d05a5b96535097e
 https://in.indeed.com/viewjob?jk=7d2a9a3fc75c0591
 https://in.indeed.com/viewjob?jk=7daddc9bb943d46e
 https://in.indeed.com/viewjob?jk=7e49ef3a4a2bd5cc
@@ -686,8 +689,10 @@ https://in.indeed.com/viewjob?jk=9747d5def104ae7e
 https://in.indeed.com/viewjob?jk=975de0f159dbee7c
 https://in.indeed.com/viewjob?jk=97d2b542204e0557
 https://in.indeed.com/viewjob?jk=983e31ff9d155a3b
+https://in.indeed.com/viewjob?jk=985e51edc2c5ea96
 https://in.indeed.com/viewjob?jk=988aa4d15a10c231
 https://in.indeed.com/viewjob?jk=98e216b5846e1037
+https://in.indeed.com/viewjob?jk=9932d95172af6e20
 https://in.indeed.com/viewjob?jk=997dadf9755aa8f8
 https://in.indeed.com/viewjob?jk=99bd396df70f8ab5
 https://in.indeed.com/viewjob?jk=99dfd688190871b8
@@ -1338,6 +1343,7 @@ https://www.naukri.com/job-listings-derivative-trade-support-crisil-limited-mumb
 https://www.naukri.com/job-listings-derivative-trade-support-crisil-mumbai-pune-4-to-7-years-011226019415
 https://www.naukri.com/job-listings-digital-content-management-sr-analyst-accenture-solutions-pvt-ltd-mumbai-5-to-8-years-041226923320
 https://www.naukri.com/job-listings-digitial-product-management-sr-analyst-pepsico-global-business-services-india-llp-hyderabad-gurugram-9-to-14-years-031126929104
+https://www.naukri.com/job-listings-dp-operations-trade-settlement-shriram-financial-services-mumbai-all-areas-2-to-7-years-051126024711
 https://www.naukri.com/job-listings-e2e-perfect-store-sr-analyst-temporary-pepsico-global-business-services-india-llp-hyderabad-gurugram-5-to-10-years-261126931670
 https://www.naukri.com/job-listings-enterprise-risk-management-analyst-senior-analyst-wtw-global-delivery-and-solutions-mumbai-navi-mumbai-mumbai-all-areas-3-to-8-years-301126035991
 https://www.naukri.com/job-listings-equity-advisor-dealer-cross-sales-mutual-funds-insurance-avani-consulting-kolkata-delhi-ncr-mumbai-all-areas-2-to-6-years-261126041084
