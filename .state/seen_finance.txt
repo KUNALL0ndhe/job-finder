@@ -557,6 +557,7 @@ https://in.indeed.com/viewjob?jk=6e526ad2dcd88adf
 https://in.indeed.com/viewjob?jk=6ed00b1392ba7278
 https://in.indeed.com/viewjob?jk=6ef6ef3848f5d56a
 https://in.indeed.com/viewjob?jk=6f0fb04cbf7bfdcb
+https://in.indeed.com/viewjob?jk=6f2ceae716766743
 https://in.indeed.com/viewjob?jk=6f31722cc61c3f57
 https://in.indeed.com/viewjob?jk=6f5228d15e099147
 https://in.indeed.com/viewjob?jk=6fff642aea1f759c
@@ -948,6 +949,7 @@ https://in.indeed.com/viewjob?jk=e3edbf66f915ed02
 https://in.indeed.com/viewjob?jk=e4496e4028cfdd18
 https://in.indeed.com/viewjob?jk=e4707a36e02b469f
 https://in.indeed.com/viewjob?jk=e4733b493a623996
+https://in.indeed.com/viewjob?jk=e48c45117f9da60a
 https://in.indeed.com/viewjob?jk=e4a4b1c217b7d82d
 https://in.indeed.com/viewjob?jk=e51da86b07a11306
 https://in.indeed.com/viewjob?jk=e52b7edac95c9483
@@ -1094,6 +1096,7 @@ https://www.naukri.com/job-listings-accounting-reporting-analyst-abb-india-limit
 https://www.naukri.com/job-listings-accounting-reporting-analyst-accounts-payable-17-7-abb-india-limited-bengaluru-0-to-2-years-041226008848
 https://www.naukri.com/job-listings-accounting-reporting-analyst-careernet-hyderabad-5-to-7-years-261126023516
 https://www.naukri.com/job-listings-accounting-reporting-analyst-intercompany-abb-india-limited-bengaluru-0-to-2-years-021226025483
+https://www.naukri.com/job-listings-accounts-payable-analyst-manpowergroup-services-india-bengaluru-2-to-6-years-081226002167
 https://www.naukri.com/job-listings-accounts-receivable-analyst-carving-careers-hr-solutions-bengaluru-5-to-10-years-031226008742
 https://www.naukri.com/job-listings-accounts-receivable-analyst-growway-staffing-noida-gurugram-delhi-ncr-0-to-5-years-271126013316
 https://www.naukri.com/job-listings-accounts-receivable-analyst-spectraforce-hyderabad-3-to-5-years-250926008892
@@ -1500,6 +1503,7 @@ https://www.naukri.com/job-listings-fraud-chargeback-dispute-analyst-us-banking-
 https://www.naukri.com/job-listings-fraud-chargeback-dispute-analyst-us-banking-process-shashwath-solution-pune-0-to-3-years-041226927569
 https://www.naukri.com/job-listings-fraud-chargeback-dispute-analyst-us-banking-process-shashwath-solution-pune-5-to-7-years-031226933958
 https://www.naukri.com/job-listings-fraud-chargeback-dispute-analyst-us-banking-process-shashwath-solution-pune-5-to-7-years-041226927089
+https://www.naukri.com/job-listings-fraud-investigations-analyst-teamware-solutions-bengaluru-3-to-7-years-081226002060
 https://www.naukri.com/job-listings-french-language-expert-senior-analyst-kyc-aml-eclerx-navi-mumbai-1-to-5-years-041226032724
 https://www.naukri.com/job-listings-front-office-investment-lead-analyst-careernet-hyderabad-5-to-8-years-051226012630
 https://www.naukri.com/job-listings-front-office-investment-senior-analyst-careernet-hyderabad-3-to-5-years-021226020802

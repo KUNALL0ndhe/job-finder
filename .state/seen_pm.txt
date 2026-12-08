@@ -815,6 +815,7 @@ https://in.indeed.com/viewjob?jk=df3729115ed789fb
 https://in.indeed.com/viewjob?jk=e108235e2d04d6c2
 https://in.indeed.com/viewjob?jk=e13319afbe621860
 https://in.indeed.com/viewjob?jk=e14c68723c6576f4
+https://in.indeed.com/viewjob?jk=e16b4d232ab7bc27
 https://in.indeed.com/viewjob?jk=e1c04b3f4eafc879
 https://in.indeed.com/viewjob?jk=e24c12d19009327b
 https://in.indeed.com/viewjob?jk=e2c0e0171d1dc05d
@@ -1303,6 +1304,7 @@ https://www.naukri.com/job-listings-dgm-product-management-symbiosis-management-
 https://www.naukri.com/job-listings-digital-adoption-consultant-product-consultant-business-analyst-spurtree-technologies-bengaluru-3-to-6-years-110526012440
 https://www.naukri.com/job-listings-digital-ai-product-analyst-iqeq-hyderabad-5-to-8-years-031226034944
 https://www.naukri.com/job-listings-digital-channels-business-analyst-careernet-bengaluru-7-to-9-years-031226025300
+https://www.naukri.com/job-listings-digital-marketing-product-manager-sarvodaya-hospital-faridabad-sector-8-4-to-8-years-230726934555
 https://www.naukri.com/job-listings-digital-product-manager-expert-finance-technology-allstate-solutions-private-limited-pune-bengaluru-6-to-9-years-281026918055
 https://www.naukri.com/job-listings-digital-product-manager-wells-fargo-international-solutions-private-ltd-hyderabad-5-to-10-years-261126939722
 https://www.naukri.com/job-listings-digitial-product-management-sr-analyst-pepsico-global-business-services-india-llp-hyderabad-gurugram-9-to-14-years-031126929104
@@ -1324,6 +1326,7 @@ https://www.naukri.com/job-listings-functional-business-analyst-exp-fund-account
 https://www.naukri.com/job-listings-functional-product-analyst-aa-thakral-one-solutions-pvt-ltd-bengaluru-1-to-3-years-271126911778
 https://www.naukri.com/job-listings-genesys-product-owner-horizontal-integration-bengaluru-8-to-13-years-271126021010
 https://www.naukri.com/job-listings-gpp-business-analyst-freelancer-pune-bengaluru-5-to-8-years-301126006270
+https://www.naukri.com/job-listings-group-product-manager-dermatology-eris-mumbai-all-areas-7-to-12-years-230626024475
 https://www.naukri.com/job-listings-group-product-manager-eris-mumbai-all-areas-7-to-12-years-281125009413
 https://www.naukri.com/job-listings-group-product-manager-gastrology-pharma-co-mumbai-hrd-house-mumbai-8-to-12-years-041226030941
 https://www.naukri.com/job-listings-group-product-manager-gynecology-segment-sarvysampanna-system-solutions-mumbai-all-areas-6-to-11-years-271126056219
@@ -1344,6 +1347,7 @@ https://www.naukri.com/job-listings-healthcare-business-analyst-senior-associate
 https://www.naukri.com/job-listings-hiring-business-analyst-need-candidates-from-service-based-company-technorucs-chennai-4-to-6-years-010726008698
 https://www.naukri.com/job-listings-hiring-for-business-analyst-finance-healthcare-domain-hcltech-hyderabad-chennai-bengaluru-8-to-13-years-011226023444
 https://www.naukri.com/job-listings-hiring-for-business-analyst-payments-domain-hcltech-hyderabad-chennai-bengaluru-6-to-11-years-021226022380
+https://www.naukri.com/job-listings-hiring-for-business-analyst-wfo-orcapod-consulting-services-gurugram-0-to-2-years-250826018749
 https://www.naukri.com/job-listings-hiring-for-product-manager-trading-platforms-stock-broking-only-mastertrust-new-delhi-1-to-3-years-231026030459
 https://www.naukri.com/job-listings-hiring-lead-business-analyst-bangalore-location-photon-bengaluru-8-to-13-years-271126039876
 https://www.naukri.com/job-listings-hiring-product-associate-product-owner-sevaro-delhi-ncr-7-to-10-years-151126003974
