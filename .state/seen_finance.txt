@@ -74,6 +74,7 @@ https://ie.indeed.com/viewjob?jk=0680ecf3d8f4c9c8
 https://ie.indeed.com/viewjob?jk=087edbaff199d773
 https://ie.indeed.com/viewjob?jk=089ecaddfef1a257
 https://ie.indeed.com/viewjob?jk=0bbd59180d0153d5
+https://ie.indeed.com/viewjob?jk=0f265df63d45dfbc
 https://ie.indeed.com/viewjob?jk=11ccc480a2f26f43
 https://ie.indeed.com/viewjob?jk=11ce1090682fd98d
 https://ie.indeed.com/viewjob?jk=11e39cec47cb73f4
@@ -195,6 +196,7 @@ https://in.indeed.com/viewjob?jk=02d15b95cd8c5746
 https://in.indeed.com/viewjob?jk=02dc74262ba983e1
 https://in.indeed.com/viewjob?jk=030a07eb1a647058
 https://in.indeed.com/viewjob?jk=0346638f90bcca7f
+https://in.indeed.com/viewjob?jk=034f73467d1a3ff0
 https://in.indeed.com/viewjob?jk=036756ebbd642268
 https://in.indeed.com/viewjob?jk=036e12b644434963
 https://in.indeed.com/viewjob?jk=0390b4ff218c2303
@@ -528,6 +530,7 @@ https://in.indeed.com/viewjob?jk=589d497534612d55
 https://in.indeed.com/viewjob?jk=596a1beb661dbbf0
 https://in.indeed.com/viewjob?jk=596cd50441cdcf34
 https://in.indeed.com/viewjob?jk=597f4a51f47bb5a3
+https://in.indeed.com/viewjob?jk=5a04575fe877f5f2
 https://in.indeed.com/viewjob?jk=5b091f52ad84c67f
 https://in.indeed.com/viewjob?jk=5b9c95787037e42c
 https://in.indeed.com/viewjob?jk=5bf5c38d85f4babd
@@ -772,6 +775,7 @@ https://in.indeed.com/viewjob?jk=a289a83914b1d72b
 https://in.indeed.com/viewjob?jk=a2c33928b0f9334c
 https://in.indeed.com/viewjob?jk=a321ae8a033ca883
 https://in.indeed.com/viewjob?jk=a33b4603521e2e8c
+https://in.indeed.com/viewjob?jk=a3bbc6d792735bfb
 https://in.indeed.com/viewjob?jk=a3f772c0409042cd
 https://in.indeed.com/viewjob?jk=a420cde4a4fb81eb
 https://in.indeed.com/viewjob?jk=a4217cbb593f1e32
@@ -848,6 +852,7 @@ https://in.indeed.com/viewjob?jk=b57bfc447086cde1
 https://in.indeed.com/viewjob?jk=b5d4c9f2d15b0151
 https://in.indeed.com/viewjob?jk=b5fef9bd411fdd01
 https://in.indeed.com/viewjob?jk=b63443e67acf0b98
+https://in.indeed.com/viewjob?jk=b676524f39b56ff3
 https://in.indeed.com/viewjob?jk=b694f257d1950b4e
 https://in.indeed.com/viewjob?jk=b6d1dc5d4ef42589
 https://in.indeed.com/viewjob?jk=b704ccd04aeaaf61
@@ -2087,6 +2092,7 @@ https://www.naukri.com/job-listings-senior-analyst-sme-general-accounting-r2r-ta
 https://www.naukri.com/job-listings-senior-analyst-software-operations-and-analytics-emerson-bengaluru-5-to-8-years-271126019961
 https://www.naukri.com/job-listings-senior-analyst-sox-audit-principal-global-services-pvt-ltd-pune-4-to-8-years-271126056665
 https://www.naukri.com/job-listings-senior-analyst-sox-audit-principal-global-services-pvt-ltd-pune-4-to-8-years-301126036233
+https://www.naukri.com/job-listings-senior-analyst-specialist-fiscal-support-ca-tata-electronics-tepl-bengaluru-3-to-5-years-200726004654
 https://www.naukri.com/job-listings-senior-analyst-specialist-tl-ap-ar-rtr-talent-advisors-gurugram-2-to-7-years-180626013880
 https://www.naukri.com/job-listings-senior-analyst-spend-beroe-delhi-ncr-2-to-6-years-251126034931
 https://www.naukri.com/job-listings-senior-analyst-spend-market-analysis-cargill-business-services-india-private-limited-bengaluru-3-to-5-years-021226950039
