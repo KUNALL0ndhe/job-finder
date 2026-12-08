@@ -161,6 +161,7 @@ https://ie.indeed.com/viewjob?jk=cff087956a334450
 https://ie.indeed.com/viewjob?jk=d25050c37164ca9b
 https://ie.indeed.com/viewjob?jk=d4e7e30c1e948e39
 https://ie.indeed.com/viewjob?jk=d554abfcbfbf6353
+https://ie.indeed.com/viewjob?jk=db855a87536501ce
 https://ie.indeed.com/viewjob?jk=dd3d9bb3c73a89fa
 https://ie.indeed.com/viewjob?jk=de5610a533785021
 https://ie.indeed.com/viewjob?jk=decf27bf93d2fb71
@@ -198,6 +199,7 @@ https://in.indeed.com/viewjob?jk=04b03fe2f67fced5
 https://in.indeed.com/viewjob?jk=0695d95f73e38d33
 https://in.indeed.com/viewjob?jk=07314e4d12791874
 https://in.indeed.com/viewjob?jk=07b0a7855b976823
+https://in.indeed.com/viewjob?jk=081294029da45a5a
 https://in.indeed.com/viewjob?jk=08c43c5f95040fb3
 https://in.indeed.com/viewjob?jk=09168f62eeb2642a
 https://in.indeed.com/viewjob?jk=0917b55cb53a2050
@@ -366,6 +368,7 @@ https://in.indeed.com/viewjob?jk=32c7711287fe0b11
 https://in.indeed.com/viewjob?jk=32fbb7a47050029f
 https://in.indeed.com/viewjob?jk=3337da8e2ee15e70
 https://in.indeed.com/viewjob?jk=334c22b5dfe7260f
+https://in.indeed.com/viewjob?jk=33521df1de432cef
 https://in.indeed.com/viewjob?jk=338fb9eb53b807c2
 https://in.indeed.com/viewjob?jk=33eab4c5c81cfb2d
 https://in.indeed.com/viewjob?jk=33f85531ead57e06
@@ -848,6 +851,7 @@ https://in.indeed.com/viewjob?jk=c0e20c7fd52030e0
 https://in.indeed.com/viewjob?jk=c0ed675bd796925e
 https://in.indeed.com/viewjob?jk=c11e02624b5a1e65
 https://in.indeed.com/viewjob?jk=c1dfebcffaa8d1a9
+https://in.indeed.com/viewjob?jk=c20af630076d809f
 https://in.indeed.com/viewjob?jk=c2c1e7db0717ba95
 https://in.indeed.com/viewjob?jk=c2dc377496518b9d
 https://in.indeed.com/viewjob?jk=c394e1e4e0531242
@@ -1933,6 +1937,7 @@ https://www.naukri.com/job-listings-senior-analyst-project-controlling-alstom-tr
 https://www.naukri.com/job-listings-senior-analyst-r1-rcm-new-delhi-faridabad-gurugram-1-to-6-years-041226028849
 https://www.naukri.com/job-listings-senior-analyst-rcm-anka-healthcare-noida-1-to-5-years-251126034555
 https://www.naukri.com/job-listings-senior-analyst-rcm-physician-billing-anka-healthcare-noida-0-to-5-years-071226017754
+https://www.naukri.com/job-listings-senior-analyst-research-jones-lang-lasalle-property-consultants-india-pv-t-ltd-gurugram-1-to-5-years-071226923166
 https://www.naukri.com/job-listings-senior-analyst-research-jones-lang-lasalle-property-consultants-india-pv-t-ltd-mumbai-3-to-8-years-071226923494
 https://www.naukri.com/job-listings-senior-analyst-risk-and-reporting-vichara-technologies-hyderabad-6-to-10-years-241126015071
 https://www.naukri.com/job-listings-senior-analyst-role-imaginators-try-going-beyond-gurugram-bengaluru-3-to-8-years-301126033817
