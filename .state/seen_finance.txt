@@ -1,5 +1,6 @@
 https://de.indeed.com/viewjob?jk=004c70d9edbaac2d
 https://de.indeed.com/viewjob?jk=0061cd7c02ec858a
+https://de.indeed.com/viewjob?jk=0073415889076c77
 https://de.indeed.com/viewjob?jk=01900e11c0e96bba
 https://de.indeed.com/viewjob?jk=01c7d3e971f2203d
 https://de.indeed.com/viewjob?jk=0274aa9153286041
@@ -23,6 +24,7 @@ https://de.indeed.com/viewjob?jk=2e408d1243857fd4
 https://de.indeed.com/viewjob?jk=334d63fa798ccc2f
 https://de.indeed.com/viewjob?jk=49a493123dfdfed3
 https://de.indeed.com/viewjob?jk=49ccc5dbc1b44aa8
+https://de.indeed.com/viewjob?jk=49cce1be08e108ed
 https://de.indeed.com/viewjob?jk=5112c1ad7bd50d1e
 https://de.indeed.com/viewjob?jk=562408813fcd870f
 https://de.indeed.com/viewjob?jk=5735a2735138259e
@@ -114,6 +116,7 @@ https://ie.indeed.com/viewjob?jk=5b9a76fb168fce35
 https://ie.indeed.com/viewjob?jk=5f2bb9658f250090
 https://ie.indeed.com/viewjob?jk=6078b0471892d06a
 https://ie.indeed.com/viewjob?jk=60d5ccb0c09da5ef
+https://ie.indeed.com/viewjob?jk=60e8efe805f72bc9
 https://ie.indeed.com/viewjob?jk=62aca4681a5a9aa5
 https://ie.indeed.com/viewjob?jk=62f49d1484a7ef39
 https://ie.indeed.com/viewjob?jk=63eee251c12ec913
@@ -168,6 +171,7 @@ https://ie.indeed.com/viewjob?jk=dd3d9bb3c73a89fa
 https://ie.indeed.com/viewjob?jk=de5610a533785021
 https://ie.indeed.com/viewjob?jk=decf27bf93d2fb71
 https://ie.indeed.com/viewjob?jk=e82010bbda3b846a
+https://ie.indeed.com/viewjob?jk=e95626ca0bf19ef8
 https://ie.indeed.com/viewjob?jk=eefb7cbc5f2d0637
 https://ie.indeed.com/viewjob?jk=f063d5f0bc873d22
 https://ie.indeed.com/viewjob?jk=f353963323d6df30
@@ -199,8 +203,10 @@ https://in.indeed.com/viewjob?jk=04499ea1d95e7e48
 https://in.indeed.com/viewjob?jk=04669e90c6c00207
 https://in.indeed.com/viewjob?jk=04762c7f2b6bac2b
 https://in.indeed.com/viewjob?jk=04b03fe2f67fced5
+https://in.indeed.com/viewjob?jk=04e4e9460a61b0a2
 https://in.indeed.com/viewjob?jk=0695d95f73e38d33
 https://in.indeed.com/viewjob?jk=07314e4d12791874
+https://in.indeed.com/viewjob?jk=0786720c788e9b3b
 https://in.indeed.com/viewjob?jk=07b0a7855b976823
 https://in.indeed.com/viewjob?jk=081294029da45a5a
 https://in.indeed.com/viewjob?jk=08c43c5f95040fb3
@@ -300,6 +306,7 @@ https://in.indeed.com/viewjob?jk=1ded6ff0a5bd095f
 https://in.indeed.com/viewjob?jk=1dfa787916a2a240
 https://in.indeed.com/viewjob?jk=1e22d5df7511fd2d
 https://in.indeed.com/viewjob?jk=1e57795ea828411c
+https://in.indeed.com/viewjob?jk=1f18b10f31edd8f2
 https://in.indeed.com/viewjob?jk=204ce526cae35725
 https://in.indeed.com/viewjob?jk=204e378f6b378fab
 https://in.indeed.com/viewjob?jk=205fa1c937ef9e16
@@ -448,6 +455,7 @@ https://in.indeed.com/viewjob?jk=457119867c972b43
 https://in.indeed.com/viewjob?jk=45cb01f77f47283a
 https://in.indeed.com/viewjob?jk=460ce94f64bdbc4a
 https://in.indeed.com/viewjob?jk=468767a08c5ab38c
+https://in.indeed.com/viewjob?jk=46af319e35b19eb4
 https://in.indeed.com/viewjob?jk=46f32e4f32dcdc9e
 https://in.indeed.com/viewjob?jk=47a1e3a3fa918954
 https://in.indeed.com/viewjob?jk=47c79b42a748a8f0
@@ -691,6 +699,7 @@ https://in.indeed.com/viewjob?jk=8e8376fa58c70eed
 https://in.indeed.com/viewjob?jk=8ece0f02dc150e55
 https://in.indeed.com/viewjob?jk=8ef976aaa023b778
 https://in.indeed.com/viewjob?jk=8f9f9e14a4511c96
+https://in.indeed.com/viewjob?jk=8fa367fdd871b094
 https://in.indeed.com/viewjob?jk=91260eee8ce35ade
 https://in.indeed.com/viewjob?jk=918719710954f293
 https://in.indeed.com/viewjob?jk=918b0963ed876e21
@@ -746,6 +755,7 @@ https://in.indeed.com/viewjob?jk=9e4c09450b590ec9
 https://in.indeed.com/viewjob?jk=9e96cb490aa8e12d
 https://in.indeed.com/viewjob?jk=9f241cbc9fd80e84
 https://in.indeed.com/viewjob?jk=9f294cc07d4060c9
+https://in.indeed.com/viewjob?jk=a04641c9c75a8921
 https://in.indeed.com/viewjob?jk=a0a49d49229cd2cd
 https://in.indeed.com/viewjob?jk=a0b4cef035d778fa
 https://in.indeed.com/viewjob?jk=a137e19cdf00238a
@@ -867,6 +877,7 @@ https://in.indeed.com/viewjob?jk=bdd9f39f6ca284b8
 https://in.indeed.com/viewjob?jk=be2368bc5d6722a5
 https://in.indeed.com/viewjob?jk=be5393b63d8131a1
 https://in.indeed.com/viewjob?jk=beb1be5d06763d37
+https://in.indeed.com/viewjob?jk=beee3ac0dbf86021
 https://in.indeed.com/viewjob?jk=bf48e5bb1942f442
 https://in.indeed.com/viewjob?jk=bf7aa2f3e655a97e
 https://in.indeed.com/viewjob?jk=bf84c8d1cfcd177f
@@ -1462,6 +1473,7 @@ https://www.naukri.com/job-listings-finance-analyst-sr-consultant-for-leading-so
 https://www.naukri.com/job-listings-finance-analyst-sr-finance-analyst-delight-hr-services-pvt-ltd-bengaluru-3-to-5-years-061126920546
 https://www.naukri.com/job-listings-finance-apprentice-analyst-mumbai-eclerx-thane-navi-mumbai-mumbai-all-areas-0-to-2-years-021226019251
 https://www.naukri.com/job-listings-finance-operation-analyst-cornerstone-ondemand-enterprise-indiaprivate-limited-pune-1-to-4-years-031126913658
+https://www.naukri.com/job-listings-finance-operations-analyst-agilisium-chennai-1-to-4-years-081226057319
 https://www.naukri.com/job-listings-financial-analyst-1-ps-software-and-solutions-raise-chennai-0-to-1-years-071226027894
 https://www.naukri.com/job-listings-financial-analyst-ab-corp-pune-2-to-3-years-071226027482
 https://www.naukri.com/job-listings-financial-analyst-altum-credo-home-finance-pune-0-to-2-years-281126008076
@@ -1503,6 +1515,7 @@ https://www.naukri.com/job-listings-financial-analyst-persol-noida-new-delhi-gur
 https://www.naukri.com/job-listings-financial-analyst-pocketly-infotech-bengaluru-5-to-10-years-081226048994
 https://www.naukri.com/job-listings-financial-analyst-raheja-universal-mumbai-all-areas-8-to-12-years-301126035934
 https://www.naukri.com/job-listings-financial-analyst-regional-fp-a-protiviti-india-gurugram-5-to-7-years-011226032173
+https://www.naukri.com/job-listings-financial-analyst-reporting-reconciliation-bcforward-mumbai-3-to-8-years-081226057044
 https://www.naukri.com/job-listings-financial-analyst-rev-clinical-ahmedabad-0-to-2-years-041226021004
 https://www.naukri.com/job-listings-financial-analyst-senior-cummins-pune-8-to-13-years-261126011708
 https://www.naukri.com/job-listings-financial-analyst-spinebiz-gurugram-4-to-6-years-261026013596
