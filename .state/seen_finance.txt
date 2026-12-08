@@ -151,6 +151,7 @@ https://ie.indeed.com/viewjob?jk=a26cba484526da68
 https://ie.indeed.com/viewjob?jk=a2bc812c936ef51c
 https://ie.indeed.com/viewjob?jk=a4b0b7afeb7dfc5b
 https://ie.indeed.com/viewjob?jk=a8885bbedaea2f55
+https://ie.indeed.com/viewjob?jk=a9f5fb7b3491d2a1
 https://ie.indeed.com/viewjob?jk=ab2b1d226b9522e7
 https://ie.indeed.com/viewjob?jk=ae23219b930a0bee
 https://ie.indeed.com/viewjob?jk=bc3e214a13557c98
@@ -359,6 +360,7 @@ https://in.indeed.com/viewjob?jk=2bfaaa6d45b87336
 https://in.indeed.com/viewjob?jk=2c1343d7569e4a96
 https://in.indeed.com/viewjob?jk=2c4150cb91919d6d
 https://in.indeed.com/viewjob?jk=2c64818eb394dcd5
+https://in.indeed.com/viewjob?jk=2c82e310250062cc
 https://in.indeed.com/viewjob?jk=2ca1c42635cdb464
 https://in.indeed.com/viewjob?jk=2cca8057129d4b91
 https://in.indeed.com/viewjob?jk=2d2eb0ca58cf0656
@@ -437,6 +439,7 @@ https://in.indeed.com/viewjob?jk=3fcd368ec69b3f8f
 https://in.indeed.com/viewjob?jk=40e10ad7cad6a975
 https://in.indeed.com/viewjob?jk=40e92543d9ebb72e
 https://in.indeed.com/viewjob?jk=40f26cf571e8a74e
+https://in.indeed.com/viewjob?jk=40f60fbab3b2429f
 https://in.indeed.com/viewjob?jk=410ebacef80aa68d
 https://in.indeed.com/viewjob?jk=411915488fbbeeeb
 https://in.indeed.com/viewjob?jk=413a4480f5b6177c
@@ -724,6 +727,7 @@ https://in.indeed.com/viewjob?jk=935407e5abe6bf29
 https://in.indeed.com/viewjob?jk=93e9fc4d634e9c35
 https://in.indeed.com/viewjob?jk=9406c8ea33bf5142
 https://in.indeed.com/viewjob?jk=9468a6cc29d3d598
+https://in.indeed.com/viewjob?jk=94b8f314e669f65e
 https://in.indeed.com/viewjob?jk=95352506564f6818
 https://in.indeed.com/viewjob?jk=9562ee9ee5f85703
 https://in.indeed.com/viewjob?jk=957f643dc15d9b87
@@ -1016,6 +1020,7 @@ https://in.indeed.com/viewjob?jk=e8401dd9b82f405b
 https://in.indeed.com/viewjob?jk=e9058ad0f78f7c19
 https://in.indeed.com/viewjob?jk=e9116c91dfb5c99b
 https://in.indeed.com/viewjob?jk=e920dc2bd09750bb
+https://in.indeed.com/viewjob?jk=e97e1b9c156aa08b
 https://in.indeed.com/viewjob?jk=e9c6d395fd7ae57c
 https://in.indeed.com/viewjob?jk=ea63652c096bcb31
 https://in.indeed.com/viewjob?jk=eab7b0b02ae69b35
@@ -2067,6 +2072,7 @@ https://www.naukri.com/job-listings-senior-analyst-kyc-alm-north-nile-consultanc
 https://www.naukri.com/job-listings-senior-analyst-kyc-qa-perm-thakral-one-solutions-pvt-ltd-bengaluru-5-to-7-years-291026919213
 https://www.naukri.com/job-listings-senior-analyst-lead-accounts-receivables-cash-aap-enovis-hyderabad-4-to-8-years-021226021085
 https://www.naukri.com/job-listings-senior-analyst-lead-analyst-order-to-cash-oracle-bengaluru-3-to-8-years-240121000357
+https://www.naukri.com/job-listings-senior-analyst-lease-accounting-nielseniq-india-pune-3-to-7-years-091226000435
 https://www.naukri.com/job-listings-senior-analyst-liquidity-risk-reporting-crisil-limited-mumbai-pune-6-to-8-years-271126017019
 https://www.naukri.com/job-listings-senior-analyst-liquidity-risk-reporting-crisil-limited-pune-6-to-8-years-271126017019
 https://www.naukri.com/job-listings-senior-analyst-logistics-controller-global-scf-fp-a-kraft-heinz-bengaluru-7-to-10-years-271126056077
