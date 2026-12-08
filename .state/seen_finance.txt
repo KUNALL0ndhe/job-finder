@@ -243,6 +243,7 @@ https://in.indeed.com/viewjob?jk=104ccfd056c2a048
 https://in.indeed.com/viewjob?jk=104f19e36c07cfe3
 https://in.indeed.com/viewjob?jk=10a61a96e2b42421
 https://in.indeed.com/viewjob?jk=10aac14686b263cf
+https://in.indeed.com/viewjob?jk=10b182cda1a43c91
 https://in.indeed.com/viewjob?jk=10e622f89743d77b
 https://in.indeed.com/viewjob?jk=119dc57cd9f9285c
 https://in.indeed.com/viewjob?jk=11d39ee2d1886cc6
@@ -469,6 +470,7 @@ https://in.indeed.com/viewjob?jk=4aaf8db635890040
 https://in.indeed.com/viewjob?jk=4ab6e52d80056b6a
 https://in.indeed.com/viewjob?jk=4aeb33df1f70bd1e
 https://in.indeed.com/viewjob?jk=4b59e85a9281151e
+https://in.indeed.com/viewjob?jk=4b789d3c4040c611
 https://in.indeed.com/viewjob?jk=4b814270d79bd44f
 https://in.indeed.com/viewjob?jk=4b9298491698997f
 https://in.indeed.com/viewjob?jk=4b972822df1aeaee
@@ -476,6 +478,7 @@ https://in.indeed.com/viewjob?jk=4ba77557c9aea042
 https://in.indeed.com/viewjob?jk=4bd6e14113b8dc98
 https://in.indeed.com/viewjob?jk=4c52ce7949969370
 https://in.indeed.com/viewjob?jk=4c7873b2cc7f0736
+https://in.indeed.com/viewjob?jk=4c7cc3dfa5b7b03d
 https://in.indeed.com/viewjob?jk=4c8e918b0cdd4b14
 https://in.indeed.com/viewjob?jk=4c9020df317c8bdc
 https://in.indeed.com/viewjob?jk=4cb0f539d98a108c
@@ -532,6 +535,7 @@ https://in.indeed.com/viewjob?jk=5c9ce4b2c8da92e8
 https://in.indeed.com/viewjob?jk=5d0cb293824fede1
 https://in.indeed.com/viewjob?jk=5d176834dba1e6e5
 https://in.indeed.com/viewjob?jk=5df9578ec0a976af
+https://in.indeed.com/viewjob?jk=5e757110467dc710
 https://in.indeed.com/viewjob?jk=5eff68392f21ba9b
 https://in.indeed.com/viewjob?jk=5f8446fd20566d43
 https://in.indeed.com/viewjob?jk=5fed1003b54253d0
@@ -560,6 +564,7 @@ https://in.indeed.com/viewjob?jk=6721cfce363025dc
 https://in.indeed.com/viewjob?jk=674ccfe71f567bc0
 https://in.indeed.com/viewjob?jk=67a426ad06a12a44
 https://in.indeed.com/viewjob?jk=6861ebe714d74142
+https://in.indeed.com/viewjob?jk=6975cb7f08d1e658
 https://in.indeed.com/viewjob?jk=6a68a353e02f560a
 https://in.indeed.com/viewjob?jk=6b07fe5f9f0e193f
 https://in.indeed.com/viewjob?jk=6b68ba6432738429
@@ -700,6 +705,7 @@ https://in.indeed.com/viewjob?jk=8ece0f02dc150e55
 https://in.indeed.com/viewjob?jk=8ef976aaa023b778
 https://in.indeed.com/viewjob?jk=8f9f9e14a4511c96
 https://in.indeed.com/viewjob?jk=8fa367fdd871b094
+https://in.indeed.com/viewjob?jk=910dd48a53bd09bf
 https://in.indeed.com/viewjob?jk=91260eee8ce35ade
 https://in.indeed.com/viewjob?jk=918719710954f293
 https://in.indeed.com/viewjob?jk=918b0963ed876e21
@@ -842,6 +848,7 @@ https://in.indeed.com/viewjob?jk=b57bfc447086cde1
 https://in.indeed.com/viewjob?jk=b5d4c9f2d15b0151
 https://in.indeed.com/viewjob?jk=b5fef9bd411fdd01
 https://in.indeed.com/viewjob?jk=b63443e67acf0b98
+https://in.indeed.com/viewjob?jk=b694f257d1950b4e
 https://in.indeed.com/viewjob?jk=b6d1dc5d4ef42589
 https://in.indeed.com/viewjob?jk=b704ccd04aeaaf61
 https://in.indeed.com/viewjob?jk=b784aa5f650d1919
@@ -979,6 +986,7 @@ https://in.indeed.com/viewjob?jk=e0f51962310c1376
 https://in.indeed.com/viewjob?jk=e141bb870fcd26b2
 https://in.indeed.com/viewjob?jk=e145424e194c080c
 https://in.indeed.com/viewjob?jk=e1b526f38df412c3
+https://in.indeed.com/viewjob?jk=e1ed806e9895d0fd
 https://in.indeed.com/viewjob?jk=e25cc4a934c533aa
 https://in.indeed.com/viewjob?jk=e371843023b3932d
 https://in.indeed.com/viewjob?jk=e3a2987d35a83684
@@ -1597,6 +1605,7 @@ https://www.naukri.com/job-listings-front-office-investment-lead-analyst-careern
 https://www.naukri.com/job-listings-front-office-investment-senior-analyst-careernet-hyderabad-3-to-5-years-021226020802
 https://www.naukri.com/job-listings-front-office-investment-senior-analyst-careernet-hyderabad-3-to-5-years-231126007340
 https://www.naukri.com/job-listings-functional-business-analyst-exp-fund-accounting-hybrid-intelli-search-services-mumbai-all-areas-3-to-8-years-161026014642
+https://www.naukri.com/job-listings-fund-accountant-csc-mumbai-0-to-0-years-081226055301
 https://www.naukri.com/job-listings-fund-accountant-finsq-gurugram-4-to-9-years-011226030215
 https://www.naukri.com/job-listings-fund-accountant-leading-nbfc-hindco-recruitment-consultants-gurugram-2-to-7-years-271126947407
 https://www.naukri.com/job-listings-fund-accountant-leading-nbfc-hindco-recruitment-consultants-mumbai-2-to-7-years-271126955059
