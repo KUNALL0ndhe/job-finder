@@ -319,6 +319,7 @@ https://in.indeed.com/viewjob?jk=204ce526cae35725
 https://in.indeed.com/viewjob?jk=204e378f6b378fab
 https://in.indeed.com/viewjob?jk=205fa1c937ef9e16
 https://in.indeed.com/viewjob?jk=20a39f8f15388fa1
+https://in.indeed.com/viewjob?jk=21858cd4abc61812
 https://in.indeed.com/viewjob?jk=21bd914d1f1d44f0
 https://in.indeed.com/viewjob?jk=226968e0abc670c0
 https://in.indeed.com/viewjob?jk=230507169013d4f3
@@ -1275,6 +1276,7 @@ https://www.naukri.com/job-listings-asset-performance-mgmt-senior-analyst-accent
 https://www.naukri.com/job-listings-asset-performance-mgmt-senior-analyst-accenture-solutions-pvt-ltd-bengaluru-5-to-8-years-271126917866
 https://www.naukri.com/job-listings-asset-servicing-eclerx-thane-navi-mumbai-mumbai-all-areas-1-to-3-years-121126022519
 https://www.naukri.com/job-listings-associate-analyst-senior-analyst-aml-rightsource-noida-kolkata-gurugram-2-to-7-years-180926028844
+https://www.naukri.com/job-listings-associate-analyst-senior-analyst-team-leader-hcltech-lucknow-1-to-5-years-091226001887
 https://www.naukri.com/job-listings-associate-analyst-tax-national-tax-gcr-ernst-young-llp-gurugram-3-to-8-years-011226929215
 https://www.naukri.com/job-listings-associate-corporate-actions-s-p-capital-iq-india-pvt-ltd-gurugram-0-to-2-years-021226950519
 https://www.naukri.com/job-listings-associate-data-analyst-fil-india-business-and-research-services-private-limited-gurugram-3-to-5-years-071226919476
@@ -2319,6 +2321,7 @@ https://www.naukri.com/job-listings-walk-drive-for-senior-administrator-admin-sr
 https://www.naukri.com/job-listings-walk-in-drive-for-it-operations-analyst-for-hyderabad-location-osi-digital-hyderabad-5-to-10-years-041226018594
 https://www.naukri.com/job-listings-walkin-drive-analyst-senior-analyst-and-team-lead-loan-syndication-wipro-chennai-3-to-8-years-031226032387
 https://www.naukri.com/job-listings-walkin-drive-associate-analyst-fresher-wipro-sholinganallur-0-to-0-years-031226032234
+https://www.naukri.com/job-listings-walkin-drive-mis-sr-analyst-ambattur-chennai-hcltech-chennai-5-to-8-years-091226001876
 https://www.naukri.com/job-listings-walkin-drive-mutual-fund-operations-kfin-technologies-kfin-technologies-hyderabad-0-to-5-years-021226025429
 https://www.naukri.com/job-listings-wam-aladdin-interface-analysts-senior-ernst-young-llp-bengaluru-3-to-6-years-011226928443
 https://www.naukri.com/job-listings-wealth-advisor-mutual-fund-advisor-equentis-wealth-advisory-mumbai-all-areas-1-to-6-years-251126026792
