@@ -114,6 +114,7 @@ https://de.indeed.com/viewjob?jk=95bcd3ed7524935b
 https://de.indeed.com/viewjob?jk=97f4bd3930fcf8a6
 https://de.indeed.com/viewjob?jk=9983ab980912a215
 https://de.indeed.com/viewjob?jk=999fde21ae00899d
+https://de.indeed.com/viewjob?jk=99f55001f41dd8bd
 https://de.indeed.com/viewjob?jk=9b8e2ebfacaaeb78
 https://de.indeed.com/viewjob?jk=9ba3f13c2dd645f0
 https://de.indeed.com/viewjob?jk=9c5b6c7fd410e0a2
@@ -635,6 +636,7 @@ https://in.indeed.com/viewjob?jk=8519895d31ddcd28
 https://in.indeed.com/viewjob?jk=851b1b0fbba30a43
 https://in.indeed.com/viewjob?jk=85b7e7efe07d440b
 https://in.indeed.com/viewjob?jk=863f54b369740be6
+https://in.indeed.com/viewjob?jk=864beafd4d40bfa7
 https://in.indeed.com/viewjob?jk=8691161c82e746a2
 https://in.indeed.com/viewjob?jk=86b43119adee0ed3
 https://in.indeed.com/viewjob?jk=8711608d33da701e
@@ -796,6 +798,7 @@ https://in.indeed.com/viewjob?jk=b0a71b111095c55e
 https://in.indeed.com/viewjob?jk=b1afe39f3150978c
 https://in.indeed.com/viewjob?jk=b1b468e54d8f2b21
 https://in.indeed.com/viewjob?jk=b38e09065ad8d3e3
+https://in.indeed.com/viewjob?jk=b3b4c5991edd1e05
 https://in.indeed.com/viewjob?jk=b3e45b3c37508f2b
 https://in.indeed.com/viewjob?jk=b420ada59d6bf060
 https://in.indeed.com/viewjob?jk=b4c54845a0227548
@@ -899,6 +902,7 @@ https://in.indeed.com/viewjob?jk=cf638e1c1f112c38
 https://in.indeed.com/viewjob?jk=cf87272deda3478f
 https://in.indeed.com/viewjob?jk=cfcad14da4d8b1fc
 https://in.indeed.com/viewjob?jk=cffc209a25d87c56
+https://in.indeed.com/viewjob?jk=d131a768f2fd5dfa
 https://in.indeed.com/viewjob?jk=d20dcfa11547298c
 https://in.indeed.com/viewjob?jk=d2a2e2c1e0f00ad1
 https://in.indeed.com/viewjob?jk=d2b8956530cdbe2c
@@ -1925,6 +1929,7 @@ https://www.naukri.com/job-listings-product-manager-zuventus-healthcare-limited-
 https://www.naukri.com/job-listings-product-manager-zuventus-healthcare-limited-mumbai-2-to-4-years-261126924951
 https://www.naukri.com/job-listings-product-manager-zuventus-healthcare-limited-mumbai-5-to-10-years-261126924226
 https://www.naukri.com/job-listings-product-manager-zydus-lifesciences-mumbai-0-to-5-years-091126001372
+https://www.naukri.com/job-listings-product-owner-accenture-solutions-pvt-ltd-bengaluru-5-to-10-years-091226915123
 https://www.naukri.com/job-listings-product-owner-accenture-solutions-pvt-ltd-bengaluru-5-to-10-years-271126917817
 https://www.naukri.com/job-listings-product-owner-accenture-solutions-pvt-ltd-bengaluru-7-to-12-years-041226923791
 https://www.naukri.com/job-listings-product-owner-accenture-solutions-pvt-ltd-pune-12-to-17-years-251126918952
@@ -2131,6 +2136,7 @@ https://www.naukri.com/job-listings-servicenow-spm-strategic-portfolio-managemen
 https://www.naukri.com/job-listings-sfmc-business-analyst-kaizen-sra-technologies-bengaluru-5-to-10-years-111126922392
 https://www.naukri.com/job-listings-sfmc-business-analyst-kaizen-sra-technologies-mumbai-all-areas-5-to-10-years-111126923944
 https://www.naukri.com/job-listings-software-business-analyst-support-for-us-healthcare-vision-2k-hyderabad-2-to-5-years-151026028572
+https://www.naukri.com/job-listings-software-product-manager-kotak-mahindra-bank-bengaluru-12-to-16-years-091226057286
 https://www.naukri.com/job-listings-solution-consultant-business-analyst-desk-nine-bengaluru-2-to-6-years-041226021807
 https://www.naukri.com/job-listings-specialist-business-analyst-sg-india-bengaluru-8-to-13-years-210926028058
 https://www.naukri.com/job-listings-specialist-product-management-te-connectivity-india-private-limited-bengaluru-5-to-10-years-021226950221
