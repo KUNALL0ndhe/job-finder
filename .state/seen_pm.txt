@@ -16,6 +16,7 @@ https://de.indeed.com/viewjob?jk=1d0d510ad21fa7d6
 https://de.indeed.com/viewjob?jk=1f066de7f2a1efd2
 https://de.indeed.com/viewjob?jk=1fdd0c4310c11f98
 https://de.indeed.com/viewjob?jk=21021c560f630bcd
+https://de.indeed.com/viewjob?jk=2360d9dcccceb13a
 https://de.indeed.com/viewjob?jk=258d9735015b9f06
 https://de.indeed.com/viewjob?jk=2f7780ea7a875f7a
 https://de.indeed.com/viewjob?jk=2ffe2684373d0c59
@@ -677,6 +678,7 @@ https://in.indeed.com/viewjob?jk=95cad75934798038
 https://in.indeed.com/viewjob?jk=95fc4fc45373c552
 https://in.indeed.com/viewjob?jk=9623e9bab0f02f6e
 https://in.indeed.com/viewjob?jk=966fa84ec914fb9a
+https://in.indeed.com/viewjob?jk=96cb1b8ae74e2c01
 https://in.indeed.com/viewjob?jk=96e280f9718cb0c7
 https://in.indeed.com/viewjob?jk=96e97718d6347b74
 https://in.indeed.com/viewjob?jk=972b4d5cbbb6c175
@@ -755,6 +757,7 @@ https://in.indeed.com/viewjob?jk=ac5668a8974cf683
 https://in.indeed.com/viewjob?jk=ac5b3d7d5e629ef3
 https://in.indeed.com/viewjob?jk=ad0a61bdf9afc80d
 https://in.indeed.com/viewjob?jk=ad6537761643ff63
+https://in.indeed.com/viewjob?jk=ae3a1b398facc025
 https://in.indeed.com/viewjob?jk=af8bce40b07711c1
 https://in.indeed.com/viewjob?jk=af8f948ee6618591
 https://in.indeed.com/viewjob?jk=afa37e7247bc58bd
@@ -780,6 +783,7 @@ https://in.indeed.com/viewjob?jk=b737094f3f9ef566
 https://in.indeed.com/viewjob?jk=b7eabffe0bb24e0e
 https://in.indeed.com/viewjob?jk=b89393419de0629d
 https://in.indeed.com/viewjob?jk=b89644b59b56e8bd
+https://in.indeed.com/viewjob?jk=b8c3e5f10f18f53e
 https://in.indeed.com/viewjob?jk=b91f0810ee35b3ac
 https://in.indeed.com/viewjob?jk=b92a8ecd3c4315ee
 https://in.indeed.com/viewjob?jk=b9585550caf3c9d7
@@ -898,6 +902,7 @@ https://in.indeed.com/viewjob?jk=e14c68723c6576f4
 https://in.indeed.com/viewjob?jk=e16b4d232ab7bc27
 https://in.indeed.com/viewjob?jk=e1c04b3f4eafc879
 https://in.indeed.com/viewjob?jk=e24c12d19009327b
+https://in.indeed.com/viewjob?jk=e2951b5adbf52dfd
 https://in.indeed.com/viewjob?jk=e2c0e0171d1dc05d
 https://in.indeed.com/viewjob?jk=e315ee92d87bbf5c
 https://in.indeed.com/viewjob?jk=e37d06d5c59e095f
@@ -1060,6 +1065,7 @@ https://nl.indeed.com/viewjob?jk=b790ee965104d72b
 https://nl.indeed.com/viewjob?jk=b94ea1535d75043b
 https://nl.indeed.com/viewjob?jk=bd69e81168385220
 https://nl.indeed.com/viewjob?jk=be986152323bf146
+https://nl.indeed.com/viewjob?jk=bf6af9360baccffb
 https://nl.indeed.com/viewjob?jk=c1316cd30508b67d
 https://nl.indeed.com/viewjob?jk=cdda2c08ded4c2e0
 https://nl.indeed.com/viewjob?jk=d2e0aff20d6a95fe
@@ -1095,6 +1101,7 @@ https://www.naukri.com/job-listings-ai-product-analyst-apps-for-bharat-bengaluru
 https://www.naukri.com/job-listings-ai-product-analyst-platinus-technologies-private-limited-gurugram-2-to-6-years-301026925747
 https://www.naukri.com/job-listings-ai-product-analyst-platinus-technologies-private-limited-mumbai-2-to-6-years-301026925724
 https://www.naukri.com/job-listings-ai-product-manager-automations-backend-risk-and-operation-dhani-loans-and-services-dlsl-mumbai-1-to-6-years-031126018302
+https://www.naukri.com/job-listings-ai-product-manager-ford-business-solutions-chennai-bengaluru-6-to-11-years-071126005528
 https://www.naukri.com/job-listings-ai-product-manager-nexus-threatmodeler-software-india-ahmedabad-3-to-6-years-251126034365
 https://www.naukri.com/job-listings-ai-product-manager-senior-manager-pwc-hyderabad-bengaluru-12-to-18-years-251126014691
 https://www.naukri.com/job-listings-ai-product-manager-technical-business-analyst-agentic-ai-think-people-solutions-mumbai-all-areas-8-to-12-years-081226054397
@@ -1167,6 +1174,7 @@ https://www.naukri.com/job-listings-business-analyst-avp-natwest-digital-service
 https://www.naukri.com/job-listings-business-analyst-b2b-integration-cma-cgm-chennai-mumbai-all-areas-6-to-8-years-271126016322
 https://www.naukri.com/job-listings-business-analyst-bajaj-finance-limited-pune-1-to-3-years-261126942363
 https://www.naukri.com/job-listings-business-analyst-bajaj-finance-limited-pune-2-to-4-years-051126933745
+https://www.naukri.com/job-listings-business-analyst-bajaj-finance-limited-pune-4-to-7-years-111126910059
 https://www.naukri.com/job-listings-business-analyst-banking-domain-pwc-india-mumbai-3-to-7-years-271126016175
 https://www.naukri.com/job-listings-business-analyst-banking-hexaware-technologies-bengaluru-9-to-12-years-271126015618
 https://www.naukri.com/job-listings-business-analyst-banking-infogrowth-mumbai-all-areas-8-to-10-years-300326006121
@@ -1204,7 +1212,9 @@ https://www.naukri.com/job-listings-business-analyst-connexion-group-bengaluru-8
 https://www.naukri.com/job-listings-business-analyst-converge-staffing-solutions-new-delhi-2-to-4-years-011226014737
 https://www.naukri.com/job-listings-business-analyst-conversehr-business-solutions-hyderabad-gurugram-bengaluru-5-to-10-years-041226032059
 https://www.naukri.com/job-listings-business-analyst-corporate-actions-and-payments-ifinsol-global-hyderabad-bengaluru-5-to-10-years-121126008372
+https://www.naukri.com/job-listings-business-analyst-coxvi-technologies-gurugram-bengaluru-delhi-ncr-3-to-7-years-091226009019
 https://www.naukri.com/job-listings-business-analyst-credit-risk-careernet-bengaluru-7-to-12-years-011226022305
+https://www.naukri.com/job-listings-business-analyst-credit-risk-photon-bengaluru-8-to-13-years-091226009761
 https://www.naukri.com/job-listings-business-analyst-credit-risq-photon-bengaluru-5-to-10-years-041226016945
 https://www.naukri.com/job-listings-business-analyst-crisil-mumbai-3-to-5-years-021226024357
 https://www.naukri.com/job-listings-business-analyst-curd-rice-consortium-coimbatore-1-to-2-years-271126036921
@@ -1239,6 +1249,7 @@ https://www.naukri.com/job-listings-business-analyst-financial-products-mumbai-p
 https://www.naukri.com/job-listings-business-analyst-fintech-swaram-consultants-pune-7-to-12-years-271026025069
 https://www.naukri.com/job-listings-business-analyst-first-meridian-business-services-hyderabad-pune-bengaluru-8-to-12-years-011226018915
 https://www.naukri.com/job-listings-business-analyst-for-econometrics-modelling-dev-solutions-gurugram-3-to-5-years-241126028351
+https://www.naukri.com/job-listings-business-analyst-fresher-gurgaon-only-male-orcapod-consulting-services-noida-new-delhi-gurugram-0-to-2-years-091226010361
 https://www.naukri.com/job-listings-business-analyst-functional-analyst-ltm-noida-gurugram-bengaluru-5-to-8-years-281126015988
 https://www.naukri.com/job-listings-business-analyst-gl-mizuho-global-services-chennai-11-to-16-years-031226014527
 https://www.naukri.com/job-listings-business-analyst-global-payplus-gpp-freelancer-pune-bengaluru-5-to-8-years-081226021085
@@ -1271,6 +1282,7 @@ https://www.naukri.com/job-listings-business-analyst-jamsticks-india-bengaluru-2
 https://www.naukri.com/job-listings-business-analyst-jarus-technologies-hyderabad-4-to-9-years-040425024090
 https://www.naukri.com/job-listings-business-analyst-justo-realfintech-mumbai-all-areas-4-to-7-years-051226014315
 https://www.naukri.com/job-listings-business-analyst-k-raheja-corp-mumbai-5-to-10-years-251126032343
+https://www.naukri.com/job-listings-business-analyst-kaizen-sra-technologies-bangalore-rural-8-to-13-years-111126921928
 https://www.naukri.com/job-listings-business-analyst-kaizen-sra-technologies-mumbai-all-areas-8-to-13-years-111126923438
 https://www.naukri.com/job-listings-business-analyst-kaycee-enterprises-gurugram-6-to-11-years-261126036282
 https://www.naukri.com/job-listings-business-analyst-kiya-ai-mumbai-navi-mumbai-5-to-10-years-021226014941
@@ -1288,6 +1300,7 @@ https://www.naukri.com/job-listings-business-analyst-leading-it-co-hindco-recrui
 https://www.naukri.com/job-listings-business-analyst-leading-it-co-hindco-recruitment-consultants-new-delhi-3-to-8-years-271126943946
 https://www.naukri.com/job-listings-business-analyst-lending-ai-projects-bdo-india-mumbai-5-to-10-years-250926033334
 https://www.naukri.com/job-listings-business-analyst-life-asia-planit-testing-india-mumbai-all-areas-4-to-8-years-311026011016
+https://www.naukri.com/job-listings-business-analyst-life-insurance-clover-infotech-mumbai-all-areas-5-to-8-years-091226009318
 https://www.naukri.com/job-listings-business-analyst-lloyds-technology-centre-hyderabad-3-to-7-years-021226023740
 https://www.naukri.com/job-listings-business-analyst-loan-iq-processq-india-bengaluru-9-to-14-years-031226027110
 https://www.naukri.com/job-listings-business-analyst-logistics-cozentus-technologies-bhubaneswar-hyderabad-7-to-12-years-120526025144
@@ -1355,6 +1368,7 @@ https://www.naukri.com/job-listings-business-analyst-retail-analytics-f2f-interv
 https://www.naukri.com/job-listings-business-analyst-retail-e-commerce-proso-ai-technologies-noida-greater-noida-delhi-ncr-5-to-10-years-301126016967
 https://www.naukri.com/job-listings-business-analyst-retirement-cognizant-pune-chennai-delhi-ncr-9-to-14-years-041226025304
 https://www.naukri.com/job-listings-business-analyst-risk-management-grc-for-hybrid-mode-anlage-infotech-noida-hyderabad-bengaluru-7-to-10-years-021226010330
+https://www.naukri.com/job-listings-business-analyst-rossari-biotech-mumbai-5-to-7-years-021226010451
 https://www.naukri.com/job-listings-business-analyst-rossari-biotech-mumbai-8-to-10-years-021226010451
 https://www.naukri.com/job-listings-business-analyst-rotational-shifts-afternoon-and-night-intercontinental-exchange-ice-hyderabad-2-to-5-years-280226016343
 https://www.naukri.com/job-listings-business-analyst-route-mobile-rml-delhi-ncr-mumbai-all-areas-0-to-2-years-251126030310
@@ -1455,10 +1469,13 @@ https://www.naukri.com/job-listings-director-senior-product-manager-artificial-i
 https://www.naukri.com/job-listings-director-senior-product-manager-artificial-intelligence-b2b-saas-l-consultbae-mumbai-all-areas-6-to-10-years-261026916561
 https://www.naukri.com/job-listings-domain-consultant-business-analyst-functional-consultant-part-time-datagaps-hyderabad-6-to-11-years-251126028287
 https://www.naukri.com/job-listings-ecommerce-manager-product-manager-international-ecommerce-nextplay-retail-chennai-5-to-10-years-200925009976
+https://www.naukri.com/job-listings-engineering-business-analyst-ge-renewable-energy-technologies-private-limited-noida-pallavaram-6-to-11-years-111126929076
 https://www.naukri.com/job-listings-enterprise-product-manager-shree-hr-consultancy-services-bengaluru-10-to-15-years-041226910361
 https://www.naukri.com/job-listings-erp-pre-sales-business-analyst-oracle-netsuite-erp-metafygx-technologies-coimbatore-2-to-5-years-291126002669
+https://www.naukri.com/job-listings-excellent-opportunity-for-business-analyst-senior-ba-with-artizent-artizent-bengaluru-9-to-14-years-091126007528
 https://www.naukri.com/job-listings-executive-product-management-promotion-v-s-international-tarapur-boisar-4-to-5-years-041226014497
 https://www.naukri.com/job-listings-expert-senior-business-analyst-ciklum-pune-chennai-bengaluru-5-to-10-years-301026015827
+https://www.naukri.com/job-listings-face-to-face-interview-14-oct-business-analyst-healthcare-insurance-hexaware-technologies-hyderabad-bengaluru-6-to-11-years-121126024023
 https://www.naukri.com/job-listings-financial-analyst-business-analyst-banking-operations-45k-skills-and-noida-new-delhi-gurugram-0-to-4-years-061226001207
 https://www.naukri.com/job-listings-forward-deployed-product-manager-leadsquared-bengaluru-4-to-7-years-041226028765
 https://www.naukri.com/job-listings-fraud-tech-business-analyst-ba-capgemini-pune-chennai-bengaluru-6-to-11-years-041126010069
@@ -1550,6 +1567,7 @@ https://www.naukri.com/job-listings-lead-engineer-2-product-analyst-data-product
 https://www.naukri.com/job-listings-lead-manager-product-management-bodhi-hr-solutions-bengaluru-18-to-20-years-011226024040
 https://www.naukri.com/job-listings-lead-principal-product-management-ai-pdlc-coach-opentext-technologies-india-pvt-ltd-bengaluru-7-to-12-years-261126933801
 https://www.naukri.com/job-listings-lead-principal-product-manager-airflow-bmc-software-india-private-limited-pune-13-to-16-years-081226944406
+https://www.naukri.com/job-listings-lead-product-manager-aiops-s-p-capital-iq-india-pvt-ltd-hyderabad-10-to-15-years-111126932255
 https://www.naukri.com/job-listings-lead-product-manager-earner-uber-india-research-and-development-private-limited-bengaluru-7-to-12-years-261126913446
 https://www.naukri.com/job-listings-lead-product-manager-sap-opentext-technologies-india-pvt-ltd-hyderabad-10-to-15-years-031226936403
 https://www.naukri.com/job-listings-lead-product-manager-wells-fargo-international-solutions-private-ltd-hyderabad-5-to-10-years-081226907287
@@ -1569,8 +1587,11 @@ https://www.naukri.com/job-listings-manager-business-analyst-analytics-golden-op
 https://www.naukri.com/job-listings-manager-business-analyst-fil-india-business-and-research-services-private-limited-gurugram-3-to-8-years-011226910737
 https://www.naukri.com/job-listings-manager-business-analyst-fyndbridge-consulting-services-new-delhi-10-to-15-years-261126037510
 https://www.naukri.com/job-listings-manager-business-analyst-investment-management-fidelity-international-bengaluru-delhi-ncr-8-to-15-years-011226020625
+https://www.naukri.com/job-listings-manager-business-analyst-sales-operations-skillventory-pune-8-to-13-years-171126019153
 https://www.naukri.com/job-listings-manager-business-product-management-evolute-group-mumbai-bengaluru-mumbai-all-areas-6-to-11-years-261126041503
+https://www.naukri.com/job-listings-manager-product-management-indegene-pune-bengaluru-10-to-12-years-091226010287
 https://www.naukri.com/job-listings-manager-product-management-voltas-mumbai-5-to-10-years-071226032062
+https://www.naukri.com/job-listings-manager-senior-manager-technical-product-management-bharti-axa-life-insurance-mumbai-suburban-mumbai-all-areas-2-to-7-years-121126031524
 https://www.naukri.com/job-listings-marketing-manager-group-product-manager-dermatology-eris-mumbai-all-areas-8-to-13-years-241025008987
 https://www.naukri.com/job-listings-marketing-manager-product-manager-strata-geosystems-mumbai-all-areas-6-to-11-years-191126032290
 https://www.naukri.com/job-listings-mdm-project-manager-business-analyst-pm-ba-medtech-domain-mewar-technology-services-bengaluru-10-to-15-years-021126003865
@@ -1722,6 +1743,7 @@ https://www.naukri.com/job-listings-product-manager-ibig-hdfc-bank-limited-mumba
 https://www.naukri.com/job-listings-product-manager-ifieldsmart-technology-llp-nashik-5-to-10-years-161126016575
 https://www.naukri.com/job-listings-product-manager-ii-principal-global-services-pvt-ltd-pune-10-to-15-years-071226033185
 https://www.naukri.com/job-listings-product-manager-ii-technical-product-owner-7-eleven-corporate-services-bengaluru-5-to-7-years-261126043499
+https://www.naukri.com/job-listings-product-manager-immediate-joiner-hi-focus-chennai-5-to-10-years-091226010726
 https://www.naukri.com/job-listings-product-manager-immediate-joiners-navikenz-india-pune-gurugram-bengaluru-10-to-19-years-051226014236
 https://www.naukri.com/job-listings-product-manager-immediate-joiners-navikenz-india-pune-gurugram-bengaluru-10-to-20-years-031226039632
 https://www.naukri.com/job-listings-product-manager-impact-guru-bengaluru-5-to-14-years-031226942681
@@ -1742,6 +1764,7 @@ https://www.naukri.com/job-listings-product-manager-inverter-mijas-consultants-j
 https://www.naukri.com/job-listings-product-manager-investment-advisory-skillventory-mumbai-all-areas-4-to-9-years-081226044843
 https://www.naukri.com/job-listings-product-manager-invok-hr-nagpur-10-to-15-years-271126013278
 https://www.naukri.com/job-listings-product-manager-iot-cloud-platform-kone-elevator-india-pvt-ltd-chennai-6-to-11-years-031226012266
+https://www.naukri.com/job-listings-product-manager-itsm-nexturn-hyderabad-bengaluru-8-to-13-years-131126022418
 https://www.naukri.com/job-listings-product-manager-js-jobstick-technologies-hyderabad-chennai-16-to-22-years-261126031799
 https://www.naukri.com/job-listings-product-manager-kemin-industries-chennai-10-to-15-years-281026033632
 https://www.naukri.com/job-listings-product-manager-knockzip-pvt-ltd-kolkata-3-to-8-years-061226002149
@@ -1774,6 +1797,7 @@ https://www.naukri.com/job-listings-product-manager-operations-the-sleep-company
 https://www.naukri.com/job-listings-product-manager-orchid-pharma-gurugram-8-to-13-years-021226013686
 https://www.naukri.com/job-listings-product-manager-personal-loans-kotak-mahindra-bank-mumbai-5-to-8-years-031126012151
 https://www.naukri.com/job-listings-product-manager-pharma-modi-mundipharma-new-delhi-5-to-10-years-090625921581
+https://www.naukri.com/job-listings-product-manager-pivotal-mumbai-all-areas-6-to-11-years-091226007235
 https://www.naukri.com/job-listings-product-manager-policy-inclusion-bharat-banking-retail-assets-axis-bank-mumbai-all-areas-8-to-12-years-151026033987
 https://www.naukri.com/job-listings-product-manager-power-systems-saas-eiris-innovations-pune-8-to-13-years-261126019452
 https://www.naukri.com/job-listings-product-manager-pragma-edge-software-services-hyderabad-8-to-13-years-251126029721
@@ -1875,6 +1899,7 @@ https://www.naukri.com/job-listings-rpa-business-analyst-itc-infotech-bengaluru-
 https://www.naukri.com/job-listings-safe-product-owner-with-reinsurance-expertise-luxoft-india-llp-mumbai-pune-chennai-11-to-14-years-261126913139
 https://www.naukri.com/job-listings-sales-and-product-manager-supreme-textiles-jaipur-1-to-6-years-271126042814
 https://www.naukri.com/job-listings-sales-and-product-manager-webreinvent-technologies-gurugram-2-to-5-years-301126022936
+https://www.naukri.com/job-listings-salesforce-business-analyst-hexaware-technologies-ahmedabad-chennai-bengaluru-9-to-12-years-121126027524
 https://www.naukri.com/job-listings-salesforce-business-analyst-hexaware-technologies-pune-chennai-bengaluru-4-to-6-years-011226032506
 https://www.naukri.com/job-listings-salesforce-business-analyst-net-connect-bengaluru-0-to-0-years-081226053078
 https://www.naukri.com/job-listings-salesforce-business-analyst-seasearcher-india-chennai-4-to-9-years-271126056898
@@ -1904,8 +1929,10 @@ https://www.naukri.com/job-listings-senior-business-analyst-bajaj-finance-limite
 https://www.naukri.com/job-listings-senior-business-analyst-bajaj-finance-limited-pune-4-to-7-years-291026928921
 https://www.naukri.com/job-listings-senior-business-analyst-bajaj-finance-limited-pune-4-to-7-years-291026929107
 https://www.naukri.com/job-listings-senior-business-analyst-bajaj-finance-limited-pune-6-to-7-years-291026932680
+https://www.naukri.com/job-listings-senior-business-analyst-bajaj-finance-limited-pune-pune-4-to-7-years-121126926429
 https://www.naukri.com/job-listings-senior-business-analyst-banking-bfsi-7-years-vietnam-onsite-virtusa-hyderabad-pune-chennai-6-to-11-years-031226032898
 https://www.naukri.com/job-listings-senior-business-analyst-banking-domain-only-government-e-governance-g-r-consultants-delhi-ncr-5-to-10-years-081226021884
+https://www.naukri.com/job-listings-senior-business-analyst-bfsi-immediate-joiner-only-apply-straive-noida-pune-gurugram-5-to-10-years-121126034381
 https://www.naukri.com/job-listings-senior-business-analyst-broadridge-capital-markets-kk-software-associates-pune-bengaluru-8-to-10-years-041226010767
 https://www.naukri.com/job-listings-senior-business-analyst-capgemini-technology-services-india-limited-navi-mumbai-3-to-8-years-081226911678
 https://www.naukri.com/job-listings-senior-business-analyst-cigna-healthcare-cigna-bengaluru-8-to-12-years-011226020548
@@ -1934,6 +1961,7 @@ https://www.naukri.com/job-listings-senior-business-analyst-nobroker-bengaluru-4
 https://www.naukri.com/job-listings-senior-business-analyst-oracle-fusion-erp-epm-nlb-services-noida-5-to-10-years-011226014513
 https://www.naukri.com/job-listings-senior-business-analyst-paltech-consulting-hyderabad-3-to-6-years-271126021939
 https://www.naukri.com/job-listings-senior-business-analyst-paltech-consulting-hyderabad-3-to-7-years-031226026047
+https://www.naukri.com/job-listings-senior-business-analyst-private-banking-wealth-management-bypeople-technologies-pune-bengaluru-8-to-15-years-091226011404
 https://www.naukri.com/job-listings-senior-business-analyst-regulatory-reporting-epam-systems-hyderabad-bengaluru-5-to-8-years-061126025972
 https://www.naukri.com/job-listings-senior-business-analyst-rpa-itc-infotech-bengaluru-12-to-16-years-261126036144
 https://www.naukri.com/job-listings-senior-business-analyst-salesforce-valuelabs-pune-5-to-10-years-261126009117
@@ -2019,9 +2047,11 @@ https://www.naukri.com/job-listings-servicenow-business-analyst-business-process
 https://www.naukri.com/job-listings-servicenow-business-analyst-cgi-information-systems-and-management-consultants-hyderabad-6-to-10-years-261126912231
 https://www.naukri.com/job-listings-servicenow-business-analyst-computacenter-bengaluru-8-to-13-years-030926019466
 https://www.naukri.com/job-listings-servicenow-business-analyst-edynamic-service-providers-pune-5-to-10-years-081226056628
+https://www.naukri.com/job-listings-servicenow-business-analyst-kaizen-sra-technologies-mumbai-all-areas-6-to-10-years-111126923035
 https://www.naukri.com/job-listings-servicenow-business-analyst-sie-brains-bengaluru-5-to-20-years-251126028535
 https://www.naukri.com/job-listings-servicenow-business-analyst-varite-hyderabad-chennai-bengaluru-5-to-10-years-021226021603
 https://www.naukri.com/job-listings-servicenow-business-analyst-varite-hyderabad-chennai-bengaluru-7-to-12-years-081226050928
+https://www.naukri.com/job-listings-sfmc-business-analyst-kaizen-sra-technologies-bengaluru-5-to-10-years-111126922392
 https://www.naukri.com/job-listings-software-business-analyst-support-for-us-healthcare-vision-2k-hyderabad-2-to-5-years-151026028572
 https://www.naukri.com/job-listings-solution-consultant-business-analyst-desk-nine-bengaluru-2-to-6-years-041226021807
 https://www.naukri.com/job-listings-specialist-business-analyst-sg-india-bengaluru-8-to-13-years-210926028058
