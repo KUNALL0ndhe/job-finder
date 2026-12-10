@@ -13,6 +13,7 @@ https://de.indeed.com/viewjob?jk=12bc23bf10849d8b
 https://de.indeed.com/viewjob?jk=14586885a80c0650
 https://de.indeed.com/viewjob?jk=15c0e792f49a0bd9
 https://de.indeed.com/viewjob?jk=164148ce830e5674
+https://de.indeed.com/viewjob?jk=164f6c8843f7010e
 https://de.indeed.com/viewjob?jk=1c1ed90fdd7e30da
 https://de.indeed.com/viewjob?jk=1ca04898c037f31c
 https://de.indeed.com/viewjob?jk=1ca3f5050907c47b
@@ -923,6 +924,7 @@ https://in.indeed.com/viewjob?jk=b063f6b1b9c873ed
 https://in.indeed.com/viewjob?jk=b0a71b111095c55e
 https://in.indeed.com/viewjob?jk=b1afe39f3150978c
 https://in.indeed.com/viewjob?jk=b1b468e54d8f2b21
+https://in.indeed.com/viewjob?jk=b229ee94c4685e3d
 https://in.indeed.com/viewjob?jk=b38e09065ad8d3e3
 https://in.indeed.com/viewjob?jk=b3b4c5991edd1e05
 https://in.indeed.com/viewjob?jk=b3e45b3c37508f2b
@@ -1059,6 +1061,7 @@ https://in.indeed.com/viewjob?jk=d85a2746735eaf2c
 https://in.indeed.com/viewjob?jk=d8adb0930358110d
 https://in.indeed.com/viewjob?jk=d8df24cfa15bfc8d
 https://in.indeed.com/viewjob?jk=d9008b93c5e619b5
+https://in.indeed.com/viewjob?jk=d93518cd596ea947
 https://in.indeed.com/viewjob?jk=d9430052798f08e1
 https://in.indeed.com/viewjob?jk=d974c0d690e29dec
 https://in.indeed.com/viewjob?jk=dabea0c31d4eaf2b
@@ -1769,6 +1772,7 @@ https://www.naukri.com/job-listings-group-product-manager-torrent-pharmaceutical
 https://www.naukri.com/job-listings-growth-product-manager-funnel-analyst-longshort-labs-pvt-ltd-new-delhi-3-to-8-years-081226503277
 https://www.naukri.com/job-listings-guidewire-billing-center-business-analyst-hexaware-technologies-hyderabad-pune-chennai-6-to-11-years-091226006289
 https://www.naukri.com/job-listings-guidewire-business-analyst-cognizant-bengaluru-7-to-12-years-041126021303
+https://www.naukri.com/job-listings-guidewire-business-analyst-f-f-consulting-services-bengaluru-5-to-10-years-101226936058
 https://www.naukri.com/job-listings-guidewire-business-analyst-f-f-consulting-services-kochi-5-to-10-years-101226936077
 https://www.naukri.com/job-listings-guidewire-business-analyst-hexaware-technologies-bengaluru-9-to-14-years-131126011419
 https://www.naukri.com/job-listings-guidewire-business-analyst-luxoft-bengaluru-5-to-10-years-101226010788
@@ -2069,6 +2073,7 @@ https://www.naukri.com/job-listings-product-manager-mac-chem-products-mumbai-mum
 https://www.naukri.com/job-listings-product-manager-mahindra-finance-mumbai-8-to-13-years-111126018039
 https://www.naukri.com/job-listings-product-manager-mancer-consulting-services-bengaluru-3-to-7-years-081226055084
 https://www.naukri.com/job-listings-product-manager-manufacturing-exposure-markzin-young-kolkata-7-to-12-years-081226051564
+https://www.naukri.com/job-listings-product-manager-marketing-focus-executive-am-f-f-consulting-services-pune-3-to-6-years-101226937226
 https://www.naukri.com/job-listings-product-manager-marketing-industrial-flooring-careerist-management-consultants-mumbai-all-areas-3-to-8-years-101226040087
 https://www.naukri.com/job-listings-product-manager-mavs-global-chennai-2-to-4-years-101226016573
 https://www.naukri.com/job-listings-product-manager-mf-lkp-securities-mumbai-mumbai-suburban-navi-mumbai-2-to-7-years-261126032137
