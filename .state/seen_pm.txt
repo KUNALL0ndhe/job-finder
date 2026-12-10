@@ -204,8 +204,10 @@ https://de.indeed.com/viewjob?jk=df8dde8943dc5110
 https://de.indeed.com/viewjob?jk=e086677a88c21e12
 https://de.indeed.com/viewjob?jk=e23c9df145b12004
 https://de.indeed.com/viewjob?jk=e4d482159bde4195
+https://de.indeed.com/viewjob?jk=e5b86e7591bcef3a
 https://de.indeed.com/viewjob?jk=e6c43439a9d2cebf
 https://de.indeed.com/viewjob?jk=e731345e38fb3f73
+https://de.indeed.com/viewjob?jk=e77fc241c6e73b8b
 https://de.indeed.com/viewjob?jk=e80d754be35c1030
 https://de.indeed.com/viewjob?jk=e9ea04beb1176352
 https://de.indeed.com/viewjob?jk=ea53bf094d0a1ea1
@@ -402,6 +404,7 @@ https://in.indeed.com/viewjob?jk=255acd5ee0b619c5
 https://in.indeed.com/viewjob?jk=25bfe78516fb69a4
 https://in.indeed.com/viewjob?jk=25ddb6bc62fae9a3
 https://in.indeed.com/viewjob?jk=263a3c399dd4ef44
+https://in.indeed.com/viewjob?jk=264cbfabd7d9a102
 https://in.indeed.com/viewjob?jk=265f22da472e7a42
 https://in.indeed.com/viewjob?jk=269329d36a491aa2
 https://in.indeed.com/viewjob?jk=26ef0604c9123910
@@ -718,6 +721,7 @@ https://in.indeed.com/viewjob?jk=8b8ef1f9eeb98d58
 https://in.indeed.com/viewjob?jk=8ba27f43a7cc2b94
 https://in.indeed.com/viewjob?jk=8bac9f62447aa33d
 https://in.indeed.com/viewjob?jk=8be247ebb6b95be5
+https://in.indeed.com/viewjob?jk=8bf174429b5f1345
 https://in.indeed.com/viewjob?jk=8c4ea8cf3888954e
 https://in.indeed.com/viewjob?jk=8ca90a90c2521f3d
 https://in.indeed.com/viewjob?jk=8cd5826948135e55
@@ -816,6 +820,7 @@ https://in.indeed.com/viewjob?jk=a3c91c96a09fe459
 https://in.indeed.com/viewjob?jk=a3e10c006b0d8501
 https://in.indeed.com/viewjob?jk=a59cacceeed0a093
 https://in.indeed.com/viewjob?jk=a5c6f92b0e7eb681
+https://in.indeed.com/viewjob?jk=a6676a15d43c1ae2
 https://in.indeed.com/viewjob?jk=a6ad402bef6413d6
 https://in.indeed.com/viewjob?jk=a6cdf21e616234a7
 https://in.indeed.com/viewjob?jk=a729766590cfac84
@@ -1965,6 +1970,7 @@ https://www.naukri.com/job-listings-product-manager-recommendations-growth-iimjo
 https://www.naukri.com/job-listings-product-manager-redbus-bengaluru-2-to-5-years-011226030392
 https://www.naukri.com/job-listings-product-manager-redington-group-chennai-4-to-8-years-091226057751
 https://www.naukri.com/job-listings-product-manager-reliance-life-sciences-rls-navi-mumbai-4-to-9-years-251126033062
+https://www.naukri.com/job-listings-product-manager-resource-innovtech-solutions-hyderabad-10-to-20-years-101226010197
 https://www.naukri.com/job-listings-product-manager-retail-asset-cross-sell-bharat-banking-axis-bank-mumbai-all-areas-7-to-10-years-131026047476
 https://www.naukri.com/job-listings-product-manager-retention-apollo-hospitals-hyderabad-bengaluru-4-to-8-years-220426019354
 https://www.naukri.com/job-listings-product-manager-rusan-pharma-mumbai-3-to-8-years-051226015817
