@@ -73,6 +73,7 @@ https://de.indeed.com/viewjob?jk=61a5dcb99aa04407
 https://de.indeed.com/viewjob?jk=6394762ac8f24537
 https://de.indeed.com/viewjob?jk=64ae1bc98837071b
 https://de.indeed.com/viewjob?jk=657169e7e3184a7b
+https://de.indeed.com/viewjob?jk=67e7c93bcb8475f8
 https://de.indeed.com/viewjob?jk=68271942bab679ac
 https://de.indeed.com/viewjob?jk=6a0b568d29b944af
 https://de.indeed.com/viewjob?jk=6acf0dfcd9b66977
@@ -282,6 +283,7 @@ https://ie.indeed.com/viewjob?jk=edeb65c935c53e99
 https://ie.indeed.com/viewjob?jk=f4f532eeb1b5af07
 https://ie.indeed.com/viewjob?jk=fd99d579a2092879
 https://in.indeed.com/viewjob?jk=003cec1fd6db9f8b
+https://in.indeed.com/viewjob?jk=0131e90807f96215
 https://in.indeed.com/viewjob?jk=014500880ac3378d
 https://in.indeed.com/viewjob?jk=014ba7c244e8c581
 https://in.indeed.com/viewjob?jk=01a962dda145a8b6
@@ -372,6 +374,7 @@ https://in.indeed.com/viewjob?jk=1a8c96ea6bc46db4
 https://in.indeed.com/viewjob?jk=1abef048bde54c8e
 https://in.indeed.com/viewjob?jk=1af9c8e7794f4fad
 https://in.indeed.com/viewjob?jk=1b7a644ac97a2c96
+https://in.indeed.com/viewjob?jk=1bc3560f5604f110
 https://in.indeed.com/viewjob?jk=1bc8941027dbf7f8
 https://in.indeed.com/viewjob?jk=1bd021d95dca77cb
 https://in.indeed.com/viewjob?jk=1be1002999905b86
@@ -575,6 +578,7 @@ https://in.indeed.com/viewjob?jk=606112de7ab5b805
 https://in.indeed.com/viewjob?jk=60d533820b090897
 https://in.indeed.com/viewjob?jk=60dc329ca48cef3a
 https://in.indeed.com/viewjob?jk=60e4602509e0ef7a
+https://in.indeed.com/viewjob?jk=61d1aaf2f60fd4a6
 https://in.indeed.com/viewjob?jk=620f0d8f42c1a433
 https://in.indeed.com/viewjob?jk=6295cdb5242424a4
 https://in.indeed.com/viewjob?jk=65848194bbc7a6f6
@@ -585,6 +589,7 @@ https://in.indeed.com/viewjob?jk=665592c3e5adf285
 https://in.indeed.com/viewjob?jk=6665c50591add453
 https://in.indeed.com/viewjob?jk=6737800650c0b4f4
 https://in.indeed.com/viewjob?jk=676d279851e8edda
+https://in.indeed.com/viewjob?jk=676f4c540865e0b6
 https://in.indeed.com/viewjob?jk=67c2f3a1a0e76585
 https://in.indeed.com/viewjob?jk=67e4223a85edf191
 https://in.indeed.com/viewjob?jk=688cac4fe2522414
@@ -731,6 +736,7 @@ https://in.indeed.com/viewjob?jk=8d1fba4f4fb157d5
 https://in.indeed.com/viewjob?jk=8d9e8a5cbe03b70d
 https://in.indeed.com/viewjob?jk=8de7d02abb5b7e0e
 https://in.indeed.com/viewjob?jk=8e30e41f338b568f
+https://in.indeed.com/viewjob?jk=9085d501ec78b951
 https://in.indeed.com/viewjob?jk=90ab8ff7ac9abde9
 https://in.indeed.com/viewjob?jk=90bd8ed916065b7a
 https://in.indeed.com/viewjob?jk=9133db697e0d6d48
@@ -1039,6 +1045,7 @@ https://in.indeed.com/viewjob?jk=eb065afbdc11cb73
 https://in.indeed.com/viewjob?jk=eb2316ba58038f8f
 https://in.indeed.com/viewjob?jk=eb5717a09d3d006d
 https://in.indeed.com/viewjob?jk=eb8d3808eac2b562
+https://in.indeed.com/viewjob?jk=eb90767322b17949
 https://in.indeed.com/viewjob?jk=ebbb565b2b8ac3a5
 https://in.indeed.com/viewjob?jk=ec1226a65745415b
 https://in.indeed.com/viewjob?jk=ec7b94f84edb6437
@@ -1214,6 +1221,7 @@ https://nl.indeed.com/viewjob?jk=f3db8444fc346049
 https://nl.indeed.com/viewjob?jk=f5c1d461c13c5553
 https://nl.indeed.com/viewjob?jk=f66c4420b02b6268
 https://nl.indeed.com/viewjob?jk=f6f401cd63a24986
+https://nl.indeed.com/viewjob?jk=f811ca4ce610c658
 https://www.naukri.com/job-listings-aem-product-manager-infinites-hr-services-pune-hyderabad-pune-bengaluru-8-to-11-years-301126007637
 https://www.naukri.com/job-listings-agm-dgm-product-manager-horizontal-turning-lathe-htl-ventures-hrd-centre-bengaluru-15-to-24-years-051226014734
 https://www.naukri.com/job-listings-ai-agent-product-manager-nxtwave-disruptive-technologies-hiring-for-client-noida-3-to-5-years-281126015106
@@ -1650,6 +1658,7 @@ https://www.naukri.com/job-listings-growth-product-manager-funnel-analyst-longsh
 https://www.naukri.com/job-listings-guidewire-billing-center-business-analyst-hexaware-technologies-hyderabad-pune-chennai-6-to-11-years-091226006289
 https://www.naukri.com/job-listings-guidewire-business-analyst-cognizant-bengaluru-7-to-12-years-041126021303
 https://www.naukri.com/job-listings-guidewire-business-analyst-hexaware-technologies-bengaluru-9-to-14-years-131126011419
+https://www.naukri.com/job-listings-guidewire-business-analyst-luxoft-bengaluru-5-to-10-years-101226010788
 https://www.naukri.com/job-listings-guidewire-business-analyst-p-c-4-years-gurugram-hybrid-crescendo-global-leadership-hiring-india-gurugram-4-to-8-years-261126045067
 https://www.naukri.com/job-listings-guidewire-developer-and-guidewire-business-analyst-hexaware-technologies-bengaluru-6-to-11-years-080926011789
 https://www.naukri.com/job-listings-hcl-opportunity-for-product-manager-hcltech-noida-11-to-16-years-071226017046
@@ -2115,6 +2124,7 @@ https://www.naukri.com/job-listings-senior-business-analyst-intellect-design-are
 https://www.naukri.com/job-listings-senior-business-analyst-investment-banking-epam-systems-pune-5-to-8-years-061126026029
 https://www.naukri.com/job-listings-senior-business-analyst-learningmate-solutions-kolkata-mumbai-7-to-10-years-041126028609
 https://www.naukri.com/job-listings-senior-business-analyst-logistic-immediate-joiner-only-skills-bridge-bengaluru-7-to-10-years-271126018189
+https://www.naukri.com/job-listings-senior-business-analyst-manipal-hospitals-bengaluru-5-to-8-years-101226010866
 https://www.naukri.com/job-listings-senior-business-analyst-markup-designs-noida-8-to-12-years-071226026052
 https://www.naukri.com/job-listings-senior-business-analyst-neo-tech-consulting-services-mumbai-all-areas-5-to-8-years-041226032306
 https://www.naukri.com/job-listings-senior-business-analyst-net-connect-chennai-9-to-12-years-081226052494
