@@ -224,6 +224,7 @@ https://de.indeed.com/viewjob?jk=e77fc241c6e73b8b
 https://de.indeed.com/viewjob?jk=e80d754be35c1030
 https://de.indeed.com/viewjob?jk=e9ea04beb1176352
 https://de.indeed.com/viewjob?jk=ea53bf094d0a1ea1
+https://de.indeed.com/viewjob?jk=ede2b22e62901896
 https://de.indeed.com/viewjob?jk=ee4bde0e9303085a
 https://de.indeed.com/viewjob?jk=ef25300138e22f82
 https://de.indeed.com/viewjob?jk=efc4796688b4b916
@@ -245,6 +246,7 @@ https://de.indeed.com/viewjob?jk=fe4c555d2d291915
 https://de.indeed.com/viewjob?jk=fec5bcbc5178218f
 https://de.indeed.com/viewjob?jk=fecddb59e8fec288
 https://de.indeed.com/viewjob?jk=fef21c44b5d8616c
+https://de.indeed.com/viewjob?jk=fff1b52e6fe813ec
 https://ie.indeed.com/viewjob?jk=097e5abe19aef436
 https://ie.indeed.com/viewjob?jk=10bc1c400df6660a
 https://ie.indeed.com/viewjob?jk=12c564e8a9f89d6f
@@ -979,6 +981,7 @@ https://in.indeed.com/viewjob?jk=c2c49da008ae62fa
 https://in.indeed.com/viewjob?jk=c2ce7c2ec1e905c8
 https://in.indeed.com/viewjob?jk=c2dcc2e8f4e97c37
 https://in.indeed.com/viewjob?jk=c31028d70583964f
+https://in.indeed.com/viewjob?jk=c37bac88be13d68b
 https://in.indeed.com/viewjob?jk=c3a2a7ebb84ae23e
 https://in.indeed.com/viewjob?jk=c3edb19e3bc11f75
 https://in.indeed.com/viewjob?jk=c46afc68ace0cb3d
@@ -1138,6 +1141,7 @@ https://in.indeed.com/viewjob?jk=f614fa391c538fe5
 https://in.indeed.com/viewjob?jk=f62c7e92e28c1d9c
 https://in.indeed.com/viewjob?jk=f652b3acdb647de3
 https://in.indeed.com/viewjob?jk=f65793b192b3ffce
+https://in.indeed.com/viewjob?jk=f676c60b5fb16b57
 https://in.indeed.com/viewjob?jk=f6920d9d8263e48f
 https://in.indeed.com/viewjob?jk=f718b1648ec3bf4b
 https://in.indeed.com/viewjob?jk=f73f5d806f610240
@@ -1272,6 +1276,7 @@ https://nl.indeed.com/viewjob?jk=c1316cd30508b67d
 https://nl.indeed.com/viewjob?jk=cdda2c08ded4c2e0
 https://nl.indeed.com/viewjob?jk=d2e0aff20d6a95fe
 https://nl.indeed.com/viewjob?jk=d45ad8c8716d365f
+https://nl.indeed.com/viewjob?jk=d62414755d646570
 https://nl.indeed.com/viewjob?jk=d7b319ae186c96dc
 https://nl.indeed.com/viewjob?jk=d90a7b39146e8a0d
 https://nl.indeed.com/viewjob?jk=d9da71eda9f440f8
@@ -1393,6 +1398,7 @@ https://www.naukri.com/job-listings-business-analyst-avp-natwest-digital-service
 https://www.naukri.com/job-listings-business-analyst-b2b-integration-cma-cgm-chennai-mumbai-all-areas-6-to-8-years-271126016322
 https://www.naukri.com/job-listings-business-analyst-bajaj-finance-limited-pune-1-to-3-years-261126942363
 https://www.naukri.com/job-listings-business-analyst-bajaj-finance-limited-pune-2-to-4-years-051126933745
+https://www.naukri.com/job-listings-business-analyst-bajaj-finance-limited-pune-4-to-7-years-101226932705
 https://www.naukri.com/job-listings-business-analyst-bajaj-finance-limited-pune-4-to-7-years-111126910059
 https://www.naukri.com/job-listings-business-analyst-banking-contact-centre-operation-mumbai-gurgaon-qktech-gurugram-mumbai-all-areas-8-to-10-years-091226045686
 https://www.naukri.com/job-listings-business-analyst-banking-domain-pwc-india-mumbai-3-to-7-years-271126016175
@@ -1927,6 +1933,7 @@ https://www.naukri.com/job-listings-product-management-muthoot-fincorp-mfl-thiru
 https://www.naukri.com/job-listings-product-management-performance-products-galaxy-surfactants-navi-mumbai-2-to-4-years-051226013012
 https://www.naukri.com/job-listings-product-management-senior-staff-data-platform-equinix-india-professional-services-private-limited-bengaluru-8-to-13-years-261126913563
 https://www.naukri.com/job-listings-product-management-specialist-core-infra-services-development-tata-communications-ltd-bengaluru-5-to-10-years-261126912678
+https://www.naukri.com/job-listings-product-management-specialist-s-p-capital-iq-india-pvt-ltd-gurugram-5-to-10-years-101226932968
 https://www.naukri.com/job-listings-product-management-team-rayax-drug-india-pvt-ltd-gurugram-2-to-5-years-301126007639
 https://www.naukri.com/job-listings-product-management-wealth-management-epam-systems-hyderabad-10-to-13-years-040926000176
 https://www.naukri.com/job-listings-product-manager-2-optum-hyderabad-9-to-14-years-041126022556
@@ -2225,6 +2232,7 @@ https://www.naukri.com/job-listings-senior-business-analyst-bajaj-finance-limite
 https://www.naukri.com/job-listings-senior-business-analyst-bajaj-finance-limited-pune-1-to-3-years-261126941846
 https://www.naukri.com/job-listings-senior-business-analyst-bajaj-finance-limited-pune-3-to-4-years-051126932862
 https://www.naukri.com/job-listings-senior-business-analyst-bajaj-finance-limited-pune-3-to-4-years-101226930262
+https://www.naukri.com/job-listings-senior-business-analyst-bajaj-finance-limited-pune-3-to-4-years-101226930269
 https://www.naukri.com/job-listings-senior-business-analyst-bajaj-finance-limited-pune-4-to-6-years-051126933831
 https://www.naukri.com/job-listings-senior-business-analyst-bajaj-finance-limited-pune-4-to-7-years-291026928921
 https://www.naukri.com/job-listings-senior-business-analyst-bajaj-finance-limited-pune-4-to-7-years-291026929107
