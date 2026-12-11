@@ -125,6 +125,7 @@ https://de.indeed.com/viewjob?jk=898c2e3d0f2a9ffe
 https://de.indeed.com/viewjob?jk=8aa83cec93e3cdd6
 https://de.indeed.com/viewjob?jk=8b99fc71721db825
 https://de.indeed.com/viewjob?jk=8d91b83e52977f5d
+https://de.indeed.com/viewjob?jk=8e4fcf1d33c714ef
 https://de.indeed.com/viewjob?jk=8ecb31734bbb88d1
 https://de.indeed.com/viewjob?jk=8f31c6917f07bb88
 https://de.indeed.com/viewjob?jk=8f7ae1b26b5c5416
@@ -552,6 +553,7 @@ https://in.indeed.com/viewjob?jk=4adaa862d2ed22df
 https://in.indeed.com/viewjob?jk=4adab738ea2ba011
 https://in.indeed.com/viewjob?jk=4af6580d5b27adeb
 https://in.indeed.com/viewjob?jk=4b14651e2911050b
+https://in.indeed.com/viewjob?jk=4b2346c0aa992756
 https://in.indeed.com/viewjob?jk=4b972822df1aeaee
 https://in.indeed.com/viewjob?jk=4c1d7fb5ee6542e7
 https://in.indeed.com/viewjob?jk=4c48780d08c76966
@@ -1774,6 +1776,7 @@ https://www.naukri.com/job-listings-guidewire-billing-center-business-analyst-he
 https://www.naukri.com/job-listings-guidewire-business-analyst-cognizant-bengaluru-7-to-12-years-041126021303
 https://www.naukri.com/job-listings-guidewire-business-analyst-f-f-consulting-services-bengaluru-5-to-10-years-101226936058
 https://www.naukri.com/job-listings-guidewire-business-analyst-f-f-consulting-services-kochi-5-to-10-years-101226936077
+https://www.naukri.com/job-listings-guidewire-business-analyst-f-f-consulting-services-mumbai-5-to-10-years-101226936060
 https://www.naukri.com/job-listings-guidewire-business-analyst-hexaware-technologies-bengaluru-9-to-14-years-131126011419
 https://www.naukri.com/job-listings-guidewire-business-analyst-luxoft-bengaluru-5-to-10-years-101226010788
 https://www.naukri.com/job-listings-guidewire-business-analyst-p-c-4-years-gurugram-hybrid-crescendo-global-leadership-hiring-india-gurugram-4-to-8-years-261126045067
@@ -2073,6 +2076,7 @@ https://www.naukri.com/job-listings-product-manager-mac-chem-products-mumbai-mum
 https://www.naukri.com/job-listings-product-manager-mahindra-finance-mumbai-8-to-13-years-111126018039
 https://www.naukri.com/job-listings-product-manager-mancer-consulting-services-bengaluru-3-to-7-years-081226055084
 https://www.naukri.com/job-listings-product-manager-manufacturing-exposure-markzin-young-kolkata-7-to-12-years-081226051564
+https://www.naukri.com/job-listings-product-manager-marketing-focus-executive-am-f-f-consulting-services-bengaluru-3-to-6-years-101226937219
 https://www.naukri.com/job-listings-product-manager-marketing-focus-executive-am-f-f-consulting-services-pune-3-to-6-years-101226937226
 https://www.naukri.com/job-listings-product-manager-marketing-industrial-flooring-careerist-management-consultants-mumbai-all-areas-3-to-8-years-101226040087
 https://www.naukri.com/job-listings-product-manager-mavs-global-chennai-2-to-4-years-101226016573
@@ -2109,6 +2113,7 @@ https://www.naukri.com/job-listings-product-manager-pragma-edge-software-service
 https://www.naukri.com/job-listings-product-manager-prama-india-new-delhi-bengaluru-mumbai-all-areas-4-to-9-years-031226021207
 https://www.naukri.com/job-listings-product-manager-probus-smart-things-noida-4-to-7-years-301126021112
 https://www.naukri.com/job-listings-product-manager-product-management-data-science-optum-global-solutions-india-private-limited-hyderabad-6-to-11-years-081226952823
+https://www.naukri.com/job-listings-product-manager-product-marketing-am-and-executive-f-f-consulting-services-mumbai-3-to-8-years-101226938674
 https://www.naukri.com/job-listings-product-manager-product-platform-okta-identity-india-private-limited-bengaluru-3-to-8-years-051126911427
 https://www.naukri.com/job-listings-product-manager-prosper-consultants-chennai-5-to-8-years-301126005518
 https://www.naukri.com/job-listings-product-manager-protech-biosystems-gurugram-4-to-8-years-271126031009
