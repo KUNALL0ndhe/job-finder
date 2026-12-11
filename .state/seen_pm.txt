@@ -15,6 +15,7 @@ https://de.indeed.com/viewjob?jk=14586885a80c0650
 https://de.indeed.com/viewjob?jk=15c0e792f49a0bd9
 https://de.indeed.com/viewjob?jk=164148ce830e5674
 https://de.indeed.com/viewjob?jk=164f6c8843f7010e
+https://de.indeed.com/viewjob?jk=195104ef7b3ac19e
 https://de.indeed.com/viewjob?jk=1c1ed90fdd7e30da
 https://de.indeed.com/viewjob?jk=1ca04898c037f31c
 https://de.indeed.com/viewjob?jk=1ca3f5050907c47b
@@ -83,6 +84,7 @@ https://de.indeed.com/viewjob?jk=61a5dcb99aa04407
 https://de.indeed.com/viewjob?jk=6394762ac8f24537
 https://de.indeed.com/viewjob?jk=64ae1bc98837071b
 https://de.indeed.com/viewjob?jk=657169e7e3184a7b
+https://de.indeed.com/viewjob?jk=66e7ba13e34dbdc6
 https://de.indeed.com/viewjob?jk=67e7c93bcb8475f8
 https://de.indeed.com/viewjob?jk=68271942bab679ac
 https://de.indeed.com/viewjob?jk=6a0b568d29b944af
@@ -224,12 +226,14 @@ https://de.indeed.com/viewjob?jk=dabb25ca0ec00744
 https://de.indeed.com/viewjob?jk=db90c107e6d3033d
 https://de.indeed.com/viewjob?jk=dcf4f353c0560296
 https://de.indeed.com/viewjob?jk=de43eb18043900f5
+https://de.indeed.com/viewjob?jk=de9c671077b8b132
 https://de.indeed.com/viewjob?jk=dee0e5579869c52b
 https://de.indeed.com/viewjob?jk=df8dde8943dc5110
 https://de.indeed.com/viewjob?jk=e086677a88c21e12
 https://de.indeed.com/viewjob?jk=e0a9c78b9dc511a9
 https://de.indeed.com/viewjob?jk=e23c9df145b12004
 https://de.indeed.com/viewjob?jk=e287363d138d81c3
+https://de.indeed.com/viewjob?jk=e43c8b99d6e39345
 https://de.indeed.com/viewjob?jk=e4d482159bde4195
 https://de.indeed.com/viewjob?jk=e5b86e7591bcef3a
 https://de.indeed.com/viewjob?jk=e6c43439a9d2cebf
@@ -255,6 +259,7 @@ https://de.indeed.com/viewjob?jk=f9fbcb32b1974198
 https://de.indeed.com/viewjob?jk=fa2838bc8c407c19
 https://de.indeed.com/viewjob?jk=fa392a5969af59b6
 https://de.indeed.com/viewjob?jk=fa4e091b6df7cb39
+https://de.indeed.com/viewjob?jk=fbc498df986e367f
 https://de.indeed.com/viewjob?jk=fc8a68a27e48422b
 https://de.indeed.com/viewjob?jk=fd1f745fe74a76ce
 https://de.indeed.com/viewjob?jk=fd28f80fa7528d04
@@ -401,6 +406,7 @@ https://in.indeed.com/viewjob?jk=155fc990a251e515
 https://in.indeed.com/viewjob?jk=15c6a77b559eecba
 https://in.indeed.com/viewjob?jk=16077769150bd55e
 https://in.indeed.com/viewjob?jk=1614686c0be51046
+https://in.indeed.com/viewjob?jk=16aed2f997550017
 https://in.indeed.com/viewjob?jk=16db865b045283e8
 https://in.indeed.com/viewjob?jk=1763365a8bc2fc39
 https://in.indeed.com/viewjob?jk=177c7667ced3ad05
@@ -840,6 +846,7 @@ https://in.indeed.com/viewjob?jk=94ebe939dc7067dd
 https://in.indeed.com/viewjob?jk=9589414b31c3ed0d
 https://in.indeed.com/viewjob?jk=95a0e67550f2cfea
 https://in.indeed.com/viewjob?jk=95ac905bf297a0e4
+https://in.indeed.com/viewjob?jk=95b13f6efddbd45c
 https://in.indeed.com/viewjob?jk=95cad75934798038
 https://in.indeed.com/viewjob?jk=95fc4fc45373c552
 https://in.indeed.com/viewjob?jk=9623e9bab0f02f6e
@@ -1136,6 +1143,7 @@ https://in.indeed.com/viewjob?jk=e7668ac9b9654847
 https://in.indeed.com/viewjob?jk=e82fe926bdf48ee7
 https://in.indeed.com/viewjob?jk=e89a8ad73dc3085f
 https://in.indeed.com/viewjob?jk=e89b91d7bdd784ab
+https://in.indeed.com/viewjob?jk=e91e8ece9e6c6fc2
 https://in.indeed.com/viewjob?jk=e9272f80a96456ff
 https://in.indeed.com/viewjob?jk=e9706905cb547f0c
 https://in.indeed.com/viewjob?jk=e97e1b9c156aa08b
@@ -2090,6 +2098,7 @@ https://www.naukri.com/job-listings-product-manager-credit-cards-novotree-minds-
 https://www.naukri.com/job-listings-product-manager-cross-sell-business-planning-kotak-mahindra-bank-mumbai-3-to-6-years-021126009274
 https://www.naukri.com/job-listings-product-manager-curioused-hyderabad-2-to-7-years-231026013899
 https://www.naukri.com/job-listings-product-manager-dell-apple-hp-lenovo-om-sai-corporation-mumbai-3-to-8-years-101226920491
+https://www.naukri.com/job-listings-product-manager-designlensux-studio-hyderabad-bengaluru-4-to-8-years-121226000143
 https://www.naukri.com/job-listings-product-manager-digital-health-benovymed-healthcare-private-limited-gurugram-0-to-5-years-231126913114
 https://www.naukri.com/job-listings-product-manager-digital-lending-consumer-loans-idfc-first-bank-mumbai-3-to-5-years-031226015152
 https://www.naukri.com/job-listings-product-manager-digital-solutions-it-mumbai-nexus-manpower-solutions-mumbai-all-areas-8-to-13-years-140426031172
@@ -2319,6 +2328,7 @@ https://www.naukri.com/job-listings-program-manager-business-analyst-pwc-acceler
 https://www.naukri.com/job-listings-project-management-business-analyst-kiya-ai-mumbai-all-areas-5-to-8-years-261126036598
 https://www.naukri.com/job-listings-proxy-product-owner-ppo-salesforce-b2b-commerce-nivasoft-hyderabad-5-to-7-years-081226911882
 https://www.naukri.com/job-listings-r-d-business-analyst-product-owner-idc-hitachi-energy-india-limited-bengaluru-5-to-10-years-031126912806
+https://www.naukri.com/job-listings-rbl-bank-is-hiring-for-product-manager-current-accounts-rbl-bank-bangalore-rural-4-to-8-years-111226936224
 https://www.naukri.com/job-listings-rbl-bank-is-hiring-for-product-manager-nri-banking-rbl-bank-bangalore-rural-5-to-10-years-111226931498
 https://www.naukri.com/job-listings-rpa-business-analyst-bfsi-domain-valuedx-technologies-kolkata-mumbai-navi-mumbai-6-to-8-years-281126013820
 https://www.naukri.com/job-listings-rpa-business-analyst-everforth-quinnox-mumbai-bengaluru-7-to-9-years-031226020597
