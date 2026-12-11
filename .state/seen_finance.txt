@@ -9,6 +9,7 @@ https://de.indeed.com/viewjob?jk=0b6bd630a133de98
 https://de.indeed.com/viewjob?jk=0d705e7dcc7c0747
 https://de.indeed.com/viewjob?jk=0dbfe9b08bf16e8e
 https://de.indeed.com/viewjob?jk=10c2c706d0961078
+https://de.indeed.com/viewjob?jk=12491fc138974e8c
 https://de.indeed.com/viewjob?jk=13666a18c1902fa3
 https://de.indeed.com/viewjob?jk=13ae925f1202b101
 https://de.indeed.com/viewjob?jk=13f3b49a305834f2
@@ -603,6 +604,7 @@ https://in.indeed.com/viewjob?jk=5119642c4d07624c
 https://in.indeed.com/viewjob?jk=51227891b67f41da
 https://in.indeed.com/viewjob?jk=515f5c3bbb828185
 https://in.indeed.com/viewjob?jk=52492bb5e76a49d2
+https://in.indeed.com/viewjob?jk=525b03026601aafb
 https://in.indeed.com/viewjob?jk=5280d09f93649344
 https://in.indeed.com/viewjob?jk=5298672d60624308
 https://in.indeed.com/viewjob?jk=52a59504417a1519
@@ -1131,6 +1133,7 @@ https://in.indeed.com/viewjob?jk=d0953de4ec743b3a
 https://in.indeed.com/viewjob?jk=d0b9227d5e7dbf7f
 https://in.indeed.com/viewjob?jk=d105873504486a86
 https://in.indeed.com/viewjob?jk=d1bfc361539c4524
+https://in.indeed.com/viewjob?jk=d28ad7f7e87188e1
 https://in.indeed.com/viewjob?jk=d2b4c59c0ee0f6f4
 https://in.indeed.com/viewjob?jk=d2fa68c15e3950d3
 https://in.indeed.com/viewjob?jk=d313b3c2904f83ed
@@ -1626,6 +1629,7 @@ https://www.naukri.com/job-listings-buyside-equity-research-analyst-intellectual
 https://www.naukri.com/job-listings-call-quality-analyst-bpo-jeena-sikho-lifecare-noida-4-to-7-years-091226041981
 https://www.naukri.com/job-listings-call-quality-analyst-spanish-snva-traveltech-noida-1-to-3-years-081226045443
 https://www.naukri.com/job-listings-calypso-bo-analyst-luxoft-india-llp-mumbai-pune-chennai-3-to-8-years-111126929395
+https://www.naukri.com/job-listings-calypso-business-analyst-tekskills-noida-hyderabad-chennai-5-to-10-years-111226010593
 https://www.naukri.com/job-listings-campaign-management-sr-analyst-accenture-solutions-pvt-ltd-mumbai-4-to-9-years-261126938997
 https://www.naukri.com/job-listings-campaign-management-sr-analyst-accenture-solutions-pvt-ltd-mumbai-5-to-8-years-091226913333
 https://www.naukri.com/job-listings-campaign-management-sr-analyst-accenture-solutions-pvt-ltd-mumbai-5-to-8-years-091226919087
@@ -1991,6 +1995,7 @@ https://www.naukri.com/job-listings-funds-research-analyst-crisil-mumbai-5-to-7-
 https://www.naukri.com/job-listings-gbs-financial-planning-analyst-fp-a-sgs-india-hyderabad-3-to-5-years-171126033149
 https://www.naukri.com/job-listings-general-ledger-accounting-analyst-i-ecolab-global-services-private-limited-pune-1-to-4-years-261126942350
 https://www.naukri.com/job-listings-genome-analyst-lifecell-chennai-0-to-5-years-050626005086
+https://www.naukri.com/job-listings-german-language-customer-service-senior-analyst-gratitude-india-gurugram-5-to-8-years-131126009431
 https://www.naukri.com/job-listings-global-banking-markets-ops-liquidity-trade-management-analyst-goldman-sachs-hyderabad-2-to-5-years-171126504791
 https://www.naukri.com/job-listings-global-compensation-analyst-kiya-ai-mumbai-navi-mumbai-5-to-10-years-101226017388
 https://www.naukri.com/job-listings-global-payroll-analyst-topsource-infotech-solutions-pune-3-to-5-years-050226031187
