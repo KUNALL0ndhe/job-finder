@@ -30,6 +30,7 @@ https://de.indeed.com/viewjob?jk=49cce1be08e108ed
 https://de.indeed.com/viewjob?jk=5112c1ad7bd50d1e
 https://de.indeed.com/viewjob?jk=5296f44bdc288480
 https://de.indeed.com/viewjob?jk=562408813fcd870f
+https://de.indeed.com/viewjob?jk=56d7ad02731bf164
 https://de.indeed.com/viewjob?jk=5735a2735138259e
 https://de.indeed.com/viewjob?jk=5a8b8ef0ac956db4
 https://de.indeed.com/viewjob?jk=631b6d854c490d93
@@ -79,6 +80,7 @@ https://de.indeed.com/viewjob?jk=e99473646d681a45
 https://de.indeed.com/viewjob?jk=ea6fa1af5deee787
 https://de.indeed.com/viewjob?jk=ef0cb980e3a70ba6
 https://de.indeed.com/viewjob?jk=ef25300138e22f82
+https://de.indeed.com/viewjob?jk=f53e3fe6a5f35765
 https://de.indeed.com/viewjob?jk=f832785a5d853f5a
 https://de.indeed.com/viewjob?jk=f8a56a3f9edae387
 https://ie.indeed.com/viewjob?jk=0093dbe210769633
@@ -665,6 +667,7 @@ https://in.indeed.com/viewjob?jk=5c692bbe358a5941
 https://in.indeed.com/viewjob?jk=5c9ce4b2c8da92e8
 https://in.indeed.com/viewjob?jk=5d0cb293824fede1
 https://in.indeed.com/viewjob?jk=5d176834dba1e6e5
+https://in.indeed.com/viewjob?jk=5d20a7d8da66bdca
 https://in.indeed.com/viewjob?jk=5dc1cc4ed0f538cf
 https://in.indeed.com/viewjob?jk=5df9578ec0a976af
 https://in.indeed.com/viewjob?jk=5e757110467dc710
@@ -1056,6 +1059,7 @@ https://in.indeed.com/viewjob?jk=b81a9584f2663cba
 https://in.indeed.com/viewjob?jk=b84cfe2309dc7eb9
 https://in.indeed.com/viewjob?jk=b852e52a798b4d9a
 https://in.indeed.com/viewjob?jk=b89393419de0629d
+https://in.indeed.com/viewjob?jk=b8b7d7d013138747
 https://in.indeed.com/viewjob?jk=b8e2f9a1e942cb1c
 https://in.indeed.com/viewjob?jk=b8eeb716095350ca
 https://in.indeed.com/viewjob?jk=b911ca3393b9193c
@@ -1087,6 +1091,7 @@ https://in.indeed.com/viewjob?jk=bd77bef35146c43b
 https://in.indeed.com/viewjob?jk=bdae0422a2a0d4dd
 https://in.indeed.com/viewjob?jk=bdd9f39f6ca284b8
 https://in.indeed.com/viewjob?jk=be2368bc5d6722a5
+https://in.indeed.com/viewjob?jk=be52163b9c3128bf
 https://in.indeed.com/viewjob?jk=be5393b63d8131a1
 https://in.indeed.com/viewjob?jk=beb1be5d06763d37
 https://in.indeed.com/viewjob?jk=beee3ac0dbf86021
@@ -1124,6 +1129,7 @@ https://in.indeed.com/viewjob?jk=c6f947b78a122430
 https://in.indeed.com/viewjob?jk=c71387e2471446e7
 https://in.indeed.com/viewjob?jk=c7550e6f69bd3e99
 https://in.indeed.com/viewjob?jk=c79f9f0f1c2adb60
+https://in.indeed.com/viewjob?jk=c9070d76e4f37942
 https://in.indeed.com/viewjob?jk=c921ec27ab5d2c71
 https://in.indeed.com/viewjob?jk=c9e8c78b42d89af0
 https://in.indeed.com/viewjob?jk=c9ff24e996883c3e
@@ -1232,6 +1238,7 @@ https://in.indeed.com/viewjob?jk=e21fe0f8d4cab48a
 https://in.indeed.com/viewjob?jk=e25cc4a934c533aa
 https://in.indeed.com/viewjob?jk=e25f1a512ffd53f2
 https://in.indeed.com/viewjob?jk=e2c9fa690e955755
+https://in.indeed.com/viewjob?jk=e33f1cf7b78d42b8
 https://in.indeed.com/viewjob?jk=e371843023b3932d
 https://in.indeed.com/viewjob?jk=e3a2987d35a83684
 https://in.indeed.com/viewjob?jk=e3d7d6a770e20729
@@ -1325,6 +1332,7 @@ https://in.indeed.com/viewjob?jk=f98615d25e3f4cf0
 https://in.indeed.com/viewjob?jk=f995beaccd281e22
 https://in.indeed.com/viewjob?jk=f9a6bd4ec1dde210
 https://in.indeed.com/viewjob?jk=f9aed4b92a574fcf
+https://in.indeed.com/viewjob?jk=f9e1817c78353b37
 https://in.indeed.com/viewjob?jk=f9e3cfed76666901
 https://in.indeed.com/viewjob?jk=f9f6ff0d9e4dcea7
 https://in.indeed.com/viewjob?jk=faf2d27f78880228
@@ -2592,6 +2600,7 @@ https://www.naukri.com/job-listings-senior-analyst-data-reporting-kpmg-delivery-
 https://www.naukri.com/job-listings-senior-analyst-data-scientist-genai-tiger-analytics-hyderabad-chennai-bengaluru-4-to-9-years-011125009365
 https://www.naukri.com/job-listings-senior-analyst-data-scientist-stan-developer-anlage-infotech-chennai-6-to-11-years-041126012271
 https://www.naukri.com/job-listings-senior-analyst-digital-transformation-gep-worldwide-mumbai-1-to-2-years-041226021494
+https://www.naukri.com/job-listings-senior-analyst-dodge-construction-network-kochi-3-to-5-years-111226040518
 https://www.naukri.com/job-listings-senior-analyst-eclerx-mumbai-all-areas-2-to-4-years-271126056487
 https://www.naukri.com/job-listings-senior-analyst-energy-and-utility-exemplar-luxury-group-bengaluru-3-to-7-years-031126019711
 https://www.naukri.com/job-listings-senior-analyst-enterprise-incident-management-invesco-hyderabad-pvt-ltd-hyderabad-3-to-5-years-261126939739
