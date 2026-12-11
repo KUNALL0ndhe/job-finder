@@ -370,6 +370,7 @@ https://in.indeed.com/viewjob?jk=1d4b1110d433b977
 https://in.indeed.com/viewjob?jk=1d6597e9c9b2b2e2
 https://in.indeed.com/viewjob?jk=1d7ef8523ec4574c
 https://in.indeed.com/viewjob?jk=1d852accb87140a6
+https://in.indeed.com/viewjob?jk=1d8e0a2a40978504
 https://in.indeed.com/viewjob?jk=1d9e83394765104f
 https://in.indeed.com/viewjob?jk=1de14ab0fb287a05
 https://in.indeed.com/viewjob?jk=1ded6ff0a5bd095f
@@ -379,6 +380,7 @@ https://in.indeed.com/viewjob?jk=1e57795ea828411c
 https://in.indeed.com/viewjob?jk=1ef243c042ac27a1
 https://in.indeed.com/viewjob?jk=1f0f262027b9aa96
 https://in.indeed.com/viewjob?jk=1f18b10f31edd8f2
+https://in.indeed.com/viewjob?jk=1f840ec88db2891d
 https://in.indeed.com/viewjob?jk=204ce526cae35725
 https://in.indeed.com/viewjob?jk=204e378f6b378fab
 https://in.indeed.com/viewjob?jk=205fa1c937ef9e16
@@ -418,6 +420,7 @@ https://in.indeed.com/viewjob?jk=286eed4b93574c94
 https://in.indeed.com/viewjob?jk=2889fc75062f3eb1
 https://in.indeed.com/viewjob?jk=29103a08a8fc0fe3
 https://in.indeed.com/viewjob?jk=2944708e795ba64c
+https://in.indeed.com/viewjob?jk=29c9b354af36ddfc
 https://in.indeed.com/viewjob?jk=2a078a4351dae213
 https://in.indeed.com/viewjob?jk=2a57c9791231c451
 https://in.indeed.com/viewjob?jk=2a854ebb90978337
@@ -593,6 +596,7 @@ https://in.indeed.com/viewjob?jk=4c200b5f55764535
 https://in.indeed.com/viewjob?jk=4c52ce7949969370
 https://in.indeed.com/viewjob?jk=4c7873b2cc7f0736
 https://in.indeed.com/viewjob?jk=4c7cc3dfa5b7b03d
+https://in.indeed.com/viewjob?jk=4c8036bf1e78a85a
 https://in.indeed.com/viewjob?jk=4c8e918b0cdd4b14
 https://in.indeed.com/viewjob?jk=4c9020df317c8bdc
 https://in.indeed.com/viewjob?jk=4cb0f539d98a108c
@@ -1132,6 +1136,7 @@ https://in.indeed.com/viewjob?jk=c5fad96d53cd7b08
 https://in.indeed.com/viewjob?jk=c5fbe81943bb49ad
 https://in.indeed.com/viewjob?jk=c5fed9479074dc7c
 https://in.indeed.com/viewjob?jk=c6143890b874786e
+https://in.indeed.com/viewjob?jk=c6c075bfea296b38
 https://in.indeed.com/viewjob?jk=c6f947b78a122430
 https://in.indeed.com/viewjob?jk=c71387e2471446e7
 https://in.indeed.com/viewjob?jk=c7550e6f69bd3e99
@@ -2678,6 +2683,7 @@ https://www.naukri.com/job-listings-senior-analyst-rcm-physician-billing-anka-he
 https://www.naukri.com/job-listings-senior-analyst-research-jones-lang-lasalle-property-consultants-india-pv-t-ltd-gurugram-1-to-5-years-071226923166
 https://www.naukri.com/job-listings-senior-analyst-research-jones-lang-lasalle-property-consultants-india-pv-t-ltd-mumbai-3-to-8-years-071226923494
 https://www.naukri.com/job-listings-senior-analyst-risk-advisory-gurgaon-bdo-india-gurugram-1-to-5-years-290526012678
+https://www.naukri.com/job-listings-senior-analyst-risk-and-audit-analytics-mondelez-remote-gurugram-mumbai-all-areas-5-to-10-years-121226000080
 https://www.naukri.com/job-listings-senior-analyst-risk-and-reporting-vichara-technologies-hyderabad-6-to-10-years-241126015071
 https://www.naukri.com/job-listings-senior-analyst-role-imaginators-try-going-beyond-gurugram-bengaluru-3-to-8-years-301126033817
 https://www.naukri.com/job-listings-senior-analyst-rpa-business-analyst-thryve-digital-health-llp-hyderabad-chennai-5-to-9-years-261126941973
