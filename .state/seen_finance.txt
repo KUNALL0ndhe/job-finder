@@ -759,6 +759,7 @@ https://in.indeed.com/viewjob?jk=6f31722cc61c3f57
 https://in.indeed.com/viewjob?jk=6f5228d15e099147
 https://in.indeed.com/viewjob?jk=6f8118f21b008abb
 https://in.indeed.com/viewjob?jk=6f851f9f4584027e
+https://in.indeed.com/viewjob?jk=6fe5ffee3c23e190
 https://in.indeed.com/viewjob?jk=6fedec7b231f11a1
 https://in.indeed.com/viewjob?jk=6fff642aea1f759c
 https://in.indeed.com/viewjob?jk=7031ae2018882f47
@@ -1229,6 +1230,7 @@ https://in.indeed.com/viewjob?jk=d8c4916abdcc0786
 https://in.indeed.com/viewjob?jk=d92ec455e61c188a
 https://in.indeed.com/viewjob?jk=d96d6bc17fa820aa
 https://in.indeed.com/viewjob?jk=d98957a46dceead5
+https://in.indeed.com/viewjob?jk=d9b5bcd0149aa6d6
 https://in.indeed.com/viewjob?jk=d9bb0573846be485
 https://in.indeed.com/viewjob?jk=d9e7679c1a1191bb
 https://in.indeed.com/viewjob?jk=da268edccd82ec02
@@ -2579,6 +2581,7 @@ https://www.naukri.com/job-listings-sap-fico-senior-analyst-ab2-consulting-pune-
 https://www.naukri.com/job-listings-sap-upgrade-sr-analyst-pepsico-global-business-services-india-llp-hyderabad-3-to-5-years-111126911857
 https://www.naukri.com/job-listings-sap-upgrade-sr-analyst-pepsico-global-business-services-india-llp-hyderabad-5-to-10-years-111126928724
 https://www.naukri.com/job-listings-sbi-home-loan-sales-officer-sbicap-securities-sbicap-securities-bhavnagar-ahmedabad-rajkot-1-to-6-years-031226040943
+https://www.naukri.com/job-listings-sbi-securities-business-development-executive-demat-account-sbicap-securities-bengaluru-0-to-5-years-121226015399
 https://www.naukri.com/job-listings-sbi-securities-business-development-executive-demat-account-sbicap-securities-pimpri-chinchwad-pune-0-to-5-years-111226029855
 https://www.naukri.com/job-listings-sbi-securities-customer-support-voice-email-escalations-sbicap-securities-mumbai-chinchpokli-cotton-green-0-to-5-years-051126012613
 https://www.naukri.com/job-listings-sbi-securities-hiring-cluster-manager-retail-sales-demat-trading-sbicap-securities-hubballi-chennai-6-to-11-years-071126009159
