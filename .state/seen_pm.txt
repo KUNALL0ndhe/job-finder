@@ -381,6 +381,7 @@ https://in.indeed.com/viewjob?jk=0d0137053c5cb8d4
 https://in.indeed.com/viewjob?jk=0d92f8c75be6a2cd
 https://in.indeed.com/viewjob?jk=0dacfae6fb32f04f
 https://in.indeed.com/viewjob?jk=0e26dc7a48729c33
+https://in.indeed.com/viewjob?jk=0eb2be6ece406e29
 https://in.indeed.com/viewjob?jk=0ec4fd717662e6c2
 https://in.indeed.com/viewjob?jk=0edbda14f76f9bb9
 https://in.indeed.com/viewjob?jk=0f28ea93facade0d
@@ -407,6 +408,7 @@ https://in.indeed.com/viewjob?jk=134a6301c4935dce
 https://in.indeed.com/viewjob?jk=137099b68ae346dc
 https://in.indeed.com/viewjob?jk=13888f50f3da92a4
 https://in.indeed.com/viewjob?jk=13c4edc642e05a9e
+https://in.indeed.com/viewjob?jk=13d497d9089934b0
 https://in.indeed.com/viewjob?jk=13df2d77b2e0ff49
 https://in.indeed.com/viewjob?jk=140aaa378018143a
 https://in.indeed.com/viewjob?jk=141c48162a02ec3c
@@ -526,6 +528,7 @@ https://in.indeed.com/viewjob?jk=36da66ce48a11758
 https://in.indeed.com/viewjob?jk=370b04072eb5c89e
 https://in.indeed.com/viewjob?jk=372b7294541627ce
 https://in.indeed.com/viewjob?jk=37e3d7426cb51388
+https://in.indeed.com/viewjob?jk=37fae87b7694bf03
 https://in.indeed.com/viewjob?jk=38832f8031a8743e
 https://in.indeed.com/viewjob?jk=3887e093752eb0e8
 https://in.indeed.com/viewjob?jk=3910c46baaa8b905
@@ -534,6 +537,7 @@ https://in.indeed.com/viewjob?jk=39db2d7dfab44489
 https://in.indeed.com/viewjob?jk=3a9dfd355973ddc9
 https://in.indeed.com/viewjob?jk=3ab7fa26c34ab397
 https://in.indeed.com/viewjob?jk=3acfe2fa9db80bdd
+https://in.indeed.com/viewjob?jk=3ae1737a14e384f6
 https://in.indeed.com/viewjob?jk=3af301bf3a947601
 https://in.indeed.com/viewjob?jk=3b1fd23243533ed8
 https://in.indeed.com/viewjob?jk=3b6ade908a3a2de1
@@ -1008,6 +1012,7 @@ https://in.indeed.com/viewjob?jk=ba8e7d473b3f7f23
 https://in.indeed.com/viewjob?jk=babb03511f08d422
 https://in.indeed.com/viewjob?jk=babb5c89644cdabd
 https://in.indeed.com/viewjob?jk=bac2c6b0284b437b
+https://in.indeed.com/viewjob?jk=bafdfde70f9d2173
 https://in.indeed.com/viewjob?jk=bb086aa6de170430
 https://in.indeed.com/viewjob?jk=bb14ca96cfdee5e8
 https://in.indeed.com/viewjob?jk=bb398291ff0144b7
@@ -1149,6 +1154,7 @@ https://in.indeed.com/viewjob?jk=e402ebb8ab19e944
 https://in.indeed.com/viewjob?jk=e41349dfaf3ab8ee
 https://in.indeed.com/viewjob?jk=e42b0b3b52adb7b7
 https://in.indeed.com/viewjob?jk=e44580a8c7e27672
+https://in.indeed.com/viewjob?jk=e46cf060a0fea631
 https://in.indeed.com/viewjob?jk=e5091442740184f1
 https://in.indeed.com/viewjob?jk=e522a33fd3364ef2
 https://in.indeed.com/viewjob?jk=e539761216635b9f
@@ -1900,6 +1906,7 @@ https://www.naukri.com/job-listings-hiring-product-associate-product-owner-sevar
 https://www.naukri.com/job-listings-hiring-product-owner-pexrise-solutions-bengaluru-5-to-10-years-260425009236
 https://www.naukri.com/job-listings-hot-vacancy-for-business-analyst-kiya-ai-navi-mumbai-2-to-4-years-301126030226
 https://www.naukri.com/job-listings-hot-vacancy-for-business-analyst-kiya-ai-navi-mumbai-5-to-8-years-301126031137
+https://www.naukri.com/job-listings-hr-business-analyst-c2c-importers-mawana-3-to-7-years-121226014102
 https://www.naukri.com/job-listings-hr-business-analyst-intern-trasol-technologies-bengaluru-0-to-1-years-041226000126
 https://www.naukri.com/job-listings-hr-business-analyst-synmac-consultants-pvt-ltd-chennai-0-to-2-years-101226012079
 https://www.naukri.com/job-listings-imft-product-analyst-transfer-pricing-johnson-johnson-hyderabad-bengaluru-5-to-10-years-031226031226
@@ -2292,6 +2299,7 @@ https://www.naukri.com/job-listings-product-manager-strategy-roadmap-forward-eye
 https://www.naukri.com/job-listings-product-manager-sujan-industries-chennai-delhi-ncr-5-to-10-years-071226031417
 https://www.naukri.com/job-listings-product-manager-sun-pharmaceutical-industries-ltd-mumbai-7-to-12-years-071226003834
 https://www.naukri.com/job-listings-product-manager-techblocks-consulting-pvt-ltd-hyderabad-6-to-10-years-111126932393
+https://www.naukri.com/job-listings-product-manager-techno-comp-tci-hyderabad-18-to-25-years-121226014635
 https://www.naukri.com/job-listings-product-manager-titan-company-bengaluru-8-to-9-years-041226014869
 https://www.naukri.com/job-listings-product-manager-trade-forex-rbl-bank-mumbai-13-to-17-years-261126026640
 https://www.naukri.com/job-listings-product-manager-travel-tech-quadlabs-technologies-gurugram-5-to-10-years-141026029324

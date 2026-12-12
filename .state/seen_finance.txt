@@ -260,6 +260,7 @@ https://in.indeed.com/viewjob?jk=04762c7f2b6bac2b
 https://in.indeed.com/viewjob?jk=04b03fe2f67fced5
 https://in.indeed.com/viewjob?jk=04e4e9460a61b0a2
 https://in.indeed.com/viewjob?jk=057544f366bc70f6
+https://in.indeed.com/viewjob?jk=05ad6f92492bb3e9
 https://in.indeed.com/viewjob?jk=0695d95f73e38d33
 https://in.indeed.com/viewjob?jk=07314e4d12791874
 https://in.indeed.com/viewjob?jk=0786720c788e9b3b
@@ -293,6 +294,7 @@ https://in.indeed.com/viewjob?jk=0ddaaf25bbfe4df6
 https://in.indeed.com/viewjob?jk=0de1f60043fbddad
 https://in.indeed.com/viewjob?jk=0e83bb2985125edd
 https://in.indeed.com/viewjob?jk=0ecdef4daa04554b
+https://in.indeed.com/viewjob?jk=0f0084f60a4ed7e5
 https://in.indeed.com/viewjob?jk=0f07dc245405bd82
 https://in.indeed.com/viewjob?jk=0f4794f0bbd77288
 https://in.indeed.com/viewjob?jk=0f73a0a0633c4036
@@ -1195,6 +1197,7 @@ https://in.indeed.com/viewjob?jk=cfa416331d463802
 https://in.indeed.com/viewjob?jk=cfaf14e39ff9139a
 https://in.indeed.com/viewjob?jk=cfcad14da4d8b1fc
 https://in.indeed.com/viewjob?jk=d0953de4ec743b3a
+https://in.indeed.com/viewjob?jk=d0b7d45e9b83b994
 https://in.indeed.com/viewjob?jk=d0b9227d5e7dbf7f
 https://in.indeed.com/viewjob?jk=d105873504486a86
 https://in.indeed.com/viewjob?jk=d1ab2c00e331e6ba
@@ -1561,6 +1564,7 @@ https://www.naukri.com/job-listings-analyst-policy-management-uw-services-ops-ax
 https://www.naukri.com/job-listings-analyst-product-development-s-p-capital-iq-india-pvt-ltd-gurugram-1-to-3-years-111226912506
 https://www.naukri.com/job-listings-analyst-proxy-voting-invesco-hyderabad-pvt-ltd-hyderabad-1-to-3-years-261126939727
 https://www.naukri.com/job-listings-analyst-proxy-voting-invesco-hyderabad-pvt-ltd-hyderabad-1-to-3-years-261126939729
+https://www.naukri.com/job-listings-analyst-qci-delhi-ncr-2-to-5-years-121226013494
 https://www.naukri.com/job-listings-analyst-quality-control-delight-hr-services-pvt-ltd-bengaluru-2-to-5-years-061126920850
 https://www.naukri.com/job-listings-analyst-quality-control-fresh-graduates-delight-hr-services-pvt-ltd-bengaluru-2-to-5-years-061126920770
 https://www.naukri.com/job-listings-analyst-reinsurance-axa-global-business-services-private-limited-gurugram-6-to-11-years-111226926513
@@ -2625,6 +2629,7 @@ https://www.naukri.com/job-listings-senior-analyst-business-analyst-thryve-digit
 https://www.naukri.com/job-listings-senior-analyst-business-consulting-risk-ami-cns-risk-ernst-young-llp-mumbai-1-to-5-years-011226929250
 https://www.naukri.com/job-listings-senior-analyst-business-consulting-risk-fs-cns-risk-fsrm-ernst-young-llp-bengaluru-2-to-7-years-091226942175
 https://www.naukri.com/job-listings-senior-analyst-business-intelligence-principal-global-services-pvt-ltd-hyderabad-4-to-7-years-101226020843
+https://www.naukri.com/job-listings-senior-analyst-business-metrics-data-governance-nxtwave-disruptive-technologies-hyderabad-4-to-6-years-121226014382
 https://www.naukri.com/job-listings-senior-analyst-business-valuation-role-anlage-infotech-gurugram-2-to-3-years-271126005824
 https://www.naukri.com/job-listings-senior-analyst-charting-omnicom-media-group-mumbai-3-to-6-years-071226033006
 https://www.naukri.com/job-listings-senior-analyst-claim-specialist-black-and-white-business-solutions-mumbai-pune-bengaluru-3-to-5-years-011226011786
@@ -2929,6 +2934,7 @@ https://www.naukri.com/job-listings-talent-intelligence-senior-analyst-ernst-you
 https://www.naukri.com/job-listings-tax-analyst-international-tax-transfer-pricing-purechase-india-pune-5-to-10-years-261126018423
 https://www.naukri.com/job-listings-tax-analyst-junior-trainee-usa-tax-client-of-prompt-personnel-hyderabad-ahmedabad-mumbai-all-areas-0-to-2-years-251126029730
 https://www.naukri.com/job-listings-tax-analyst-pacific-global-solutions-hyderabad-0-to-2-years-041226028624
+https://www.naukri.com/job-listings-tax-analyst-pacific-global-solutions-hyderabad-0-to-2-years-121226013739
 https://www.naukri.com/job-listings-tax-analyst-pacific-global-solutions-mumbai-0-to-2-years-031226026063
 https://www.naukri.com/job-listings-tax-analyst-pacific-global-solutions-mumbai-0-to-2-years-071226006029
 https://www.naukri.com/job-listings-tax-analyst-pacific-global-solutions-mumbai-0-to-2-years-101226013083
