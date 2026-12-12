@@ -281,6 +281,7 @@ https://in.indeed.com/viewjob?jk=0c3a7b4ea21ea693
 https://in.indeed.com/viewjob?jk=0c468d799a35d01b
 https://in.indeed.com/viewjob?jk=0c4c5d096245b267
 https://in.indeed.com/viewjob?jk=0c5abeb8ca86ed13
+https://in.indeed.com/viewjob?jk=0c5f56ec595a9e6c
 https://in.indeed.com/viewjob?jk=0c94e853a770960c
 https://in.indeed.com/viewjob?jk=0ce2cd4646a73791
 https://in.indeed.com/viewjob?jk=0d409318c0fcb8ba
@@ -447,6 +448,7 @@ https://in.indeed.com/viewjob?jk=2c82e310250062cc
 https://in.indeed.com/viewjob?jk=2ca1c42635cdb464
 https://in.indeed.com/viewjob?jk=2cca8057129d4b91
 https://in.indeed.com/viewjob?jk=2d01965afc1958c5
+https://in.indeed.com/viewjob?jk=2d0c18ff70d5f396
 https://in.indeed.com/viewjob?jk=2d2eb0ca58cf0656
 https://in.indeed.com/viewjob?jk=2d502921f6536487
 https://in.indeed.com/viewjob?jk=2d52c95666b5f434
@@ -679,6 +681,7 @@ https://in.indeed.com/viewjob?jk=5d176834dba1e6e5
 https://in.indeed.com/viewjob?jk=5d20a7d8da66bdca
 https://in.indeed.com/viewjob?jk=5dc1cc4ed0f538cf
 https://in.indeed.com/viewjob?jk=5df9578ec0a976af
+https://in.indeed.com/viewjob?jk=5e30d13e378f7d4e
 https://in.indeed.com/viewjob?jk=5e757110467dc710
 https://in.indeed.com/viewjob?jk=5eff68392f21ba9b
 https://in.indeed.com/viewjob?jk=5f385b0f0ca54042
@@ -964,6 +967,7 @@ https://in.indeed.com/viewjob?jk=a289a83914b1d72b
 https://in.indeed.com/viewjob?jk=a2c33928b0f9334c
 https://in.indeed.com/viewjob?jk=a2de42e9e4875c2f
 https://in.indeed.com/viewjob?jk=a2fe686d6ec0b492
+https://in.indeed.com/viewjob?jk=a31fa49d8eb1523e
 https://in.indeed.com/viewjob?jk=a321ae8a033ca883
 https://in.indeed.com/viewjob?jk=a33b4603521e2e8c
 https://in.indeed.com/viewjob?jk=a3bbc6d792735bfb
@@ -1007,6 +1011,7 @@ https://in.indeed.com/viewjob?jk=aa153a65fe4c4ec9
 https://in.indeed.com/viewjob?jk=aa15cd17233e1eee
 https://in.indeed.com/viewjob?jk=aa80493b6146db9b
 https://in.indeed.com/viewjob?jk=aa81a44dc8ccc396
+https://in.indeed.com/viewjob?jk=aa970436d1c16832
 https://in.indeed.com/viewjob?jk=aaa627ce1d5ccb2c
 https://in.indeed.com/viewjob?jk=aab65da6b58dd302
 https://in.indeed.com/viewjob?jk=ab2c6d6adb8e82c2
@@ -1566,6 +1571,7 @@ https://www.naukri.com/job-listings-analyst-trade-finance-power-gas-renewables-t
 https://www.naukri.com/job-listings-analyst-travel-and-expense-jones-lang-lasalle-property-consultants-india-pv-t-ltd-gurugram-1-to-6-years-071226923253
 https://www.naukri.com/job-listings-analyst-tresvista-financial-services-gurugram-0-to-2-years-071226007210
 https://www.naukri.com/job-listings-analyst-tresvista-financial-services-pune-0-to-2-years-031226010947
+https://www.naukri.com/job-listings-analyst-tresvista-financial-services-pune-0-to-2-years-111226019819
 https://www.naukri.com/job-listings-analyst-valuation-services-kroll-llc-bengaluru-0-to-2-years-081226908454
 https://www.naukri.com/job-listings-analyst-valuation-services-kroll-llc-new-delhi-1-to-2-years-081226952623
 https://www.naukri.com/job-listings-analyst-vestas-chennai-5-to-9-years-061226002910
