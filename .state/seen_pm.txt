@@ -160,6 +160,7 @@ https://de.indeed.com/viewjob?jk=9ed4e267787de758
 https://de.indeed.com/viewjob?jk=9f53b0b6875344da
 https://de.indeed.com/viewjob?jk=a15b2f9320598bb4
 https://de.indeed.com/viewjob?jk=a3ad6e634f760eaa
+https://de.indeed.com/viewjob?jk=a3e7e8472268fa25
 https://de.indeed.com/viewjob?jk=a416fd117fd624bd
 https://de.indeed.com/viewjob?jk=a4b641b17bf9d96d
 https://de.indeed.com/viewjob?jk=a5fb5a1569efac07
@@ -1228,6 +1229,7 @@ https://in.indeed.com/viewjob?jk=f718b1648ec3bf4b
 https://in.indeed.com/viewjob?jk=f73f5d806f610240
 https://in.indeed.com/viewjob?jk=f7bfb021751a60d6
 https://in.indeed.com/viewjob?jk=f7c3de9cdd06f601
+https://in.indeed.com/viewjob?jk=f8d009250174bc15
 https://in.indeed.com/viewjob?jk=f91ffd69985df56b
 https://in.indeed.com/viewjob?jk=f9d01c05487ad367
 https://in.indeed.com/viewjob?jk=f9f3a327374de54a
@@ -1832,6 +1834,7 @@ https://www.naukri.com/job-listings-digital-ai-product-analyst-iqeq-hyderabad-5-
 https://www.naukri.com/job-listings-digital-channels-business-analyst-careernet-bengaluru-7-to-9-years-031226025300
 https://www.naukri.com/job-listings-digital-marketing-product-manager-sarvodaya-hospital-faridabad-sector-8-4-to-8-years-230726934555
 https://www.naukri.com/job-listings-digital-product-manager-expert-finance-technology-allstate-solutions-private-limited-pune-bengaluru-6-to-9-years-281026918055
+https://www.naukri.com/job-listings-digital-product-manager-hdfc-bank-navi-mumbai-8-to-13-years-121226015968
 https://www.naukri.com/job-listings-digital-product-manager-multi-recruit-bengaluru-1-to-3-years-111226026114
 https://www.naukri.com/job-listings-digital-product-manager-optum-global-solutions-india-private-limited-bengaluru-5-to-10-years-111226926509
 https://www.naukri.com/job-listings-digital-product-manager-wells-fargo-international-solutions-private-ltd-hyderabad-5-to-10-years-261126939722
