@@ -16,6 +16,7 @@ https://de.indeed.com/viewjob?jk=15c0e792f49a0bd9
 https://de.indeed.com/viewjob?jk=164148ce830e5674
 https://de.indeed.com/viewjob?jk=164f6c8843f7010e
 https://de.indeed.com/viewjob?jk=195104ef7b3ac19e
+https://de.indeed.com/viewjob?jk=199bbbd9354b858a
 https://de.indeed.com/viewjob?jk=1c1ed90fdd7e30da
 https://de.indeed.com/viewjob?jk=1ca04898c037f31c
 https://de.indeed.com/viewjob?jk=1ca3f5050907c47b
@@ -299,6 +300,7 @@ https://ie.indeed.com/viewjob?jk=8367e96dcf7ea89c
 https://ie.indeed.com/viewjob?jk=8458674632f94488
 https://ie.indeed.com/viewjob?jk=85d82e20322e3e1e
 https://ie.indeed.com/viewjob?jk=89a354c5a72d5fed
+https://ie.indeed.com/viewjob?jk=91c3fc074acd7b39
 https://ie.indeed.com/viewjob?jk=945df622b601aa4e
 https://ie.indeed.com/viewjob?jk=99c5ba39bf79d5ab
 https://ie.indeed.com/viewjob?jk=a774f0ef902f7d80
@@ -366,6 +368,7 @@ https://in.indeed.com/viewjob?jk=0a6a7c03c884e90e
 https://in.indeed.com/viewjob?jk=0a871ff6c1fd6838
 https://in.indeed.com/viewjob?jk=0af98526172de7ab
 https://in.indeed.com/viewjob?jk=0b0336e12594d2ab
+https://in.indeed.com/viewjob?jk=0b43064f56033614
 https://in.indeed.com/viewjob?jk=0babd68d1a199c87
 https://in.indeed.com/viewjob?jk=0bb1932df21b25fe
 https://in.indeed.com/viewjob?jk=0bbcae8e8b3b77fa
@@ -384,6 +387,7 @@ https://in.indeed.com/viewjob?jk=0f28ea93facade0d
 https://in.indeed.com/viewjob?jk=0f4a4a347e3bab59
 https://in.indeed.com/viewjob?jk=0f64abefc321cd14
 https://in.indeed.com/viewjob?jk=0f93d89ae6be34fb
+https://in.indeed.com/viewjob?jk=0f9e4ff5c703d3b1
 https://in.indeed.com/viewjob?jk=0ff10e29c6b03666
 https://in.indeed.com/viewjob?jk=102da205e266655e
 https://in.indeed.com/viewjob?jk=10b182cda1a43c91
@@ -530,6 +534,7 @@ https://in.indeed.com/viewjob?jk=39db2d7dfab44489
 https://in.indeed.com/viewjob?jk=3a9dfd355973ddc9
 https://in.indeed.com/viewjob?jk=3ab7fa26c34ab397
 https://in.indeed.com/viewjob?jk=3acfe2fa9db80bdd
+https://in.indeed.com/viewjob?jk=3af301bf3a947601
 https://in.indeed.com/viewjob?jk=3b1fd23243533ed8
 https://in.indeed.com/viewjob?jk=3b6ade908a3a2de1
 https://in.indeed.com/viewjob?jk=3b7c77de5887f9ca
@@ -1938,6 +1943,7 @@ https://www.naukri.com/job-listings-lead-business-analyst-otc-derivatives-reconc
 https://www.naukri.com/job-listings-lead-business-analyst-risk-management-epam-systems-bengaluru-8-to-13-years-111226029961
 https://www.naukri.com/job-listings-lead-business-analyst-security-and-servicenow-epam-systems-pune-chennai-jaipur-10-to-15-years-111226029852
 https://www.naukri.com/job-listings-lead-business-analyst-security-safety-photon-bengaluru-8-to-13-years-041226022399
+https://www.naukri.com/job-listings-lead-business-analyst-simcorp-dimension-ba-photon-bengaluru-8-to-13-years-121226009154
 https://www.naukri.com/job-listings-lead-business-analyst-solenis-hyderabad-5-to-10-years-031226033799
 https://www.naukri.com/job-listings-lead-business-analyst-technical-project-delivery-captiv-techno-solutions-chennai-7-to-10-years-081226048127
 https://www.naukri.com/job-listings-lead-business-analyst-zodiac-hr-consultants-ahmedabad-8-to-12-years-271126056522
@@ -2267,6 +2273,7 @@ https://www.naukri.com/job-listings-product-manager-senior-product-manager-pheno
 https://www.naukri.com/job-listings-product-manager-servo-automation-augusta-infotech-pune-10-to-15-years-261126011847
 https://www.naukri.com/job-listings-product-manager-shree-hr-consultancy-services-ranchi-5-to-8-years-031226943417
 https://www.naukri.com/job-listings-product-manager-sindhuja-micro-credit-noida-3-to-8-years-301126022298
+https://www.naukri.com/job-listings-product-manager-single-phase-ups-first-resource-pune-chennai-mumbai-all-areas-10-to-20-years-121226008904
 https://www.naukri.com/job-listings-product-manager-sj-hiring-solutions-thane-mumbai-mumbai-suburban-thane-2-to-5-years-301126036644
 https://www.naukri.com/job-listings-product-manager-skillventory-mumbai-1-to-4-years-081226053216
 https://www.naukri.com/job-listings-product-manager-small-large-domestic-appliances-crompton-crompton-greaves-consumer-electricals-mumbai-all-areas-5-to-8-years-281026003071
