@@ -669,6 +669,7 @@ https://in.indeed.com/viewjob?jk=606112de7ab5b805
 https://in.indeed.com/viewjob?jk=60d533820b090897
 https://in.indeed.com/viewjob?jk=60dc329ca48cef3a
 https://in.indeed.com/viewjob?jk=60e4602509e0ef7a
+https://in.indeed.com/viewjob?jk=6104c30d4f6c8562
 https://in.indeed.com/viewjob?jk=61d1aaf2f60fd4a6
 https://in.indeed.com/viewjob?jk=620f0d8f42c1a433
 https://in.indeed.com/viewjob?jk=6295cdb5242424a4
@@ -938,6 +939,7 @@ https://in.indeed.com/viewjob?jk=a34c3d2ea6cacfb2
 https://in.indeed.com/viewjob?jk=a388359f6afbf6b2
 https://in.indeed.com/viewjob?jk=a3c91c96a09fe459
 https://in.indeed.com/viewjob?jk=a3e10c006b0d8501
+https://in.indeed.com/viewjob?jk=a4a654de4af3065d
 https://in.indeed.com/viewjob?jk=a59cacceeed0a093
 https://in.indeed.com/viewjob?jk=a5c6f92b0e7eb681
 https://in.indeed.com/viewjob?jk=a6676a15d43c1ae2
@@ -1134,6 +1136,7 @@ https://in.indeed.com/viewjob?jk=d6bcc79a24f7ec87
 https://in.indeed.com/viewjob?jk=d7754a0d551d2612
 https://in.indeed.com/viewjob?jk=d7b61644d61c3f78
 https://in.indeed.com/viewjob?jk=d85a2746735eaf2c
+https://in.indeed.com/viewjob?jk=d8a0a39a0a61de7a
 https://in.indeed.com/viewjob?jk=d8adb0930358110d
 https://in.indeed.com/viewjob?jk=d8df24cfa15bfc8d
 https://in.indeed.com/viewjob?jk=d9008b93c5e619b5
@@ -1867,6 +1870,7 @@ https://www.naukri.com/job-listings-enterprise-product-manager-shree-hr-consulta
 https://www.naukri.com/job-listings-erp-pre-sales-business-analyst-oracle-netsuite-erp-metafygx-technologies-coimbatore-2-to-5-years-291126002669
 https://www.naukri.com/job-listings-excellent-opportunity-for-business-analyst-senior-ba-with-artizent-artizent-bengaluru-9-to-14-years-091126007528
 https://www.naukri.com/job-listings-exciting-opportunity-for-business-analyst-payments-vietnam-onsite-virtusa-hyderabad-chennai-bengaluru-14-to-24-years-091226042447
+https://www.naukri.com/job-listings-executive-assistant-business-analyst-to-md-automotive-wikilabs-india-raipur-8-to-13-years-131226005201
 https://www.naukri.com/job-listings-executive-assistant-business-analyst-to-md-luxury-real-estate-wikilabs-india-bengaluru-8-to-13-years-081126002268
 https://www.naukri.com/job-listings-executive-product-management-promotion-v-s-international-tarapur-boisar-4-to-5-years-041226014497
 https://www.naukri.com/job-listings-expert-senior-business-analyst-ciklum-pune-chennai-bengaluru-5-to-10-years-301026015827
@@ -2068,6 +2072,7 @@ https://www.naukri.com/job-listings-product-analyst-niyo-solutions-bengaluru-2-t
 https://www.naukri.com/job-listings-product-analyst-novotree-minds-consulting-bengaluru-4-to-7-years-271126010228
 https://www.naukri.com/job-listings-product-analyst-us-client-wfh-winston-hr-services-united-states-usa-0-to-2-years-231126015588
 https://www.naukri.com/job-listings-product-analyst-wysa-bengaluru-1-to-4-years-101226504361
+https://www.naukri.com/job-listings-product-analyst-yabx-gurugram-2-to-4-years-131226005250
 https://www.naukri.com/job-listings-product-analyst-zeomega-infotech-bengaluru-2-to-7-years-210426034574
 https://www.naukri.com/job-listings-product-intern-aditya-birla-capital-mumbai-all-areas-0-to-1-years-251126026373
 https://www.naukri.com/job-listings-product-intern-catalys-hyderabad-bengaluru-delhi-ncr-0-to-1-years-101226920134
@@ -2473,6 +2478,7 @@ https://www.naukri.com/job-listings-senior-business-analyst-paltech-consulting-h
 https://www.naukri.com/job-listings-senior-business-analyst-paltech-consulting-hyderabad-3-to-7-years-031226026047
 https://www.naukri.com/job-listings-senior-business-analyst-pennant-technologies-hyderabad-mumbai-all-areas-4-to-9-years-101226033639
 https://www.naukri.com/job-listings-senior-business-analyst-private-banking-wealth-management-bypeople-technologies-pune-bengaluru-8-to-15-years-091226011404
+https://www.naukri.com/job-listings-senior-business-analyst-quloi-pune-6-to-9-years-131226005188
 https://www.naukri.com/job-listings-senior-business-analyst-regulatory-reporting-epam-systems-hyderabad-bengaluru-5-to-8-years-061126025972
 https://www.naukri.com/job-listings-senior-business-analyst-rpa-itc-infotech-bengaluru-12-to-16-years-261126036144
 https://www.naukri.com/job-listings-senior-business-analyst-salesforce-valuelabs-pune-5-to-10-years-261126009117
