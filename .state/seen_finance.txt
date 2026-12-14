@@ -653,6 +653,7 @@ https://in.indeed.com/viewjob?jk=535bd4db2dd6f6cd
 https://in.indeed.com/viewjob?jk=538d7dea235b6ef0
 https://in.indeed.com/viewjob?jk=53a12e4528101533
 https://in.indeed.com/viewjob?jk=53b7fbca7dd9ec30
+https://in.indeed.com/viewjob?jk=53c7dbabe208a8fc
 https://in.indeed.com/viewjob?jk=543e4fbcca9af3cf
 https://in.indeed.com/viewjob?jk=544027d2f27b49bb
 https://in.indeed.com/viewjob?jk=54a9ac3564b99335
@@ -775,6 +776,7 @@ https://in.indeed.com/viewjob?jk=708594c8ccf8e440
 https://in.indeed.com/viewjob?jk=708714fc80778b1a
 https://in.indeed.com/viewjob?jk=70d877e4dc742ec5
 https://in.indeed.com/viewjob?jk=70dbf71e989b18b3
+https://in.indeed.com/viewjob?jk=70f7eee241b9efcb
 https://in.indeed.com/viewjob?jk=71a0388baee4a8a6
 https://in.indeed.com/viewjob?jk=71b1b53b9ec8b6da
 https://in.indeed.com/viewjob?jk=71d3072a1f37913f
@@ -2271,6 +2273,7 @@ https://www.naukri.com/job-listings-lead-business-analyst-otc-derivatives-reconc
 https://www.naukri.com/job-listings-lead-business-analyst-simcorp-dimension-ba-photon-bengaluru-8-to-13-years-121226009154
 https://www.naukri.com/job-listings-lead-business-analyst-solenis-hyderabad-5-to-10-years-031226033799
 https://www.naukri.com/job-listings-lead-data-analyst-manufacturing-sector-hr-potential-search-gurugram-8-to-12-years-091226056762
+https://www.naukri.com/job-listings-lead-data-analyst-morningstar-india-p-ltd-navi-mumbai-5-to-9-years-190326013358
 https://www.naukri.com/job-listings-lead-equity-research-analyst-consumer-sector-intellectual-capital-hr-consulting-mumbai-all-areas-10-to-17-years-291126004507
 https://www.naukri.com/job-listings-lead-equity-research-analyst-healthcare-intellectual-capital-hr-consulting-mumbai-all-areas-8-to-13-years-291126004453
 https://www.naukri.com/job-listings-lead-equity-research-analyst-intellectual-capital-hr-consulting-mumbai-all-areas-10-to-16-years-181126000080
