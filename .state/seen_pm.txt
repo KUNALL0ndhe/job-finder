@@ -12,6 +12,7 @@ https://de.indeed.com/viewjob?jk=0f127b2204c5c898
 https://de.indeed.com/viewjob?jk=1142b0c0718a1747
 https://de.indeed.com/viewjob?jk=12bc23bf10849d8b
 https://de.indeed.com/viewjob?jk=14586885a80c0650
+https://de.indeed.com/viewjob?jk=14e4d4ab9d508158
 https://de.indeed.com/viewjob?jk=15c0e792f49a0bd9
 https://de.indeed.com/viewjob?jk=164148ce830e5674
 https://de.indeed.com/viewjob?jk=164f6c8843f7010e
@@ -136,6 +137,7 @@ https://de.indeed.com/viewjob?jk=8b99fc71721db825
 https://de.indeed.com/viewjob?jk=8d91b83e52977f5d
 https://de.indeed.com/viewjob?jk=8e4fcf1d33c714ef
 https://de.indeed.com/viewjob?jk=8ecb31734bbb88d1
+https://de.indeed.com/viewjob?jk=8f30891631b79cc4
 https://de.indeed.com/viewjob?jk=8f31c6917f07bb88
 https://de.indeed.com/viewjob?jk=8f7ae1b26b5c5416
 https://de.indeed.com/viewjob?jk=9040a677d95f40db
@@ -863,6 +865,7 @@ https://in.indeed.com/viewjob?jk=8b1bd71ce2bd02da
 https://in.indeed.com/viewjob?jk=8b2a97bb9a3c439c
 https://in.indeed.com/viewjob?jk=8b3fdb9d2dea4a3d
 https://in.indeed.com/viewjob?jk=8b487972df91852f
+https://in.indeed.com/viewjob?jk=8b6070025c026601
 https://in.indeed.com/viewjob?jk=8b8be16ac0ea9bcb
 https://in.indeed.com/viewjob?jk=8b8ef1f9eeb98d58
 https://in.indeed.com/viewjob?jk=8ba27f43a7cc2b94
@@ -1044,6 +1047,7 @@ https://in.indeed.com/viewjob?jk=b1afe39f3150978c
 https://in.indeed.com/viewjob?jk=b1b468e54d8f2b21
 https://in.indeed.com/viewjob?jk=b229ee94c4685e3d
 https://in.indeed.com/viewjob?jk=b2dd1983c9367012
+https://in.indeed.com/viewjob?jk=b3140b9b9b56189d
 https://in.indeed.com/viewjob?jk=b38e09065ad8d3e3
 https://in.indeed.com/viewjob?jk=b3b4c5991edd1e05
 https://in.indeed.com/viewjob?jk=b3e45b3c37508f2b
@@ -2174,6 +2178,7 @@ https://www.naukri.com/job-listings-presales-business-analyst-learningmate-solut
 https://www.naukri.com/job-listings-principal-lead-business-analyst-intercontinental-exchange-ice-pune-8-to-13-years-190926017203
 https://www.naukri.com/job-listings-principal-product-manager-cornerstone-ondemand-enterprise-indiaprivate-limited-hyderabad-8-to-13-years-031126913796
 https://www.naukri.com/job-listings-principal-product-manager-opentext-technologies-india-pvt-ltd-bengaluru-8-to-13-years-261126933830
+https://www.naukri.com/job-listings-principal-product-manager-persol-bengaluru-10-to-20-years-141226028904
 https://www.naukri.com/job-listings-principal-product-manager-recovery-orchestration-commvault-systems-india-private-limited-pune-bengaluru-8-to-13-years-281026912281
 https://www.naukri.com/job-listings-principal-product-manager-talent-management-cornerstone-ondemand-enterprise-indiaprivate-limited-hyderabad-5-to-10-years-031126914045
 https://www.naukri.com/job-listings-principal-product-manager-true-valuehub-inc-bengaluru-12-to-20-years-251126015693

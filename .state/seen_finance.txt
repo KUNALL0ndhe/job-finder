@@ -52,6 +52,7 @@ https://de.indeed.com/viewjob?jk=8b63aaa202f3ec30
 https://de.indeed.com/viewjob?jk=8f7ae1b26b5c5416
 https://de.indeed.com/viewjob?jk=9014c1861d5b55a4
 https://de.indeed.com/viewjob?jk=9210550a9fce2147
+https://de.indeed.com/viewjob?jk=94725b04b7244b24
 https://de.indeed.com/viewjob?jk=94dd0d067cd36259
 https://de.indeed.com/viewjob?jk=963f64c548931d8b
 https://de.indeed.com/viewjob?jk=9a57fc29605272b1
@@ -311,6 +312,7 @@ https://in.indeed.com/viewjob?jk=0f4794f0bbd77288
 https://in.indeed.com/viewjob?jk=0f73a0a0633c4036
 https://in.indeed.com/viewjob?jk=0f8aabf4f0f3392b
 https://in.indeed.com/viewjob?jk=0fa4d964280240ef
+https://in.indeed.com/viewjob?jk=0fea97e749044769
 https://in.indeed.com/viewjob?jk=1015d398dbd22613
 https://in.indeed.com/viewjob?jk=102da205e266655e
 https://in.indeed.com/viewjob?jk=102f4beec96c1bdc
@@ -543,6 +545,7 @@ https://in.indeed.com/viewjob?jk=3a3ed02f41c584e9
 https://in.indeed.com/viewjob?jk=3ab647a95d6cd186
 https://in.indeed.com/viewjob?jk=3aeae43b21243f6f
 https://in.indeed.com/viewjob?jk=3b551fd52090e4a8
+https://in.indeed.com/viewjob?jk=3b7ca517139caee9
 https://in.indeed.com/viewjob?jk=3b9702be40cc77ad
 https://in.indeed.com/viewjob?jk=3bee11d98c334fe7
 https://in.indeed.com/viewjob?jk=3c23341b87ec6519
@@ -923,6 +926,7 @@ https://in.indeed.com/viewjob?jk=8baf8a97cc2ef7ed
 https://in.indeed.com/viewjob?jk=8bb18acff18461fd
 https://in.indeed.com/viewjob?jk=8bd4ef0316ffa85f
 https://in.indeed.com/viewjob?jk=8c3142f3a2849afd
+https://in.indeed.com/viewjob?jk=8c4c4579b25e47bf
 https://in.indeed.com/viewjob?jk=8ca93fe6aad872da
 https://in.indeed.com/viewjob?jk=8cac7cb7eec67af8
 https://in.indeed.com/viewjob?jk=8cd5826948135e55
@@ -2098,6 +2102,7 @@ https://www.naukri.com/job-listings-financial-analyst-struggler-s-stop-gurugram-
 https://www.naukri.com/job-listings-financial-analyst-supreme-facility-management-pimpri-chinchwad-pune-5-to-10-years-041226012414
 https://www.naukri.com/job-listings-financial-analyst-swift-roadways-mumbai-1-to-2-years-071226016855
 https://www.naukri.com/job-listings-financial-analyst-talent-imperii-bengaluru-5-to-10-years-251126028686
+https://www.naukri.com/job-listings-financial-analyst-tcg-digital-mumbai-3-to-6-years-141226028695
 https://www.naukri.com/job-listings-financial-analyst-technogen-vadodara-2-to-6-years-101226015628
 https://www.naukri.com/job-listings-financial-analyst-think-people-solutions-hyderabad-chennai-bengaluru-5-to-10-years-031226045583
 https://www.naukri.com/job-listings-financial-analyst-tipping-mr-pink-gurugram-4-to-7-years-251126011070
@@ -2428,6 +2433,7 @@ https://www.naukri.com/job-listings-manager-fund-accounting-leading-nbfc-hindco-
 https://www.naukri.com/job-listings-manager-fund-accounting-leading-nbfc-hindco-recruitment-consultants-new-delhi-2-to-7-years-271126947805
 https://www.naukri.com/job-listings-manager-fund-solutions-project-restructuring-kroll-llc-mumbai-new-delhi-5-to-8-years-081226908510
 https://www.naukri.com/job-listings-manager-investment-analyst-hr-mind-new-delhi-5-to-10-years-101226040838
+https://www.naukri.com/job-listings-manager-investment-analyst-mba-ca-cfa-chairman-office-hr-mind-new-delhi-4-to-9-years-141226028812
 https://www.naukri.com/job-listings-manager-investor-relations-fundraising-o2-spa-hyderabad-3-to-8-years-111226012831
 https://www.naukri.com/job-listings-manager-or-senior-manager-investor-relations-fundraising-prime-aif-accounting-and-outsourcing-services-llp-mumbai-2-to-6-years-261126040719
 https://www.naukri.com/job-listings-manager-securities-operations-transfer-agency-mutual-funds-fis-global-business-solutions-india-pvt-ltd-pune-5-to-10-years-031226926846
