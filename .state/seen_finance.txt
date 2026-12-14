@@ -1143,6 +1143,7 @@ https://in.indeed.com/viewjob?jk=bf7aa2f3e655a97e
 https://in.indeed.com/viewjob?jk=bf84c8d1cfcd177f
 https://in.indeed.com/viewjob?jk=c00b995013e43f25
 https://in.indeed.com/viewjob?jk=c04ac19d3cf8cf16
+https://in.indeed.com/viewjob?jk=c0942acd75eb080a
 https://in.indeed.com/viewjob?jk=c0e20c7fd52030e0
 https://in.indeed.com/viewjob?jk=c0ed675bd796925e
 https://in.indeed.com/viewjob?jk=c11e02624b5a1e65
@@ -1389,6 +1390,7 @@ https://in.indeed.com/viewjob?jk=fb3c5e8240669cf3
 https://in.indeed.com/viewjob?jk=fbb86744de68c029
 https://in.indeed.com/viewjob?jk=fc3df42387bfa8e3
 https://in.indeed.com/viewjob?jk=fc581e9815e7a0f3
+https://in.indeed.com/viewjob?jk=fd79b783c2c02144
 https://in.indeed.com/viewjob?jk=fd8344a1bba184e2
 https://in.indeed.com/viewjob?jk=fd8494d0075f311a
 https://in.indeed.com/viewjob?jk=fdd74841e155dee9
@@ -1828,7 +1830,13 @@ https://www.naukri.com/job-listings-credit-analyst-kotak-mahindra-bank-delhi-ncr
 https://www.naukri.com/job-listings-credit-analyst-project-finance-infra-finance-1-years-pune-hybrid-crescendo-global-leadership-hiring-india-pune-1-to-4-years-281126009668
 https://www.naukri.com/job-listings-credit-analyst-project-finance-infrastructure-middle-office-management-2000-placements-and-recruitments-chennai-mumbai-all-areas-9-to-14-years-031226048410
 https://www.naukri.com/job-listings-credit-analyst-tap-invest-bengaluru-2-to-4-years-081226911436
+https://www.naukri.com/job-listings-credit-analyst-working-capital-chandigarh-deputy-manager-manager-axis-bank-chandigarh-3-to-8-years-301026012554
+https://www.naukri.com/job-listings-credit-analyst-working-capital-chandigarh-manager-sr-manager-axis-bank-chandigarh-4-to-8-years-281026008032
+https://www.naukri.com/job-listings-credit-analyst-working-capital-chennai-madurai-ca-fresher-axis-bank-madurai-chennai-0-to-5-years-191126025636
 https://www.naukri.com/job-listings-credit-analyst-working-capital-kochi-manager-axis-bank-kochi-ernakulam-0-to-5-years-201126022372
+https://www.naukri.com/job-listings-credit-analyst-working-capital-madurai-deputy-manager-manager-axis-bank-madurai-3-to-8-years-301026028834
+https://www.naukri.com/job-listings-credit-analyst-working-capital-vijayawada-manager-axis-bank-vijayawada-4-to-8-years-261026028077
+https://www.naukri.com/job-listings-credit-analyst-working-capital-visakhapatnam-manager-axis-bank-visakhapatnam-4-to-8-years-281026011739
 https://www.naukri.com/job-listings-credit-risk-analyst-leading-credit-rating-advisory-co-vertex-corporate-mumbai-all-areas-1-to-3-years-310826026723
 https://www.naukri.com/job-listings-credit-risk-business-analyst-photon-bengaluru-6-to-8-years-091226031081
 https://www.naukri.com/job-listings-customer-contact-comms-analyst-voice-accenture-solutions-pvt-ltd-pune-3-to-5-years-101226917087

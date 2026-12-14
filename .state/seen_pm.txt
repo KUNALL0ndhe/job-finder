@@ -624,6 +624,7 @@ https://in.indeed.com/viewjob?jk=4e87469f0a497a44
 https://in.indeed.com/viewjob?jk=4ec472508d1712eb
 https://in.indeed.com/viewjob?jk=4f5a47b97bed3d3e
 https://in.indeed.com/viewjob?jk=4f712b634ac12129
+https://in.indeed.com/viewjob?jk=4fbf87a08c7ce0c0
 https://in.indeed.com/viewjob?jk=505fbace45211e2b
 https://in.indeed.com/viewjob?jk=50ab30d9074fec8e
 https://in.indeed.com/viewjob?jk=50cb07c4843e6096
@@ -1064,6 +1065,7 @@ https://in.indeed.com/viewjob?jk=c2a8ad076ac16f75
 https://in.indeed.com/viewjob?jk=c2c49da008ae62fa
 https://in.indeed.com/viewjob?jk=c2ce7c2ec1e905c8
 https://in.indeed.com/viewjob?jk=c2dcc2e8f4e97c37
+https://in.indeed.com/viewjob?jk=c2fb35abf9e0be8f
 https://in.indeed.com/viewjob?jk=c31028d70583964f
 https://in.indeed.com/viewjob?jk=c37bac88be13d68b
 https://in.indeed.com/viewjob?jk=c3a2a7ebb84ae23e
@@ -1640,8 +1642,10 @@ https://www.naukri.com/job-listings-business-analyst-intertek-mumbai-all-areas-3
 https://www.naukri.com/job-listings-business-analyst-intouchcx-hyderabad-2-to-5-years-281026013872
 https://www.naukri.com/job-listings-business-analyst-iqvia-kolkata-1-to-5-years-171126020263
 https://www.naukri.com/job-listings-business-analyst-iris-software-noida-pune-gurugram-7-to-8-years-291026003811
+https://www.naukri.com/job-listings-business-analyst-it-cybersecurity-compliance-livasa-hospitals-mohali-3-to-8-years-141026025937
 https://www.naukri.com/job-listings-business-analyst-it-project-manager-client-coordinator-inq-technologies-chennai-2-to-5-years-101226020358
 https://www.naukri.com/job-listings-business-analyst-itish-businesses-solutions-hyderabad-chennai-bengaluru-7-to-12-years-031226042558
+https://www.naukri.com/job-listings-business-analyst-itsm-hucon-solutions-hyderabad-10-to-17-years-250926019231
 https://www.naukri.com/job-listings-business-analyst-jamsticks-india-bengaluru-2-to-6-years-150926025275
 https://www.naukri.com/job-listings-business-analyst-jarus-technologies-hyderabad-4-to-9-years-040425024090
 https://www.naukri.com/job-listings-business-analyst-jcbl-group-mohali-2-to-5-years-121226010755
@@ -2330,6 +2334,7 @@ https://www.naukri.com/job-listings-product-manager-titan-company-bengaluru-8-to
 https://www.naukri.com/job-listings-product-manager-trade-forex-rbl-bank-mumbai-13-to-17-years-261126026640
 https://www.naukri.com/job-listings-product-manager-travel-tech-quadlabs-technologies-gurugram-5-to-10-years-141026029324
 https://www.naukri.com/job-listings-product-manager-tvs-electronics-hyderabad-chennai-bengaluru-4-to-8-years-171126027766
+https://www.naukri.com/job-listings-product-manager-u-s-bancorp-india-private-limited-chennai-5-to-8-years-141226902366
 https://www.naukri.com/job-listings-product-manager-upi-cheq-digital-bengaluru-2-to-5-years-261126012515
 https://www.naukri.com/job-listings-product-manager-v-guard-kanpur-10-to-15-years-041226028423
 https://www.naukri.com/job-listings-product-manager-v-te-connectivity-india-private-limited-pune-10-to-15-years-111226926308
