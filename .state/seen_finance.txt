@@ -340,6 +340,7 @@ https://in.indeed.com/viewjob?jk=122f3be7ee1df21e
 https://in.indeed.com/viewjob?jk=1237cf919efa92f9
 https://in.indeed.com/viewjob?jk=124184b5cd75ea59
 https://in.indeed.com/viewjob?jk=126093cc56969b6a
+https://in.indeed.com/viewjob?jk=1285b9bb0927178c
 https://in.indeed.com/viewjob?jk=12a3db433a1cc7e3
 https://in.indeed.com/viewjob?jk=13131d3181beb5ab
 https://in.indeed.com/viewjob?jk=13165a132e3e6f7b
@@ -729,6 +730,7 @@ https://in.indeed.com/viewjob?jk=5d20a7d8da66bdca
 https://in.indeed.com/viewjob?jk=5dc1cc4ed0f538cf
 https://in.indeed.com/viewjob?jk=5df9578ec0a976af
 https://in.indeed.com/viewjob?jk=5e30d13e378f7d4e
+https://in.indeed.com/viewjob?jk=5e6cf0b88d3ee517
 https://in.indeed.com/viewjob?jk=5e757110467dc710
 https://in.indeed.com/viewjob?jk=5eff68392f21ba9b
 https://in.indeed.com/viewjob?jk=5f385b0f0ca54042
@@ -845,6 +847,7 @@ https://in.indeed.com/viewjob?jk=777dba6481659bd5
 https://in.indeed.com/viewjob?jk=77901cfe9023eff7
 https://in.indeed.com/viewjob?jk=77971e5a7544b3f3
 https://in.indeed.com/viewjob?jk=780a250b59f0b4a6
+https://in.indeed.com/viewjob?jk=782f3b94b7c9caa0
 https://in.indeed.com/viewjob?jk=787a54e233cdb787
 https://in.indeed.com/viewjob?jk=78e5857b46c6addb
 https://in.indeed.com/viewjob?jk=7910bfa94dd73e48
@@ -1998,6 +2001,7 @@ https://www.naukri.com/job-listings-equity-research-analyst-crisil-mumbai-chenna
 https://www.naukri.com/job-listings-equity-research-analyst-ejt-group-services-mumbai-8-to-12-years-141226020548
 https://www.naukri.com/job-listings-equity-research-analyst-elbee-securities-kolkata-2-to-5-years-111226024591
 https://www.naukri.com/job-listings-equity-research-analyst-intern-kalkine-solutions-pvt-ltd-noida-0-to-1-years-240926022567
+https://www.naukri.com/job-listings-equity-research-analyst-map-finpeace-financial-services-bengaluru-1-to-3-years-240626038260
 https://www.naukri.com/job-listings-equity-research-analyst-metals-sector-intellectual-capital-hr-consulting-mumbai-all-areas-4-to-6-years-031226000068
 https://www.naukri.com/job-listings-equity-research-analyst-midcap-intellectual-capital-hr-consulting-mumbai-all-areas-2-to-5-years-031226000162
 https://www.naukri.com/job-listings-equity-research-analyst-pharma-intellectual-capital-hr-consulting-mumbai-all-areas-4-to-7-years-291126004352
@@ -2410,6 +2414,7 @@ https://www.naukri.com/job-listings-lead-product-data-analyst-pegasus-knowledge-
 https://www.naukri.com/job-listings-lead-risk-catastrophe-analyst-crescendo-global-leadership-hiring-india-gurugram-8-to-12-years-261126011958
 https://www.naukri.com/job-listings-lead-senior-business-analyst-capital-markets-epam-systems-hyderabad-pune-bengaluru-8-to-12-years-161026027429
 https://www.naukri.com/job-listings-lead-senior-business-analyst-corporate-actions-epam-systems-pune-8-to-12-years-161026027448
+https://www.naukri.com/job-listings-lead-senior-business-analyst-finance-epam-systems-bengaluru-10-to-15-years-021226049484
 https://www.naukri.com/job-listings-lead-senior-business-analyst-finance-epam-systems-bengaluru-8-to-12-years-021226049484
 https://www.naukri.com/job-listings-lead-soc-analyst-sampoorna-consultants-bengaluru-7-to-10-years-070926017014
 https://www.naukri.com/job-listings-lead-technical-business-analyst-neoveda-technologies-mumbai-thane-navi-mumbai-10-to-15-years-261126032123
