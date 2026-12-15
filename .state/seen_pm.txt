@@ -490,6 +490,7 @@ https://in.indeed.com/viewjob?jk=25324f00fc2544d6
 https://in.indeed.com/viewjob?jk=255acd5ee0b619c5
 https://in.indeed.com/viewjob?jk=25bfe78516fb69a4
 https://in.indeed.com/viewjob?jk=25ddb6bc62fae9a3
+https://in.indeed.com/viewjob?jk=261c2a22a76fca2a
 https://in.indeed.com/viewjob?jk=263a3c399dd4ef44
 https://in.indeed.com/viewjob?jk=264cbfabd7d9a102
 https://in.indeed.com/viewjob?jk=265f22da472e7a42
@@ -830,6 +831,7 @@ https://in.indeed.com/viewjob?jk=812afd38ffc21b91
 https://in.indeed.com/viewjob?jk=813df5522c8a54b4
 https://in.indeed.com/viewjob?jk=817eac363d5d6231
 https://in.indeed.com/viewjob?jk=81a3b984538fb997
+https://in.indeed.com/viewjob?jk=81c38530740876f8
 https://in.indeed.com/viewjob?jk=828f11b0de5accd4
 https://in.indeed.com/viewjob?jk=82bfbcdf90aae32b
 https://in.indeed.com/viewjob?jk=82c538f513a8fdf5
@@ -1270,6 +1272,7 @@ https://in.indeed.com/viewjob?jk=ea502de7ab9eb79a
 https://in.indeed.com/viewjob?jk=ea54939e9e02fd42
 https://in.indeed.com/viewjob?jk=ea6ca200d818ae5b
 https://in.indeed.com/viewjob?jk=ea6d46b6bfb44b9f
+https://in.indeed.com/viewjob?jk=ea71469ba5663cb2
 https://in.indeed.com/viewjob?jk=ea783f22cf6d92ae
 https://in.indeed.com/viewjob?jk=ea96fae2c8cf91fe
 https://in.indeed.com/viewjob?jk=eaa0f25cdbd8cfa8
@@ -1968,6 +1971,7 @@ https://www.naukri.com/job-listings-data-engineer-business-analyst-algoleap-tech
 https://www.naukri.com/job-listings-data-product-manager-data-and-ai-net-connect-bengaluru-7-to-8-years-051126027325
 https://www.naukri.com/job-listings-data-product-owner-data-governance-quality-anblicks-solutions-hyderabad-8-to-13-years-081226046257
 https://www.naukri.com/job-listings-deputy-general-manager-sales-north-south-and-product-management-acg-mumbai-suburban-patna-delhi-ncr-17-to-24-years-111226039624
+https://www.naukri.com/job-listings-deputy-manager-product-management-ksb-pune-6-to-11-years-151226009417
 https://www.naukri.com/job-listings-dev-business-analyst-infor-hyderabad-2-to-5-years-161126500607
 https://www.naukri.com/job-listings-dgm-product-management-symbiosis-management-consultants-chennai-10-to-15-years-271126027445
 https://www.naukri.com/job-listings-digital-adoption-consultant-product-consultant-business-analyst-spurtree-technologies-bengaluru-3-to-6-years-110526012440
