@@ -689,6 +689,7 @@ https://in.indeed.com/viewjob?jk=4de7c4a8d3e798d4
 https://in.indeed.com/viewjob?jk=4e4f60a7d51452f5
 https://in.indeed.com/viewjob?jk=4e6b14486a9b0275
 https://in.indeed.com/viewjob?jk=4e87469f0a497a44
+https://in.indeed.com/viewjob?jk=4e96bb9b2fd24640
 https://in.indeed.com/viewjob?jk=4ec472508d1712eb
 https://in.indeed.com/viewjob?jk=4f5a47b97bed3d3e
 https://in.indeed.com/viewjob?jk=4f712b634ac12129
@@ -1930,6 +1931,7 @@ https://www.naukri.com/job-listings-business-analyst-photon-bengaluru-7-to-12-ye
 https://www.naukri.com/job-listings-business-analyst-plasma-softech-noida-4-to-9-years-081226013191
 https://www.naukri.com/job-listings-business-analyst-platinus-technologies-gurugram-4-to-5-years-301026927296
 https://www.naukri.com/job-listings-business-analyst-portfolio-management-balance-sheet-management-gsn-consulting-gurugram-10-to-18-years-021226045188
+https://www.naukri.com/job-listings-business-analyst-power-solutions-websofts-solutions-chandigarh-3-to-5-years-161226000385
 https://www.naukri.com/job-listings-business-analyst-prodevans-technologies-mumbai-all-areas-8-to-13-years-011026013589
 https://www.naukri.com/job-listings-business-analyst-product-controlling-lucio-it-services-bengaluru-3-to-8-years-011226021935
 https://www.naukri.com/job-listings-business-analyst-product-management-photon-bengaluru-8-to-12-years-041226021968
@@ -2538,6 +2540,7 @@ https://www.naukri.com/job-listings-product-manager-pivotal-mumbai-all-areas-6-t
 https://www.naukri.com/job-listings-product-manager-policy-inclusion-bharat-banking-retail-assets-axis-bank-mumbai-all-areas-8-to-12-years-151026033987
 https://www.naukri.com/job-listings-product-manager-policybazaar-gurugram-delhi-ncr-4-to-7-years-101226040241
 https://www.naukri.com/job-listings-product-manager-power-and-control-cable-lapp-india-bengaluru-8-to-10-years-111226026662
+https://www.naukri.com/job-listings-product-manager-power-solutions-websofts-solutions-chandigarh-5-to-7-years-161226000411
 https://www.naukri.com/job-listings-product-manager-power-systems-saas-eiris-innovations-pune-8-to-13-years-261126019452
 https://www.naukri.com/job-listings-product-manager-pragma-edge-software-services-hyderabad-8-to-13-years-251126029721
 https://www.naukri.com/job-listings-product-manager-prama-india-new-delhi-bengaluru-mumbai-all-areas-4-to-9-years-031226021207
