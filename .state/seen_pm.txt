@@ -60,11 +60,13 @@ https://de.indeed.com/viewjob?jk=3b47258b4b289829
 https://de.indeed.com/viewjob?jk=3ff6fb326ee47711
 https://de.indeed.com/viewjob?jk=41cbf5d2c794bbeb
 https://de.indeed.com/viewjob?jk=41fd0275d755fb00
+https://de.indeed.com/viewjob?jk=428153006ea7460f
 https://de.indeed.com/viewjob?jk=4348b557be9fc880
 https://de.indeed.com/viewjob?jk=4457c513bc4ee7f2
 https://de.indeed.com/viewjob?jk=44aac288212d42c3
 https://de.indeed.com/viewjob?jk=45877ff83074cc33
 https://de.indeed.com/viewjob?jk=462b04777b3185b2
+https://de.indeed.com/viewjob?jk=46777243872a3ae9
 https://de.indeed.com/viewjob?jk=476709d282275b8e
 https://de.indeed.com/viewjob?jk=48d0c691badeb966
 https://de.indeed.com/viewjob?jk=48da9c9f62f28289
@@ -131,6 +133,7 @@ https://de.indeed.com/viewjob?jk=7a86aa91e8cca8ba
 https://de.indeed.com/viewjob?jk=7c2288d642351e5a
 https://de.indeed.com/viewjob?jk=7c6e8ca1745621c0
 https://de.indeed.com/viewjob?jk=7ebb4dcc71aa67f3
+https://de.indeed.com/viewjob?jk=7ff4b0d02bb88953
 https://de.indeed.com/viewjob?jk=811906bc44cdfea8
 https://de.indeed.com/viewjob?jk=8170e80f37b59399
 https://de.indeed.com/viewjob?jk=825058d1a4b214a9
@@ -329,6 +332,7 @@ https://ie.indeed.com/viewjob?jk=2fea118bfc8a4d6e
 https://ie.indeed.com/viewjob?jk=386e20d96d2e6bee
 https://ie.indeed.com/viewjob?jk=3bfd0beeade1e72a
 https://ie.indeed.com/viewjob?jk=40b1010c65802f9e
+https://ie.indeed.com/viewjob?jk=427352e58202982a
 https://ie.indeed.com/viewjob?jk=4416983a53a62fde
 https://ie.indeed.com/viewjob?jk=4e2892bd39fa18ff
 https://ie.indeed.com/viewjob?jk=5343eeef2dcb47af
@@ -337,6 +341,7 @@ https://ie.indeed.com/viewjob?jk=573d6df6c957bb08
 https://ie.indeed.com/viewjob?jk=576fd815251c75c4
 https://ie.indeed.com/viewjob?jk=58116783d8261079
 https://ie.indeed.com/viewjob?jk=5a04ec1394f06f20
+https://ie.indeed.com/viewjob?jk=5cf24bb702169621
 https://ie.indeed.com/viewjob?jk=5f2bb9658f250090
 https://ie.indeed.com/viewjob?jk=5f8cc2539c67552c
 https://ie.indeed.com/viewjob?jk=6100620079caaece
@@ -504,6 +509,7 @@ https://in.indeed.com/viewjob?jk=1acae029b2ba2ec4
 https://in.indeed.com/viewjob?jk=1af9c8e7794f4fad
 https://in.indeed.com/viewjob?jk=1b1d392c17e684da
 https://in.indeed.com/viewjob?jk=1b7a644ac97a2c96
+https://in.indeed.com/viewjob?jk=1b9843f5de804073
 https://in.indeed.com/viewjob?jk=1bc3560f5604f110
 https://in.indeed.com/viewjob?jk=1bc8941027dbf7f8
 https://in.indeed.com/viewjob?jk=1bd021d95dca77cb
@@ -553,6 +559,7 @@ https://in.indeed.com/viewjob?jk=26d8f37d1ff9b245
 https://in.indeed.com/viewjob?jk=26ef0604c9123910
 https://in.indeed.com/viewjob?jk=271bb6d9ebf60cad
 https://in.indeed.com/viewjob?jk=273cecec4f0b3177
+https://in.indeed.com/viewjob?jk=275b39a60dd779e6
 https://in.indeed.com/viewjob?jk=27654a3e42a06136
 https://in.indeed.com/viewjob?jk=278d85038feff714
 https://in.indeed.com/viewjob?jk=27aae63c8cfe17e6
@@ -731,6 +738,7 @@ https://in.indeed.com/viewjob?jk=4fbf87a08c7ce0c0
 https://in.indeed.com/viewjob?jk=4fe18ca4439b1efb
 https://in.indeed.com/viewjob?jk=4fe2724c36ed5247
 https://in.indeed.com/viewjob?jk=505fbace45211e2b
+https://in.indeed.com/viewjob?jk=506291e1d0a8ae9e
 https://in.indeed.com/viewjob?jk=50ab30d9074fec8e
 https://in.indeed.com/viewjob?jk=50cb07c4843e6096
 https://in.indeed.com/viewjob?jk=50df85c8e7d1a6aa
@@ -1251,6 +1259,7 @@ https://in.indeed.com/viewjob?jk=c46afc68ace0cb3d
 https://in.indeed.com/viewjob?jk=c474c69a3b36654e
 https://in.indeed.com/viewjob?jk=c480f4ab5384df56
 https://in.indeed.com/viewjob?jk=c4828e0d68d75cc6
+https://in.indeed.com/viewjob?jk=c4f4ca33ca3e5381
 https://in.indeed.com/viewjob?jk=c51e3a0c3704e7ac
 https://in.indeed.com/viewjob?jk=c51fd5f5cb3081a6
 https://in.indeed.com/viewjob?jk=c56ce607ea46662d
@@ -1523,6 +1532,7 @@ https://nl.indeed.com/viewjob?jk=3a1deebe38cc8ddf
 https://nl.indeed.com/viewjob?jk=3a540c5ea98a6c0b
 https://nl.indeed.com/viewjob?jk=3eece37f5178daa9
 https://nl.indeed.com/viewjob?jk=3fd10f22bcca1e5a
+https://nl.indeed.com/viewjob?jk=4053fbda99053486
 https://nl.indeed.com/viewjob?jk=428e9f208935507e
 https://nl.indeed.com/viewjob?jk=43db42235fb16aa3
 https://nl.indeed.com/viewjob?jk=456596c87ba490c1
@@ -1609,6 +1619,7 @@ https://nl.indeed.com/viewjob?jk=b116613aecbf773d
 https://nl.indeed.com/viewjob?jk=b571abb0f2593182
 https://nl.indeed.com/viewjob?jk=b72546386821df9b
 https://nl.indeed.com/viewjob?jk=b790ee965104d72b
+https://nl.indeed.com/viewjob?jk=b7a7c16684823080
 https://nl.indeed.com/viewjob?jk=b94ea1535d75043b
 https://nl.indeed.com/viewjob?jk=bb3c37662a5fb49d
 https://nl.indeed.com/viewjob?jk=bba9b5a65182cfbe
@@ -1629,9 +1640,11 @@ https://nl.indeed.com/viewjob?jk=d9da71eda9f440f8
 https://nl.indeed.com/viewjob?jk=d9e14649800f9589
 https://nl.indeed.com/viewjob?jk=dbe63815f2f42f75
 https://nl.indeed.com/viewjob?jk=dc277ac35914b2c0
+https://nl.indeed.com/viewjob?jk=dd3f2b41f6630174
 https://nl.indeed.com/viewjob?jk=de787f53ab77fc48
 https://nl.indeed.com/viewjob?jk=ded917feaa62013d
 https://nl.indeed.com/viewjob?jk=e09a3d86b308bf92
+https://nl.indeed.com/viewjob?jk=e2229a6e4c45890c
 https://nl.indeed.com/viewjob?jk=e354434ac53d820b
 https://nl.indeed.com/viewjob?jk=e6769759923b029d
 https://nl.indeed.com/viewjob?jk=e923947e3461793a
@@ -1825,6 +1838,7 @@ https://www.naukri.com/job-listings-business-analyst-cavinkare-chennai-2-to-4-ye
 https://www.naukri.com/job-listings-business-analyst-ceo-s-office-vision-india-services-pune-2-to-4-years-281126010727
 https://www.naukri.com/job-listings-business-analyst-cgi-information-systems-and-management-consultants-hyderabad-6-to-11-years-261126912674
 https://www.naukri.com/job-listings-business-analyst-cgi-pune-bengaluru-7-to-10-years-051126032534
+https://www.naukri.com/job-listings-business-analyst-cirruslabs-hyderabad-pune-bengaluru-4-to-8-years-161226043017
 https://www.naukri.com/job-listings-business-analyst-claim-center-pwc-acceleration-center-india-hyderabad-pune-bengaluru-4-to-9-years-091226057518
 https://www.naukri.com/job-listings-business-analyst-client-lifecycle-management-luxoft-noida-gurugram-8-to-13-years-301126033436
 https://www.naukri.com/job-listings-business-analyst-clover-infotech-navi-mumbai-4-to-6-years-281026018087
@@ -2918,6 +2932,7 @@ https://www.naukri.com/job-listings-senior-business-analyst-quloi-pune-6-to-9-ye
 https://www.naukri.com/job-listings-senior-business-analyst-regulatory-reporting-epam-systems-hyderabad-bengaluru-5-to-8-years-061126025972
 https://www.naukri.com/job-listings-senior-business-analyst-regulatory-reporting-epam-systems-hyderabad-bengaluru-7-to-10-years-161026027457
 https://www.naukri.com/job-listings-senior-business-analyst-rpa-itc-infotech-bengaluru-12-to-16-years-261126036144
+https://www.naukri.com/job-listings-senior-business-analyst-salesforce-agentforce-cognex-sensors-india-noida-pune-5-to-10-years-161226043273
 https://www.naukri.com/job-listings-senior-business-analyst-salesforce-valuelabs-pune-5-to-10-years-261126009117
 https://www.naukri.com/job-listings-senior-business-analyst-scm-aiml-epam-systems-chennai-coimbatore-5-to-8-years-061126025721
 https://www.naukri.com/job-listings-senior-business-analyst-servicenow-itsm-and-databricks-albireo-hyderabad-5-to-9-years-271126037529
