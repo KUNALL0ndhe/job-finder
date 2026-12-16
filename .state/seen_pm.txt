@@ -323,6 +323,7 @@ https://de.indeed.com/viewjob?jk=fff1b52e6fe813ec
 https://ie.indeed.com/viewjob?jk=097e5abe19aef436
 https://ie.indeed.com/viewjob?jk=10bc1c400df6660a
 https://ie.indeed.com/viewjob?jk=12c564e8a9f89d6f
+https://ie.indeed.com/viewjob?jk=12dcf2512ae93ea4
 https://ie.indeed.com/viewjob?jk=15b25e9df8d10ec0
 https://ie.indeed.com/viewjob?jk=24432dd5b6a184f6
 https://ie.indeed.com/viewjob?jk=282503145ea2eea8
@@ -387,6 +388,7 @@ https://ie.indeed.com/viewjob?jk=ed7e52035df71ace
 https://ie.indeed.com/viewjob?jk=edeb65c935c53e99
 https://ie.indeed.com/viewjob?jk=f4f532eeb1b5af07
 https://ie.indeed.com/viewjob?jk=fd99d579a2092879
+https://ie.indeed.com/viewjob?jk=fecca86d08533ae4
 https://in.indeed.com/viewjob?jk=003cec1fd6db9f8b
 https://in.indeed.com/viewjob?jk=00504f4f4f6b8081
 https://in.indeed.com/viewjob?jk=0131e90807f96215
@@ -3169,6 +3171,7 @@ https://www.naukri.com/job-listings-urgent-hiring-business-analyst-insurance-mdi
 https://www.naukri.com/job-listings-urgent-hiring-business-analyst-payments-pwc-india-mumbai-all-areas-3-to-8-years-250826026216
 https://www.naukri.com/job-listings-urgent-hiring-for-big4-itom-business-analyst-immediate-joiner-contactx-resource-management-pvt-ltd-mumbai-bengaluru-5-to-10-years-281026911167
 https://www.naukri.com/job-listings-urgent-hiring-sr-business-analyst-capital-market-at-wissen-blr-mum-wissen-technology-bangalore-rural-bengaluru-mumbai-all-areas-8-to-13-years-251126035027
+https://www.naukri.com/job-listings-urgent-immediate-hiring-business-analyst-pm-ist-night-shifts-audigold-virtual-services-kolkata-0-to-4-years-161226043348
 https://www.naukri.com/job-listings-urgent-opening-for-application-owner-product-owner-3i-infotech-thane-navi-mumbai-mumbai-all-areas-3-to-4-years-081226044668
 https://www.naukri.com/job-listings-urgent-opening-for-business-analyst-7-to-10-years-kiya-ai-mumbai-suburban-navi-mumbai-mumbai-all-areas-7-to-10-years-081226043122
 https://www.naukri.com/job-listings-urgent-opening-for-business-analyst-loan-origination-system-edelweiss-financial-mumbai-all-areas-4-to-8-years-041226029940
