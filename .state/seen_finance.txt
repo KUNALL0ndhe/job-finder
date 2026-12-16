@@ -4,6 +4,7 @@ https://de.indeed.com/viewjob?jk=0073415889076c77
 https://de.indeed.com/viewjob?jk=01900e11c0e96bba
 https://de.indeed.com/viewjob?jk=01c7d3e971f2203d
 https://de.indeed.com/viewjob?jk=0274aa9153286041
+https://de.indeed.com/viewjob?jk=065b84f427112d8e
 https://de.indeed.com/viewjob?jk=06758588ccdb0abc
 https://de.indeed.com/viewjob?jk=0b60ed062a9dc996
 https://de.indeed.com/viewjob?jk=0b6bd630a133de98
@@ -72,6 +73,7 @@ https://de.indeed.com/viewjob?jk=a43e49e9d2031c38
 https://de.indeed.com/viewjob?jk=a46e4a575c1e24e7
 https://de.indeed.com/viewjob?jk=a5e45581f0a060bc
 https://de.indeed.com/viewjob?jk=a65a86cf71857497
+https://de.indeed.com/viewjob?jk=ab372791f0f3d91b
 https://de.indeed.com/viewjob?jk=ab9b7b63d2818089
 https://de.indeed.com/viewjob?jk=af9913e7a876bc8a
 https://de.indeed.com/viewjob?jk=b7e6b279591c0419
@@ -121,6 +123,7 @@ https://ie.indeed.com/viewjob?jk=12b19f43822e5da1
 https://ie.indeed.com/viewjob?jk=142086e2a1c9789d
 https://ie.indeed.com/viewjob?jk=15724b80210d67e5
 https://ie.indeed.com/viewjob?jk=166540e142d994a3
+https://ie.indeed.com/viewjob?jk=18468574b04501e9
 https://ie.indeed.com/viewjob?jk=19ffd5c16f78072a
 https://ie.indeed.com/viewjob?jk=1a8bd9ace9e306c2
 https://ie.indeed.com/viewjob?jk=1ad7ef1f689b2515
@@ -675,6 +678,7 @@ https://in.indeed.com/viewjob?jk=47fdd182d98c0de7
 https://in.indeed.com/viewjob?jk=481e2b5b07130c83
 https://in.indeed.com/viewjob?jk=4858c17b358fea61
 https://in.indeed.com/viewjob?jk=48951ea5a591bf86
+https://in.indeed.com/viewjob?jk=48b63bd37ba40b46
 https://in.indeed.com/viewjob?jk=48de4c0469f89e57
 https://in.indeed.com/viewjob?jk=4933f0d6e267708d
 https://in.indeed.com/viewjob?jk=494f66e0c0d5f786
@@ -914,6 +918,7 @@ https://in.indeed.com/viewjob?jk=759d2953ae0d22e4
 https://in.indeed.com/viewjob?jk=75d23558b2f0db86
 https://in.indeed.com/viewjob?jk=75ea78ea387ae4ba
 https://in.indeed.com/viewjob?jk=7606eef25d3cb16b
+https://in.indeed.com/viewjob?jk=768a7fc33d90db0c
 https://in.indeed.com/viewjob?jk=769a4953e379c8dd
 https://in.indeed.com/viewjob?jk=769d6a6f1ccf34a8
 https://in.indeed.com/viewjob?jk=769ed77b6856b273
@@ -1149,6 +1154,7 @@ https://in.indeed.com/viewjob?jk=a5708f3894088cc0
 https://in.indeed.com/viewjob?jk=a5d427ab5ead653c
 https://in.indeed.com/viewjob?jk=a5dfb708bfca04aa
 https://in.indeed.com/viewjob?jk=a63a821505a91f19
+https://in.indeed.com/viewjob?jk=a65b59bfcc0e11b1
 https://in.indeed.com/viewjob?jk=a68caedb254516cf
 https://in.indeed.com/viewjob?jk=a69529fbba6a1d6d
 https://in.indeed.com/viewjob?jk=a69da44db24e7396
@@ -1357,6 +1363,7 @@ https://in.indeed.com/viewjob?jk=cbbe39f1f3fe9c2d
 https://in.indeed.com/viewjob?jk=cbce4205316930c3
 https://in.indeed.com/viewjob?jk=cc005a46ed6550af
 https://in.indeed.com/viewjob?jk=cc1e7565b26187ab
+https://in.indeed.com/viewjob?jk=cc336cbc54814f99
 https://in.indeed.com/viewjob?jk=cca903a0902029cc
 https://in.indeed.com/viewjob?jk=ccd33aa0d7a6fe07
 https://in.indeed.com/viewjob?jk=ccef12478e7df559
@@ -1676,6 +1683,7 @@ https://nl.indeed.com/viewjob?jk=ed03de11fc57fb3c
 https://nl.indeed.com/viewjob?jk=ee84eae34c20e509
 https://nl.indeed.com/viewjob?jk=f1889299e2823d34
 https://nl.indeed.com/viewjob?jk=f5891ec096e63e44
+https://nl.indeed.com/viewjob?jk=fc999a23b511c4d6
 https://nl.indeed.com/viewjob?jk=feaa6397f7ab6cf7
 https://www.naukri.com/job-listings-aadc-industry-function-ai-data-cdi-analyst-accenture-solutions-pvt-ltd-gurugram-4-to-9-years-091226917059
 https://www.naukri.com/job-listings-aadc-industry-function-ai-data-pe-sr-analyst-accenture-solutions-pvt-ltd-hyderabad-5-to-8-years-041226923405
@@ -1934,6 +1942,7 @@ https://www.naukri.com/job-listings-business-analyst-bfsi-capital-market-team-mu
 https://www.naukri.com/job-listings-business-analyst-black-turtle-mumbai-all-areas-3-to-8-years-301126036115
 https://www.naukri.com/job-listings-business-analyst-bridge-global-kochi-5-to-8-years-011026013488
 https://www.naukri.com/job-listings-business-analyst-calypso-coforge-gurugram-7-to-12-years-041226020997
+https://www.naukri.com/job-listings-business-analyst-calypso-coforge-hyderabad-pune-gurugram-7-to-12-years-041226020997
 https://www.naukri.com/job-listings-business-analyst-calypso-it-mumbai-kiya-ai-mumbai-all-areas-8-to-12-years-271126036893
 https://www.naukri.com/job-listings-business-analyst-capgemini-bengaluru-4-to-6-years-161226018003
 https://www.naukri.com/job-listings-business-analyst-capgemini-bengaluru-6-to-11-years-301026013300
