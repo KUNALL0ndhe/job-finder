@@ -22,7 +22,9 @@ https://de.indeed.com/viewjob?jk=164f6c8843f7010e
 https://de.indeed.com/viewjob?jk=191af424bf8fb916
 https://de.indeed.com/viewjob?jk=195104ef7b3ac19e
 https://de.indeed.com/viewjob?jk=199bbbd9354b858a
+https://de.indeed.com/viewjob?jk=1bc5d90752b890ee
 https://de.indeed.com/viewjob?jk=1c1ed90fdd7e30da
+https://de.indeed.com/viewjob?jk=1c2f5d90faa18a42
 https://de.indeed.com/viewjob?jk=1ca04898c037f31c
 https://de.indeed.com/viewjob?jk=1ca3f5050907c47b
 https://de.indeed.com/viewjob?jk=1d0d510ad21fa7d6
@@ -47,6 +49,7 @@ https://de.indeed.com/viewjob?jk=3776c997e62ff458
 https://de.indeed.com/viewjob?jk=3790127f34fc8b8d
 https://de.indeed.com/viewjob?jk=37b4a25b9a61e46d
 https://de.indeed.com/viewjob?jk=38f5f2fa38ce9876
+https://de.indeed.com/viewjob?jk=390ba14ba8f0f51b
 https://de.indeed.com/viewjob?jk=395a7834993f68b6
 https://de.indeed.com/viewjob?jk=39ca90042eed1774
 https://de.indeed.com/viewjob?jk=3a2811774f7c4125
@@ -179,6 +182,7 @@ https://de.indeed.com/viewjob?jk=a15b2f9320598bb4
 https://de.indeed.com/viewjob?jk=a3ad6e634f760eaa
 https://de.indeed.com/viewjob?jk=a3e7e8472268fa25
 https://de.indeed.com/viewjob?jk=a416fd117fd624bd
+https://de.indeed.com/viewjob?jk=a43e49e9d2031c38
 https://de.indeed.com/viewjob?jk=a49c7c387b8aa740
 https://de.indeed.com/viewjob?jk=a4b641b17bf9d96d
 https://de.indeed.com/viewjob?jk=a5fb5a1569efac07
@@ -433,6 +437,7 @@ https://in.indeed.com/viewjob?jk=0bb1932df21b25fe
 https://in.indeed.com/viewjob?jk=0bbcae8e8b3b77fa
 https://in.indeed.com/viewjob?jk=0bd11b48c592545e
 https://in.indeed.com/viewjob?jk=0c1b81e669bbb670
+https://in.indeed.com/viewjob?jk=0c35d95fa855d511
 https://in.indeed.com/viewjob?jk=0c36a3961efc5cb0
 https://in.indeed.com/viewjob?jk=0c457b5bfd0037dd
 https://in.indeed.com/viewjob?jk=0c7cfe4d969cec02
@@ -1125,6 +1130,7 @@ https://in.indeed.com/viewjob?jk=aa90dd5bab77eec3
 https://in.indeed.com/viewjob?jk=aaa88f28c76cdc9c
 https://in.indeed.com/viewjob?jk=aac65384528d3cd8
 https://in.indeed.com/viewjob?jk=ab0a0f119c68a6fe
+https://in.indeed.com/viewjob?jk=ab1e0310fb1dbb8e
 https://in.indeed.com/viewjob?jk=ab94143bfe460253
 https://in.indeed.com/viewjob?jk=abb5326e7bbeda23
 https://in.indeed.com/viewjob?jk=abbfd879f0facec7
@@ -1156,6 +1162,7 @@ https://in.indeed.com/viewjob?jk=b1afe39f3150978c
 https://in.indeed.com/viewjob?jk=b1b468e54d8f2b21
 https://in.indeed.com/viewjob?jk=b229ee94c4685e3d
 https://in.indeed.com/viewjob?jk=b2dd1983c9367012
+https://in.indeed.com/viewjob?jk=b30c2e7579385c8b
 https://in.indeed.com/viewjob?jk=b3140b9b9b56189d
 https://in.indeed.com/viewjob?jk=b38e09065ad8d3e3
 https://in.indeed.com/viewjob?jk=b3b4c5991edd1e05
@@ -1212,6 +1219,7 @@ https://in.indeed.com/viewjob?jk=be53330bba7fd13b
 https://in.indeed.com/viewjob?jk=be6741f89e03424c
 https://in.indeed.com/viewjob?jk=be69a4151420b09b
 https://in.indeed.com/viewjob?jk=be88a9a57a17b777
+https://in.indeed.com/viewjob?jk=bec0823b8655fe05
 https://in.indeed.com/viewjob?jk=bedd73bfa84c573d
 https://in.indeed.com/viewjob?jk=beee6c3e58c43b82
 https://in.indeed.com/viewjob?jk=bef655d83be4df82
@@ -1366,6 +1374,7 @@ https://in.indeed.com/viewjob?jk=e57473d23b6e640d
 https://in.indeed.com/viewjob?jk=e58d6d40378a16c5
 https://in.indeed.com/viewjob?jk=e5a7df6f3df6c824
 https://in.indeed.com/viewjob?jk=e5ad6ea8a2b2eca6
+https://in.indeed.com/viewjob?jk=e694e57c56b01e36
 https://in.indeed.com/viewjob?jk=e723e7922733052a
 https://in.indeed.com/viewjob?jk=e7360ad6cc3ac6ed
 https://in.indeed.com/viewjob?jk=e7486e3e2e007c80
@@ -1596,6 +1605,7 @@ https://nl.indeed.com/viewjob?jk=ac893dac8d1f5f79
 https://nl.indeed.com/viewjob?jk=af26ceb9a0f8db1d
 https://nl.indeed.com/viewjob?jk=af849c12b4dcf587
 https://nl.indeed.com/viewjob?jk=affa1dbd016d52c9
+https://nl.indeed.com/viewjob?jk=b116613aecbf773d
 https://nl.indeed.com/viewjob?jk=b571abb0f2593182
 https://nl.indeed.com/viewjob?jk=b72546386821df9b
 https://nl.indeed.com/viewjob?jk=b790ee965104d72b
@@ -1702,6 +1712,7 @@ https://www.naukri.com/job-listings-associate-product-manager-apm-intern-gully-s
 https://www.naukri.com/job-listings-associate-product-manager-apm-ship-global-express-new-delhi-3-to-6-years-301126034001
 https://www.naukri.com/job-listings-associate-product-manager-atishay-limited-mumbai-5-to-8-years-141226015942
 https://www.naukri.com/job-listings-associate-product-manager-care-ratings-thane-1-to-4-years-021226024584
+https://www.naukri.com/job-listings-associate-product-manager-evenrank-bengaluru-0-to-2-years-161226041587
 https://www.naukri.com/job-listings-associate-product-manager-fan-tv-ai-noida-1-to-3-years-081226912096
 https://www.naukri.com/job-listings-associate-product-manager-flights-post-sales-goibibo-gurugram-1-to-3-years-141226021475
 https://www.naukri.com/job-listings-associate-product-manager-galen-zoomrx-healthcare-technology-solutions-pvt-ltd-chennai-8-to-10-years-071226031009
@@ -2443,6 +2454,7 @@ https://www.naukri.com/job-listings-product-management-intern-ai-analytics-g-p-g
 https://www.naukri.com/job-listings-product-management-intern-ai-life-sciences-pharma-remote-datafoundry-remote-1-to-3-years-301126504733
 https://www.naukri.com/job-listings-product-management-intern-fairdeal-market-gurugram-0-to-1-years-071226505952
 https://www.naukri.com/job-listings-product-management-intern-zycus-infotech-pvt-ltd-bengaluru-0-to-2-years-251126504594
+https://www.naukri.com/job-listings-product-management-intern-zycus-infotech-pvt-ltd-mumbai-0-to-1-years-161226501645
 https://www.naukri.com/job-listings-product-management-join-consultants-mumbai-all-areas-17-to-25-years-220826013759
 https://www.naukri.com/job-listings-product-management-lead-accenture-solutions-pvt-ltd-bengaluru-12-to-17-years-261126939543
 https://www.naukri.com/job-listings-product-management-lead-accenture-solutions-pvt-ltd-hyderabad-10-to-15-years-301126909928
@@ -2587,6 +2599,7 @@ https://www.naukri.com/job-listings-product-manager-institutional-business-relia
 https://www.naukri.com/job-listings-product-manager-insurance-lkp-securities-mumbai-mumbai-suburban-navi-mumbai-2-to-7-years-261126020288
 https://www.naukri.com/job-listings-product-manager-intellics-global-services-hyderabad-ahmedabad-chennai-9-to-14-years-121126011610
 https://www.naukri.com/job-listings-product-manager-intern-cloutgency-chennai-0-to-1-years-201126501575
+https://www.naukri.com/job-listings-product-manager-intern-customfurnish-bengaluru-0-to-1-years-161226936437
 https://www.naukri.com/job-listings-product-manager-intern-impact-guru-bengaluru-0-to-1-years-031226946058
 https://www.naukri.com/job-listings-product-manager-intern-impact-guru-mumbai-0-to-1-years-031226946034
 https://www.naukri.com/job-listings-product-manager-intern-impact-guru-pune-0-to-1-years-031226946038
