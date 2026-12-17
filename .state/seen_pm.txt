@@ -19,6 +19,7 @@ https://de.indeed.com/viewjob?jk=14e4d4ab9d508158
 https://de.indeed.com/viewjob?jk=15c0e792f49a0bd9
 https://de.indeed.com/viewjob?jk=164148ce830e5674
 https://de.indeed.com/viewjob?jk=164f6c8843f7010e
+https://de.indeed.com/viewjob?jk=1859733148bb2456
 https://de.indeed.com/viewjob?jk=191af424bf8fb916
 https://de.indeed.com/viewjob?jk=195104ef7b3ac19e
 https://de.indeed.com/viewjob?jk=199bbbd9354b858a
@@ -455,6 +456,7 @@ https://in.indeed.com/viewjob?jk=0bd11b48c592545e
 https://in.indeed.com/viewjob?jk=0c1b81e669bbb670
 https://in.indeed.com/viewjob?jk=0c35d95fa855d511
 https://in.indeed.com/viewjob?jk=0c36a3961efc5cb0
+https://in.indeed.com/viewjob?jk=0c4020870ad26bea
 https://in.indeed.com/viewjob?jk=0c457b5bfd0037dd
 https://in.indeed.com/viewjob?jk=0c7cfe4d969cec02
 https://in.indeed.com/viewjob?jk=0c9a86f8fd88004a
@@ -496,6 +498,7 @@ https://in.indeed.com/viewjob?jk=13df2d77b2e0ff49
 https://in.indeed.com/viewjob?jk=140aaa378018143a
 https://in.indeed.com/viewjob?jk=141c48162a02ec3c
 https://in.indeed.com/viewjob?jk=143042a005b90dd2
+https://in.indeed.com/viewjob?jk=1458a6aea49419d9
 https://in.indeed.com/viewjob?jk=1522281b6de2bbda
 https://in.indeed.com/viewjob?jk=155fc990a251e515
 https://in.indeed.com/viewjob?jk=15c6a77b559eecba
@@ -1276,6 +1279,7 @@ https://in.indeed.com/viewjob?jk=c46afc68ace0cb3d
 https://in.indeed.com/viewjob?jk=c474c69a3b36654e
 https://in.indeed.com/viewjob?jk=c480f4ab5384df56
 https://in.indeed.com/viewjob?jk=c4828e0d68d75cc6
+https://in.indeed.com/viewjob?jk=c49c1592e84a4b1a
 https://in.indeed.com/viewjob?jk=c4f4ca33ca3e5381
 https://in.indeed.com/viewjob?jk=c51e3a0c3704e7ac
 https://in.indeed.com/viewjob?jk=c51fd5f5cb3081a6
@@ -1629,6 +1633,7 @@ https://nl.indeed.com/viewjob?jk=a21503f7e2d47cbd
 https://nl.indeed.com/viewjob?jk=a3c50176da00204c
 https://nl.indeed.com/viewjob?jk=a5681e0e9eab15c9
 https://nl.indeed.com/viewjob?jk=a63b5d51e1bd2290
+https://nl.indeed.com/viewjob?jk=a728103b8d35aaad
 https://nl.indeed.com/viewjob?jk=ac893dac8d1f5f79
 https://nl.indeed.com/viewjob?jk=af26ceb9a0f8db1d
 https://nl.indeed.com/viewjob?jk=af849c12b4dcf587
@@ -3138,6 +3143,7 @@ https://www.naukri.com/job-listings-technical-business-analyst-immediate-joiners
 https://www.naukri.com/job-listings-technical-business-analyst-lancesoft-bangalore-rural-bengaluru-3-to-8-years-071226002715
 https://www.naukri.com/job-listings-technical-business-analyst-mindcube-solutions-bengaluru-4-to-6-years-161226916337
 https://www.naukri.com/job-listings-technical-business-analyst-navi-mumbai-celebal-technologies-navi-mumbai-6-to-11-years-041126029392
+https://www.naukri.com/job-listings-technical-business-analyst-opsmaven-hyderabad-2-to-4-years-171226009502
 https://www.naukri.com/job-listings-technical-business-analyst-resmed-bengaluru-4-to-8-years-070926021348
 https://www.naukri.com/job-listings-technical-business-analyst-telecom-domain-hexaware-technologies-hyderabad-pune-chennai-9-to-12-years-211026008265
 https://www.naukri.com/job-listings-technical-business-analyst-tenarai-technologies-private-limited-bengaluru-7-to-12-years-031226011267
