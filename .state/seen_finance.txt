@@ -78,6 +78,7 @@ https://de.indeed.com/viewjob?jk=a43e49e9d2031c38
 https://de.indeed.com/viewjob?jk=a46e4a575c1e24e7
 https://de.indeed.com/viewjob?jk=a5e45581f0a060bc
 https://de.indeed.com/viewjob?jk=a65a86cf71857497
+https://de.indeed.com/viewjob?jk=a782726f269c346e
 https://de.indeed.com/viewjob?jk=ab372791f0f3d91b
 https://de.indeed.com/viewjob?jk=ab9b7b63d2818089
 https://de.indeed.com/viewjob?jk=af9913e7a876bc8a
@@ -108,7 +109,9 @@ https://de.indeed.com/viewjob?jk=ea6fa1af5deee787
 https://de.indeed.com/viewjob?jk=ef0cb980e3a70ba6
 https://de.indeed.com/viewjob?jk=ef25300138e22f82
 https://de.indeed.com/viewjob?jk=f2ad50ca444aabd3
+https://de.indeed.com/viewjob?jk=f49283d7dfa0770b
 https://de.indeed.com/viewjob?jk=f53e3fe6a5f35765
+https://de.indeed.com/viewjob?jk=f73f7633fb2cd0f9
 https://de.indeed.com/viewjob?jk=f832785a5d853f5a
 https://de.indeed.com/viewjob?jk=f8a56a3f9edae387
 https://ie.indeed.com/viewjob?jk=0093dbe210769633
@@ -604,6 +607,7 @@ https://in.indeed.com/viewjob?jk=35668995f5716ab7
 https://in.indeed.com/viewjob?jk=35aeb73d6dc83221
 https://in.indeed.com/viewjob?jk=35cd3c466bd1d3ff
 https://in.indeed.com/viewjob?jk=35e2cfd028ca4ebb
+https://in.indeed.com/viewjob?jk=35e902f39eaef479
 https://in.indeed.com/viewjob?jk=366177dca8916135
 https://in.indeed.com/viewjob?jk=36973a338cddbe67
 https://in.indeed.com/viewjob?jk=372f6e5dbfa6a7c5
@@ -758,6 +762,7 @@ https://in.indeed.com/viewjob?jk=511bc627fc5c0552
 https://in.indeed.com/viewjob?jk=51227891b67f41da
 https://in.indeed.com/viewjob?jk=515f5c3bbb828185
 https://in.indeed.com/viewjob?jk=5176288a94409371
+https://in.indeed.com/viewjob?jk=51a156c75b2518be
 https://in.indeed.com/viewjob?jk=52492bb5e76a49d2
 https://in.indeed.com/viewjob?jk=525b03026601aafb
 https://in.indeed.com/viewjob?jk=5280d09f93649344
@@ -2443,6 +2448,7 @@ https://www.naukri.com/job-listings-financial-analyst-kiash-solution-vadodara-2-
 https://www.naukri.com/job-listings-financial-analyst-manpowergroup-services-india-bengaluru-0-to-1-years-151226015190
 https://www.naukri.com/job-listings-financial-analyst-mark-royal-corporation-india-gurugram-1-to-4-years-041226010078
 https://www.naukri.com/job-listings-financial-analyst-mnc-hiring-freshers-welcome-arise-solutions-vadodara-0-to-1-years-081226047970
+https://www.naukri.com/job-listings-financial-analyst-mondelez-mumbai-2-to-6-years-181226000238
 https://www.naukri.com/job-listings-financial-analyst-namaste-india-foods-pvt-ltd-rspl-group-gurugram-1-to-5-years-031226011139
 https://www.naukri.com/job-listings-financial-analyst-nautilus-international-pimpri-chinchwad-2-to-5-years-301126036525
 https://www.naukri.com/job-listings-financial-analyst-non-voice-banking-mortgage-process-ais-business-solution-gurugram-1-to-3-years-231126010830
@@ -3068,6 +3074,7 @@ https://www.naukri.com/job-listings-quality-analyst-email-process-r3-consultant-
 https://www.naukri.com/job-listings-quality-analyst-google-adwords-digital-marketing-tp-hyderabad-3-to-8-years-131126023605
 https://www.naukri.com/job-listings-quality-analyst-imarque-solutions-chennai-1-to-4-years-261126019595
 https://www.naukri.com/job-listings-quality-analyst-independent-recruitment-consultant-freelancer-new-delhi-2-to-5-years-271126013699
+https://www.naukri.com/job-listings-quality-analyst-international-bpo-tech-mahindra-hyderabad-2-to-5-years-181226000436
 https://www.naukri.com/job-listings-quality-analyst-lead-generation-executive-team-leader-career-maker-consultancy-gurugram-1-to-5-years-271126931294
 https://www.naukri.com/job-listings-quality-analyst-lead-generation-executive-team-leader-career-maker-consultancy-noida-1-to-5-years-261126939234
 https://www.naukri.com/job-listings-quality-analyst-lead-generation-executive-team-leader-career-maker-consultancy-pune-1-to-5-years-271126931272
@@ -3314,6 +3321,7 @@ https://www.naukri.com/job-listings-senior-analyst-benefits-support-management-g
 https://www.naukri.com/job-listings-senior-analyst-benefits-support-management-gallagher-pune-3-to-5-years-101226025430
 https://www.naukri.com/job-listings-senior-analyst-berkadia-services-india-pvt-ltd-hyderabad-2-to-4-years-101226026797
 https://www.naukri.com/job-listings-senior-analyst-bid-centre-of-excellence-jones-lang-lasalle-property-consultants-india-pv-t-ltd-gurugram-4-to-6-years-071226923485
+https://www.naukri.com/job-listings-senior-analyst-billing-ey-gurugram-3-to-8-years-230726000550
 https://www.naukri.com/job-listings-senior-analyst-business-analyst-thryve-digital-health-llp-hyderabad-chennai-3-to-6-years-031226926512
 https://www.naukri.com/job-listings-senior-analyst-business-consulting-risk-ami-cns-risk-ernst-young-llp-mumbai-1-to-5-years-011226929250
 https://www.naukri.com/job-listings-senior-analyst-business-consulting-risk-fs-cns-risk-fsrm-ernst-young-llp-bengaluru-2-to-7-years-091226942175

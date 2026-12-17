@@ -15,6 +15,7 @@ https://de.indeed.com/viewjob?jk=10a40f97494644a6
 https://de.indeed.com/viewjob?jk=1142b0c0718a1747
 https://de.indeed.com/viewjob?jk=12bc23bf10849d8b
 https://de.indeed.com/viewjob?jk=134c7c63d53e07ae
+https://de.indeed.com/viewjob?jk=13a600410bc881fa
 https://de.indeed.com/viewjob?jk=14586885a80c0650
 https://de.indeed.com/viewjob?jk=14e4d4ab9d508158
 https://de.indeed.com/viewjob?jk=15c0e792f49a0bd9
@@ -322,6 +323,7 @@ https://de.indeed.com/viewjob?jk=f72eb046c88e667c
 https://de.indeed.com/viewjob?jk=f7b3c99371360542
 https://de.indeed.com/viewjob?jk=f823073abe1f186f
 https://de.indeed.com/viewjob?jk=f8e0901bf0322ad0
+https://de.indeed.com/viewjob?jk=f91bf97b6fbaee95
 https://de.indeed.com/viewjob?jk=f9fbcb32b1974198
 https://de.indeed.com/viewjob?jk=fa2838bc8c407c19
 https://de.indeed.com/viewjob?jk=fa392a5969af59b6
@@ -917,6 +919,7 @@ https://in.indeed.com/viewjob?jk=7555746b697593fc
 https://in.indeed.com/viewjob?jk=75724cd93802d3bd
 https://in.indeed.com/viewjob?jk=759d2953ae0d22e4
 https://in.indeed.com/viewjob?jk=75e7701e430bb993
+https://in.indeed.com/viewjob?jk=76074f81b9b89fe5
 https://in.indeed.com/viewjob?jk=761f6e13a24c9000
 https://in.indeed.com/viewjob?jk=7649179d82b228c1
 https://in.indeed.com/viewjob?jk=76fc85d5e7abce5c
@@ -1608,6 +1611,7 @@ https://nl.indeed.com/viewjob?jk=38e23cac39253867
 https://nl.indeed.com/viewjob?jk=39a47bfafd2ccdb1
 https://nl.indeed.com/viewjob?jk=3a1deebe38cc8ddf
 https://nl.indeed.com/viewjob?jk=3a540c5ea98a6c0b
+https://nl.indeed.com/viewjob?jk=3bf5bf28c30e864e
 https://nl.indeed.com/viewjob?jk=3eece37f5178daa9
 https://nl.indeed.com/viewjob?jk=3fd10f22bcca1e5a
 https://nl.indeed.com/viewjob?jk=4053fbda99053486
@@ -1633,6 +1637,7 @@ https://nl.indeed.com/viewjob?jk=545f6045b6c22c4a
 https://nl.indeed.com/viewjob?jk=55d1e7e89275ccfb
 https://nl.indeed.com/viewjob?jk=55ffafc831a3d530
 https://nl.indeed.com/viewjob?jk=5695dfa4c6082c38
+https://nl.indeed.com/viewjob?jk=5872608b057d8c8c
 https://nl.indeed.com/viewjob?jk=591516c95aa67978
 https://nl.indeed.com/viewjob?jk=598ff50708276715
 https://nl.indeed.com/viewjob?jk=5da550c55c500dea
@@ -2712,6 +2717,7 @@ https://www.naukri.com/job-listings-product-manager-healthcare-provider-happiest
 https://www.naukri.com/job-listings-product-manager-hem-securities-jaipur-2-to-7-years-051226013878
 https://www.naukri.com/job-listings-product-manager-hi-focus-chennai-4-to-8-years-261126027578
 https://www.naukri.com/job-listings-product-manager-hindi-amrutha-business-solution-chennai-5-to-10-years-281126008327
+https://www.naukri.com/job-listings-product-manager-hitkari-bengaluru-12-to-22-years-181226000407
 https://www.naukri.com/job-listings-product-manager-home-loans-bajaj-housing-finance-pune-1-to-5-years-151226013582
 https://www.naukri.com/job-listings-product-manager-hospitality-domain-sciative-solutions-navi-mumbai-vashi-5-to-8-years-161226916230
 https://www.naukri.com/job-listings-product-manager-hr-technology-cornerstone-ondemand-enterprise-indiaprivate-limited-hyderabad-2-to-4-years-031126913622
