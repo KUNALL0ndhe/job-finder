@@ -297,6 +297,7 @@ https://de.indeed.com/viewjob?jk=e7173838e11e58c6
 https://de.indeed.com/viewjob?jk=e731345e38fb3f73
 https://de.indeed.com/viewjob?jk=e77fc241c6e73b8b
 https://de.indeed.com/viewjob?jk=e80d754be35c1030
+https://de.indeed.com/viewjob?jk=e82fd213541b9929
 https://de.indeed.com/viewjob?jk=e9ea04beb1176352
 https://de.indeed.com/viewjob?jk=ea1097155a61ea7a
 https://de.indeed.com/viewjob?jk=ea53bf094d0a1ea1
@@ -1306,6 +1307,7 @@ https://in.indeed.com/viewjob?jk=c31028d70583964f
 https://in.indeed.com/viewjob?jk=c37b4042ccefe353
 https://in.indeed.com/viewjob?jk=c37bac88be13d68b
 https://in.indeed.com/viewjob?jk=c3a2a7ebb84ae23e
+https://in.indeed.com/viewjob?jk=c3c5f51ac9a347bb
 https://in.indeed.com/viewjob?jk=c3e44286678c929c
 https://in.indeed.com/viewjob?jk=c3edb19e3bc11f75
 https://in.indeed.com/viewjob?jk=c46afc68ace0cb3d
@@ -1448,6 +1450,7 @@ https://in.indeed.com/viewjob?jk=e723e7922733052a
 https://in.indeed.com/viewjob?jk=e7360ad6cc3ac6ed
 https://in.indeed.com/viewjob?jk=e7486e3e2e007c80
 https://in.indeed.com/viewjob?jk=e7668ac9b9654847
+https://in.indeed.com/viewjob?jk=e7840a75bca7aaaf
 https://in.indeed.com/viewjob?jk=e7ae15b008d179c5
 https://in.indeed.com/viewjob?jk=e82fe926bdf48ee7
 https://in.indeed.com/viewjob?jk=e89a8ad73dc3085f
@@ -1692,6 +1695,7 @@ https://nl.indeed.com/viewjob?jk=bf6af9360baccffb
 https://nl.indeed.com/viewjob?jk=c1316cd30508b67d
 https://nl.indeed.com/viewjob?jk=c13cd92663d959c1
 https://nl.indeed.com/viewjob?jk=cdda2c08ded4c2e0
+https://nl.indeed.com/viewjob?jk=ceb2576694a1b35b
 https://nl.indeed.com/viewjob?jk=cefcf0a208fec692
 https://nl.indeed.com/viewjob?jk=d20af48340e87ea9
 https://nl.indeed.com/viewjob?jk=d2e0aff20d6a95fe
@@ -1775,6 +1779,7 @@ https://www.naukri.com/job-listings-associate-applied-ai-product-manager-intern-
 https://www.naukri.com/job-listings-associate-business-analyst-aim-multiskills-jobs-gurugram-2-to-5-years-021226019296
 https://www.naukri.com/job-listings-associate-business-analyst-clixlogix-technologies-noida-1-to-3-years-091226034915
 https://www.naukri.com/job-listings-associate-business-analyst-exl-service-gurugram-3-to-6-years-041226030859
+https://www.naukri.com/job-listings-associate-business-analyst-lending-lokta-fintech-bengaluru-0-to-1-years-171226037000
 https://www.naukri.com/job-listings-associate-business-analyst-net-web-developer-optum-global-solutions-india-private-limited-noida-2-to-7-years-161226932415
 https://www.naukri.com/job-listings-associate-business-analyst-policies-procedures-and-governance-head-hunters-mumbai-all-areas-5-to-7-years-111226015889
 https://www.naukri.com/job-listings-associate-director-product-manager-utilization-thryve-digital-health-llp-hyderabad-chennai-15-to-20-years-031226925203
@@ -2021,6 +2026,7 @@ https://www.naukri.com/job-listings-business-analyst-intern-zethic-bengaluru-0-t
 https://www.naukri.com/job-listings-business-analyst-internal-audit-protiviti-india-mumbai-all-areas-1-to-3-years-031226021440
 https://www.naukri.com/job-listings-business-analyst-intertek-mumbai-all-areas-3-to-8-years-251126033801
 https://www.naukri.com/job-listings-business-analyst-intouchcx-hyderabad-2-to-5-years-281026013872
+https://www.naukri.com/job-listings-business-analyst-iqor-noida-2-to-5-years-171226037503
 https://www.naukri.com/job-listings-business-analyst-iqvia-kolkata-1-to-5-years-171126020263
 https://www.naukri.com/job-listings-business-analyst-iris-business-services-mumbai-3-to-8-years-141226504566
 https://www.naukri.com/job-listings-business-analyst-iris-software-noida-pune-gurugram-7-to-8-years-291026003811
@@ -2216,6 +2222,7 @@ https://www.naukri.com/job-listings-business-analyst-techolution-hyderabad-3-to-
 https://www.naukri.com/job-listings-business-analyst-techrays-navi-mumbai-1-to-3-years-251126024364
 https://www.naukri.com/job-listings-business-analyst-teksystems-global-services-hyderabad-bengaluru-7-to-12-years-271126054285
 https://www.naukri.com/job-listings-business-analyst-teleperformance-global-business-private-limited-gurugram-0-to-5-years-281026925193
+https://www.naukri.com/job-listings-business-analyst-telliant-systems-chennai-4-to-8-years-171226037572
 https://www.naukri.com/job-listings-business-analyst-test-lead-systems-e-solutions-chennai-5-to-10-years-091226027140
 https://www.naukri.com/job-listings-business-analyst-test-lead-systems-nec-corporation-chennai-5-to-8-years-061226001309
 https://www.naukri.com/job-listings-business-analyst-thyrocare-navi-mumbai-bengaluru-2-to-4-years-070926003556
@@ -2987,6 +2994,7 @@ https://www.naukri.com/job-listings-senior-business-analyst-bajaj-finance-limite
 https://www.naukri.com/job-listings-senior-business-analyst-bajaj-finance-limited-pune-4-to-7-years-291026928921
 https://www.naukri.com/job-listings-senior-business-analyst-bajaj-finance-limited-pune-4-to-7-years-291026929107
 https://www.naukri.com/job-listings-senior-business-analyst-bajaj-finance-limited-pune-6-to-7-years-291026932680
+https://www.naukri.com/job-listings-senior-business-analyst-bajaj-finance-limited-pune-pune-3-to-5-years-171226932592
 https://www.naukri.com/job-listings-senior-business-analyst-bajaj-finance-limited-pune-pune-4-to-7-years-121126926429
 https://www.naukri.com/job-listings-senior-business-analyst-banking-bfsi-7-years-vietnam-onsite-virtusa-hyderabad-pune-chennai-6-to-11-years-031226032898
 https://www.naukri.com/job-listings-senior-business-analyst-banking-domain-only-government-e-governance-g-r-consultants-delhi-ncr-5-to-10-years-081226021884
@@ -3061,6 +3069,7 @@ https://www.naukri.com/job-listings-senior-business-analyst-team-lead-naukri-ass
 https://www.naukri.com/job-listings-senior-business-analyst-tech-mahindra-pune-7-to-12-years-031226029807
 https://www.naukri.com/job-listings-senior-business-analyst-techno-functional-tech-mahindra-hyderabad-navi-mumbai-12-to-20-years-031226012120
 https://www.naukri.com/job-listings-senior-business-analyst-tekclan-chennai-5-to-8-years-081226021905
+https://www.naukri.com/job-listings-senior-business-analyst-temenos-datasource-kiya-ai-chennai-7-to-10-years-171226037227
 https://www.naukri.com/job-listings-senior-business-analyst-thyrocare-navi-mumbai-3-to-6-years-061126012188
 https://www.naukri.com/job-listings-senior-business-analyst-trading-platforms-epam-systems-bengaluru-7-to-12-years-111226025770
 https://www.naukri.com/job-listings-senior-business-analyst-valuelabs-pune-5-to-10-years-261126010009
@@ -3242,6 +3251,8 @@ https://www.naukri.com/job-listings-technical-business-analyst-banking-hexaware-
 https://www.naukri.com/job-listings-technical-business-analyst-basic-enterprises-gurugram-4-to-8-years-171226011775
 https://www.naukri.com/job-listings-technical-business-analyst-conduent-delhi-ncr-0-to-0-years-271126926240
 https://www.naukri.com/job-listings-technical-business-analyst-dataart-technologies-india-private-limited-bengaluru-3-to-7-years-111226926475
+https://www.naukri.com/job-listings-technical-business-analyst-everforth-quinnox-mumbai-bengaluru-5-to-8-years-171226036499
+https://www.naukri.com/job-listings-technical-business-analyst-hotelhub-technology-pvt-ltd-bengaluru-5-to-9-years-171226037105
 https://www.naukri.com/job-listings-technical-business-analyst-ibytes-bits-bots-chennai-0-to-2-years-201126026963
 https://www.naukri.com/job-listings-technical-business-analyst-immediate-joiners-preferred-mindcube-solutions-technology-consulting-services-bengaluru-4-to-6-years-161226916338
 https://www.naukri.com/job-listings-technical-business-analyst-lancesoft-bangalore-rural-bengaluru-3-to-8-years-071226002715

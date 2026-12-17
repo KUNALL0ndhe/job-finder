@@ -173,6 +173,7 @@ https://ie.indeed.com/viewjob?jk=576fd815251c75c4
 https://ie.indeed.com/viewjob?jk=5a686e7c31b8d3f5
 https://ie.indeed.com/viewjob?jk=5b1f240e7e3c2676
 https://ie.indeed.com/viewjob?jk=5b9a76fb168fce35
+https://ie.indeed.com/viewjob?jk=5d4fa1d0173a4e2d
 https://ie.indeed.com/viewjob?jk=5e2d5f25fc744ca0
 https://ie.indeed.com/viewjob?jk=5f2bb9658f250090
 https://ie.indeed.com/viewjob?jk=6078b0471892d06a
@@ -283,6 +284,7 @@ https://in.indeed.com/viewjob?jk=0153daebfedec3b5
 https://in.indeed.com/viewjob?jk=017eef6b7a0707ee
 https://in.indeed.com/viewjob?jk=018adb5f8c72de01
 https://in.indeed.com/viewjob?jk=018d099d5f5f4e36
+https://in.indeed.com/viewjob?jk=01b756da4bbb1567
 https://in.indeed.com/viewjob?jk=01d2c10146616df8
 https://in.indeed.com/viewjob?jk=01e1e752372bb2f0
 https://in.indeed.com/viewjob?jk=022bcbed911be593
@@ -479,6 +481,7 @@ https://in.indeed.com/viewjob?jk=23dc697617b26a26
 https://in.indeed.com/viewjob?jk=244b318f4936ca43
 https://in.indeed.com/viewjob?jk=2457ee636c464284
 https://in.indeed.com/viewjob?jk=246fc73d4d22d505
+https://in.indeed.com/viewjob?jk=249b7b4228b8fead
 https://in.indeed.com/viewjob?jk=249fe1e130bc25ad
 https://in.indeed.com/viewjob?jk=24c407a77811badd
 https://in.indeed.com/viewjob?jk=252af95532ae88c2
@@ -565,6 +568,7 @@ https://in.indeed.com/viewjob?jk=314333082188fd37
 https://in.indeed.com/viewjob?jk=3169167c704eb88b
 https://in.indeed.com/viewjob?jk=31733547ff3fe555
 https://in.indeed.com/viewjob?jk=319203256f3312fe
+https://in.indeed.com/viewjob?jk=31b9bd3ca1fc897e
 https://in.indeed.com/viewjob?jk=3229f60ce251e8b3
 https://in.indeed.com/viewjob?jk=323e4722288fa6e8
 https://in.indeed.com/viewjob?jk=32c7711287fe0b11
@@ -826,6 +830,7 @@ https://in.indeed.com/viewjob?jk=615c5eac8ebb8431
 https://in.indeed.com/viewjob?jk=61967c513ced1865
 https://in.indeed.com/viewjob?jk=62aeea9673f4fb5c
 https://in.indeed.com/viewjob?jk=62b87b7769cacefa
+https://in.indeed.com/viewjob?jk=62db285ba40e5566
 https://in.indeed.com/viewjob?jk=63060fa92a33d66e
 https://in.indeed.com/viewjob?jk=6395942492e375e1
 https://in.indeed.com/viewjob?jk=63d1eccedcd3be84
@@ -948,6 +953,7 @@ https://in.indeed.com/viewjob?jk=787a54e233cdb787
 https://in.indeed.com/viewjob?jk=78e5857b46c6addb
 https://in.indeed.com/viewjob?jk=7910bfa94dd73e48
 https://in.indeed.com/viewjob?jk=7954b0dbe0704212
+https://in.indeed.com/viewjob?jk=79ab5773569f5ef5
 https://in.indeed.com/viewjob?jk=79acd22b62caf1c5
 https://in.indeed.com/viewjob?jk=79bb981e6b439861
 https://in.indeed.com/viewjob?jk=79bc57499edf3445
@@ -972,6 +978,7 @@ https://in.indeed.com/viewjob?jk=7fb4171e872b839b
 https://in.indeed.com/viewjob?jk=7fe7990ccbb04bc1
 https://in.indeed.com/viewjob?jk=7feed3605c28b75a
 https://in.indeed.com/viewjob?jk=802ca6563c0ff32d
+https://in.indeed.com/viewjob?jk=803c0f3c9e8a3ae6
 https://in.indeed.com/viewjob?jk=8060fb141af19887
 https://in.indeed.com/viewjob?jk=80dfbf40eca1f41c
 https://in.indeed.com/viewjob?jk=8136125cd75ddcff
@@ -2018,6 +2025,7 @@ https://www.naukri.com/job-listings-business-analyst-infinityquest-it-services-b
 https://www.naukri.com/job-listings-business-analyst-intelli-search-services-bengaluru-delhi-ncr-3-to-6-years-011226031596
 https://www.naukri.com/job-listings-business-analyst-intertek-mumbai-all-areas-3-to-8-years-251126033801
 https://www.naukri.com/job-listings-business-analyst-investment-banking-q3-infosys-limited-bengaluru-5-to-10-years-301026913750
+https://www.naukri.com/job-listings-business-analyst-iqor-noida-2-to-5-years-171226037503
 https://www.naukri.com/job-listings-business-analyst-iris-software-noida-pune-gurugram-7-to-8-years-291026003811
 https://www.naukri.com/job-listings-business-analyst-jcbl-group-mohali-2-to-5-years-121226010755
 https://www.naukri.com/job-listings-business-analyst-k-raheja-corp-mumbai-5-to-10-years-251126032343
@@ -2702,6 +2710,7 @@ https://www.naukri.com/job-listings-india-analyst-process-aim-multiskills-jobs-b
 https://www.naukri.com/job-listings-india-gp-packaging-senior-analyst-manager-sr-manager-gurugram-pepsico-gurugram-7-to-12-years-121126024601
 https://www.naukri.com/job-listings-indirect-tax-senior-analyst-nielseniq-india-pune-4-to-9-years-080826000194
 https://www.naukri.com/job-listings-information-security-analyst-tquanta-technologies-bengaluru-6-to-11-years-041226012180
+https://www.naukri.com/job-listings-infosys-financial-planning-analyst-rtr-cost-accounting-pioneer-placement-services-pune-5-to-9-years-131026016807
 https://www.naukri.com/job-listings-infosys-management-accounting-reporting-analyst-pioneer-placement-services-bengaluru-2-to-7-years-041226030574
 https://www.naukri.com/job-listings-infrastructure-valuations-analyst-crisil-limited-gurugram-3-to-6-years-251126022825
 https://www.naukri.com/job-listings-inside-sales-sr-analyst-accenture-solutions-pvt-ltd-hyderabad-5-to-8-years-251126920942
