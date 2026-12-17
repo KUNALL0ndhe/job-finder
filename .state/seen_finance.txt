@@ -43,6 +43,7 @@ https://de.indeed.com/viewjob?jk=56d7ad02731bf164
 https://de.indeed.com/viewjob?jk=5735a2735138259e
 https://de.indeed.com/viewjob?jk=5a8b8ef0ac956db4
 https://de.indeed.com/viewjob?jk=5bda47a2ca40e216
+https://de.indeed.com/viewjob?jk=5f4dee17710c2bfa
 https://de.indeed.com/viewjob?jk=600d8d5691413e05
 https://de.indeed.com/viewjob?jk=631b6d854c490d93
 https://de.indeed.com/viewjob?jk=662f61e1713b7cb5
@@ -2004,6 +2005,7 @@ https://www.naukri.com/job-listings-business-analyst-transorg-mumbai-all-areas-3
 https://www.naukri.com/job-listings-business-analyst-truetech-solutions-bengaluru-6-to-9-years-101226014584
 https://www.naukri.com/job-listings-business-analyst-veka-hyderabad-4-to-6-years-040925001260
 https://www.naukri.com/job-listings-business-analyst-with-banking-financial-services-capital-market-domain-tecnics-integration-technologies-hyderabad-10-to-20-years-251126022234
+https://www.naukri.com/job-listings-business-analyst-with-proxy-meeting-custody-and-settlements-luxoft-pune-bengaluru-8-to-13-years-171226009891
 https://www.naukri.com/job-listings-business-analyst-with-stock-markets-securities-experience-tecnics-integration-technologies-hyderabad-8-to-13-years-261126015778
 https://www.naukri.com/job-listings-business-development-analyst-signature-global-gurugram-4-to-7-years-270526022522
 https://www.naukri.com/job-listings-business-development-financial-analyst-blue-lion-fintech-gurugram-0-to-6-years-251126036461
@@ -3331,6 +3333,7 @@ https://www.naukri.com/job-listings-senior-business-analyst-finance-costing-atla
 https://www.naukri.com/job-listings-senior-business-analyst-investment-banking-epam-systems-pune-5-to-8-years-061126026029
 https://www.naukri.com/job-listings-senior-business-analyst-kiya-ai-mumbai-suburban-navi-mumbai-mumbai-all-areas-7-to-9-years-111226013928
 https://www.naukri.com/job-listings-senior-business-analyst-mnc-pune-sgm-placements-thane-pune-mumbai-all-areas-6-to-11-years-151226016820
+https://www.naukri.com/job-listings-senior-business-analyst-paramatrix-technologies-pune-ahmedabad-6-to-11-years-171226010488
 https://www.naukri.com/job-listings-senior-business-analyst-persistent-pune-6-to-11-years-151226020239
 https://www.naukri.com/job-listings-senior-business-analyst-regulatory-reporting-epam-systems-chennai-bengaluru-5-to-8-years-061126026161
 https://www.naukri.com/job-listings-senior-business-analyst-regulatory-reporting-epam-systems-hyderabad-bengaluru-5-to-8-years-061126025972
