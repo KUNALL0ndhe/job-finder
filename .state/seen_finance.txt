@@ -842,6 +842,7 @@ https://in.indeed.com/viewjob?jk=669b9d0eaa285b4c
 https://in.indeed.com/viewjob?jk=6721cfce363025dc
 https://in.indeed.com/viewjob?jk=674ccfe71f567bc0
 https://in.indeed.com/viewjob?jk=67751221d2b08163
+https://in.indeed.com/viewjob?jk=678a807b14fcc950
 https://in.indeed.com/viewjob?jk=67a426ad06a12a44
 https://in.indeed.com/viewjob?jk=6861ebe714d74142
 https://in.indeed.com/viewjob?jk=6946f0bce3453d61
@@ -1135,6 +1136,7 @@ https://in.indeed.com/viewjob?jk=a137e19cdf00238a
 https://in.indeed.com/viewjob?jk=a19ecc7ce1f899df
 https://in.indeed.com/viewjob?jk=a2296a3d0fc891e3
 https://in.indeed.com/viewjob?jk=a24a1ea5fcd1529d
+https://in.indeed.com/viewjob?jk=a27ce71e6da12f08
 https://in.indeed.com/viewjob?jk=a289a83914b1d72b
 https://in.indeed.com/viewjob?jk=a2c33928b0f9334c
 https://in.indeed.com/viewjob?jk=a2de42e9e4875c2f
@@ -1407,6 +1409,7 @@ https://in.indeed.com/viewjob?jk=d3c9d3ce1323a77c
 https://in.indeed.com/viewjob?jk=d3cfe796660a8943
 https://in.indeed.com/viewjob?jk=d4500a3c72b5bf0f
 https://in.indeed.com/viewjob?jk=d51f8574c692c247
+https://in.indeed.com/viewjob?jk=d543f92e6971af4d
 https://in.indeed.com/viewjob?jk=d595b7ce79c408b3
 https://in.indeed.com/viewjob?jk=d6359a0ce6f6cb17
 https://in.indeed.com/viewjob?jk=d65a63154b215359
@@ -2509,6 +2512,7 @@ https://www.naukri.com/job-listings-fund-analyst-accountant-aif-leading-nbfc-hin
 https://www.naukri.com/job-listings-fund-manager-aif-fatakpay-digital-mumbai-10-to-12-years-271126013515
 https://www.naukri.com/job-listings-fund-manager-aif-pms-ngn-sons-mumbai-all-areas-10-to-15-years-301126035694
 https://www.naukri.com/job-listings-fund-manager-intellectual-capital-hr-consulting-delhi-ncr-1-to-3-years-291126004329
+https://www.naukri.com/job-listings-fund-manager-intellectual-capital-hr-consulting-surat-10-to-14-years-011226019702
 https://www.naukri.com/job-listings-fund-operations-analyst-vipany-global-hyderabad-4-to-7-years-151226019694
 https://www.naukri.com/job-listings-fund-raising-manager-hindco-recruitment-consultants-bengaluru-5-to-10-years-271126955621
 https://www.naukri.com/job-listings-fund-raising-manager-hindco-recruitment-consultants-gurugram-5-to-10-years-271126947062
