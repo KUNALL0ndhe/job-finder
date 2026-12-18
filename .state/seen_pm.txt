@@ -428,6 +428,7 @@ https://in.indeed.com/viewjob?jk=01cdc0b44536f262
 https://in.indeed.com/viewjob?jk=01db0b1f8adf5e68
 https://in.indeed.com/viewjob?jk=02a21fa6111b5ac7
 https://in.indeed.com/viewjob?jk=02f8ca55f78675ba
+https://in.indeed.com/viewjob?jk=0301dd570e576456
 https://in.indeed.com/viewjob?jk=0392e8d9a0edfd69
 https://in.indeed.com/viewjob?jk=03c9e8917af7de9a
 https://in.indeed.com/viewjob?jk=03eccdf1938df34d
@@ -510,6 +511,7 @@ https://in.indeed.com/viewjob?jk=12b0da04a244a723
 https://in.indeed.com/viewjob?jk=130a8c36135b5955
 https://in.indeed.com/viewjob?jk=132af432fa96c531
 https://in.indeed.com/viewjob?jk=134a6301c4935dce
+https://in.indeed.com/viewjob?jk=136c6acb3916b28a
 https://in.indeed.com/viewjob?jk=137099b68ae346dc
 https://in.indeed.com/viewjob?jk=13888f50f3da92a4
 https://in.indeed.com/viewjob?jk=13c4edc642e05a9e
@@ -937,6 +939,7 @@ https://in.indeed.com/viewjob?jk=77d73eeaa6322ce0
 https://in.indeed.com/viewjob?jk=77e48f32a71bcf8b
 https://in.indeed.com/viewjob?jk=783c29294fec2c5f
 https://in.indeed.com/viewjob?jk=7842f42bc93d6a0f
+https://in.indeed.com/viewjob?jk=785d5ce13146a59c
 https://in.indeed.com/viewjob?jk=78706a7b712b17e9
 https://in.indeed.com/viewjob?jk=78c3e206cc0f0dd4
 https://in.indeed.com/viewjob?jk=78c5cef3b6f75814
@@ -1654,6 +1657,7 @@ https://nl.indeed.com/viewjob?jk=5e2b53a14552006a
 https://nl.indeed.com/viewjob?jk=62694e0525d50316
 https://nl.indeed.com/viewjob?jk=6344776509c25ce7
 https://nl.indeed.com/viewjob?jk=64504bcfef71e4c6
+https://nl.indeed.com/viewjob?jk=65880be77ba43db8
 https://nl.indeed.com/viewjob?jk=6621ead11eb6c51d
 https://nl.indeed.com/viewjob?jk=6652432174f3fd6c
 https://nl.indeed.com/viewjob?jk=6675d76d80a51d17
@@ -1791,6 +1795,7 @@ https://www.naukri.com/job-listings-ai-product-manager-technical-business-analys
 https://www.naukri.com/job-listings-ai-product-owner-vjal-institute-noida-7-to-11-years-101226029228
 https://www.naukri.com/job-listings-ai-technical-product-owner-lead-analyst-careernet-hyderabad-8-to-11-years-161226024106
 https://www.naukri.com/job-listings-api-business-analyst-travel-ba-infinityquest-it-services-hyderabad-6-to-11-years-161126022138
+https://www.naukri.com/job-listings-aps-coe-business-analyst-ai-analytics-jsw-steel-navi-mumbai-3-to-5-years-181226010039
 https://www.naukri.com/job-listings-assistant-air-product-manager-brightsun-travel-gurugram-3-to-8-years-281126013896
 https://www.naukri.com/job-listings-assistant-business-analyst-prem-green-jaipur-2-to-5-years-031226037511
 https://www.naukri.com/job-listings-assistant-manager-product-management-ksb-pune-6-to-8-years-021126009425
