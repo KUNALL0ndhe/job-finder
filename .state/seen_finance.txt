@@ -338,6 +338,7 @@ https://in.indeed.com/viewjob?jk=08c43c5f95040fb3
 https://in.indeed.com/viewjob?jk=09168f62eeb2642a
 https://in.indeed.com/viewjob?jk=0917b55cb53a2050
 https://in.indeed.com/viewjob?jk=09da0bcfed223567
+https://in.indeed.com/viewjob?jk=09e2199c2f26dc44
 https://in.indeed.com/viewjob?jk=0a18c5757fa74640
 https://in.indeed.com/viewjob?jk=0a871ff6c1fd6838
 https://in.indeed.com/viewjob?jk=0ae8cbf3b831b26d
@@ -972,6 +973,7 @@ https://in.indeed.com/viewjob?jk=75d23558b2f0db86
 https://in.indeed.com/viewjob?jk=75ea78ea387ae4ba
 https://in.indeed.com/viewjob?jk=7606eef25d3cb16b
 https://in.indeed.com/viewjob?jk=768a7fc33d90db0c
+https://in.indeed.com/viewjob?jk=76921f6b4d38f148
 https://in.indeed.com/viewjob?jk=769a4953e379c8dd
 https://in.indeed.com/viewjob?jk=769d6a6f1ccf34a8
 https://in.indeed.com/viewjob?jk=769ed77b6856b273
@@ -1004,6 +1006,7 @@ https://in.indeed.com/viewjob?jk=7d2a9a3fc75c0591
 https://in.indeed.com/viewjob?jk=7daddc9bb943d46e
 https://in.indeed.com/viewjob?jk=7dfd107119f48c53
 https://in.indeed.com/viewjob?jk=7e49ef3a4a2bd5cc
+https://in.indeed.com/viewjob?jk=7e5fff485e480884
 https://in.indeed.com/viewjob?jk=7ebaa26d8105bb6f
 https://in.indeed.com/viewjob?jk=7f2534a36fbe1d83
 https://in.indeed.com/viewjob?jk=7f7b04f76927108e
@@ -1145,8 +1148,10 @@ https://in.indeed.com/viewjob?jk=96c16f62f9e22cc3
 https://in.indeed.com/viewjob?jk=96ceba8b81d16558
 https://in.indeed.com/viewjob?jk=96de1aca51b9238b
 https://in.indeed.com/viewjob?jk=9747d5def104ae7e
+https://in.indeed.com/viewjob?jk=975d5e7d5b7a90c0
 https://in.indeed.com/viewjob?jk=975de0f159dbee7c
 https://in.indeed.com/viewjob?jk=975de4c43b502131
+https://in.indeed.com/viewjob?jk=97c8052323c7223c
 https://in.indeed.com/viewjob?jk=97d2b542204e0557
 https://in.indeed.com/viewjob?jk=982e781843573424
 https://in.indeed.com/viewjob?jk=983e31ff9d155a3b
@@ -1289,6 +1294,7 @@ https://in.indeed.com/viewjob?jk=b10739aa478cfa65
 https://in.indeed.com/viewjob?jk=b116c55b9da89560
 https://in.indeed.com/viewjob?jk=b15b0e18582cf534
 https://in.indeed.com/viewjob?jk=b1ce6b6b77ab35db
+https://in.indeed.com/viewjob?jk=b2036c5a61f88d82
 https://in.indeed.com/viewjob?jk=b2313c77b2c8ce21
 https://in.indeed.com/viewjob?jk=b2764e05de984ed3
 https://in.indeed.com/viewjob?jk=b2b96a1401388cb9
@@ -1307,6 +1313,7 @@ https://in.indeed.com/viewjob?jk=b4de106b07ec9f1c
 https://in.indeed.com/viewjob?jk=b4f101411c4cf465
 https://in.indeed.com/viewjob?jk=b4ff1df6a2afbe3c
 https://in.indeed.com/viewjob?jk=b501a8e0f8e98047
+https://in.indeed.com/viewjob?jk=b51b07d518229f89
 https://in.indeed.com/viewjob?jk=b576c08c5962830a
 https://in.indeed.com/viewjob?jk=b57bfc447086cde1
 https://in.indeed.com/viewjob?jk=b5b24b4077e7ff99
@@ -1338,6 +1345,7 @@ https://in.indeed.com/viewjob?jk=b946b11d2b5c191e
 https://in.indeed.com/viewjob?jk=b950015733b4f4e7
 https://in.indeed.com/viewjob?jk=b965d7b73171f674
 https://in.indeed.com/viewjob?jk=b996b3dd6ceac7de
+https://in.indeed.com/viewjob?jk=b99817b28bc49115
 https://in.indeed.com/viewjob?jk=b9a54a3955e2518f
 https://in.indeed.com/viewjob?jk=b9bf9beb03167278
 https://in.indeed.com/viewjob?jk=b9fb19ccf89610ec
@@ -1391,6 +1399,7 @@ https://in.indeed.com/viewjob?jk=c1dfebcffaa8d1a9
 https://in.indeed.com/viewjob?jk=c1ed7eb531c8e9d7
 https://in.indeed.com/viewjob?jk=c1fa6cc71438b41a
 https://in.indeed.com/viewjob?jk=c20af630076d809f
+https://in.indeed.com/viewjob?jk=c275aa68e9945171
 https://in.indeed.com/viewjob?jk=c2b1615c2fac83c0
 https://in.indeed.com/viewjob?jk=c2c1e7db0717ba95
 https://in.indeed.com/viewjob?jk=c2dc377496518b9d
@@ -1466,6 +1475,7 @@ https://in.indeed.com/viewjob?jk=cfa416331d463802
 https://in.indeed.com/viewjob?jk=cfaa7f4bc6ae74fd
 https://in.indeed.com/viewjob?jk=cfaf14e39ff9139a
 https://in.indeed.com/viewjob?jk=cfcad14da4d8b1fc
+https://in.indeed.com/viewjob?jk=d06694555d4d5605
 https://in.indeed.com/viewjob?jk=d0953de4ec743b3a
 https://in.indeed.com/viewjob?jk=d0b7d45e9b83b994
 https://in.indeed.com/viewjob?jk=d0b9227d5e7dbf7f
@@ -1488,6 +1498,7 @@ https://in.indeed.com/viewjob?jk=d543f92e6971af4d
 https://in.indeed.com/viewjob?jk=d56a5ee79c80d141
 https://in.indeed.com/viewjob?jk=d56c2c6e486f27f6
 https://in.indeed.com/viewjob?jk=d595b7ce79c408b3
+https://in.indeed.com/viewjob?jk=d5b8d681dc2b3eae
 https://in.indeed.com/viewjob?jk=d6359a0ce6f6cb17
 https://in.indeed.com/viewjob?jk=d65a63154b215359
 https://in.indeed.com/viewjob?jk=d683c32263758395
@@ -1578,6 +1589,7 @@ https://in.indeed.com/viewjob?jk=e5ebb3433737681f
 https://in.indeed.com/viewjob?jk=e60ca3dd1aff42ed
 https://in.indeed.com/viewjob?jk=e6485e363c3c7d1f
 https://in.indeed.com/viewjob?jk=e74a7d46ec3e5896
+https://in.indeed.com/viewjob?jk=e74c56b1c17d982e
 https://in.indeed.com/viewjob?jk=e78bc61f317599ec
 https://in.indeed.com/viewjob?jk=e80197dc12ea3c89
 https://in.indeed.com/viewjob?jk=e8401dd9b82f405b
@@ -1631,6 +1643,7 @@ https://in.indeed.com/viewjob?jk=f1d869795c7db9ad
 https://in.indeed.com/viewjob?jk=f25abd7d22d21951
 https://in.indeed.com/viewjob?jk=f25b23a0e1690cad
 https://in.indeed.com/viewjob?jk=f25d8e5e772b312c
+https://in.indeed.com/viewjob?jk=f2d73790782ee27c
 https://in.indeed.com/viewjob?jk=f2f2fd8fb4e66782
 https://in.indeed.com/viewjob?jk=f3384788796db790
 https://in.indeed.com/viewjob?jk=f33dfa477995a2d0
@@ -1750,6 +1763,7 @@ https://nl.indeed.com/viewjob?jk=7805cffc5ccf1834
 https://nl.indeed.com/viewjob?jk=798d14937f9ec8b4
 https://nl.indeed.com/viewjob?jk=7e5ea4daca62948f
 https://nl.indeed.com/viewjob?jk=7f6a800646751efb
+https://nl.indeed.com/viewjob?jk=837eaa5865ba4a97
 https://nl.indeed.com/viewjob?jk=8791ac9fbf85911b
 https://nl.indeed.com/viewjob?jk=87daedbaf28eec1f
 https://nl.indeed.com/viewjob?jk=8fe5791beb229b19
@@ -1764,6 +1778,7 @@ https://nl.indeed.com/viewjob?jk=9e3f8926a5725756
 https://nl.indeed.com/viewjob?jk=9ef49ac8d525a3a0
 https://nl.indeed.com/viewjob?jk=9f755b0a43d249ee
 https://nl.indeed.com/viewjob?jk=a580108b491b9096
+https://nl.indeed.com/viewjob?jk=a913cd7a71280c97
 https://nl.indeed.com/viewjob?jk=aa2116ba46d632b6
 https://nl.indeed.com/viewjob?jk=aaef19358b59f161
 https://nl.indeed.com/viewjob?jk=abc0112aa489147d
@@ -1869,6 +1884,7 @@ https://www.naukri.com/job-listings-analyst-cushman-wakefield-india-pvt-ltd-hyde
 https://www.naukri.com/job-listings-analyst-deals-desk-metals-minerals-trafigura-mumbai-0-to-5-years-011226015895
 https://www.naukri.com/job-listings-analyst-deals-desk-metals-minerals-trafigura-mumbai-0-to-5-years-141226023683
 https://www.naukri.com/job-listings-analyst-deals-desk-trafigura-mumbai-0-to-5-years-011226015892
+https://www.naukri.com/job-listings-analyst-debt-asset-management-careernet-bengaluru-6-to-9-years-181226028972
 https://www.naukri.com/job-listings-analyst-deepa-pharma-navi-mumbai-2-to-3-years-101226504813
 https://www.naukri.com/job-listings-analyst-eclerx-navi-mumbai-0-to-2-years-181226018631
 https://www.naukri.com/job-listings-analyst-eclerx-pimpri-chinchwad-pune-0-to-2-years-181226020613
@@ -2316,6 +2332,7 @@ https://www.naukri.com/job-listings-data-analyst-livetech-india-mumbai-0-to-1-ye
 https://www.naukri.com/job-listings-data-analyst-matchlog-systems-mumbai-1-to-4-years-181226019338
 https://www.naukri.com/job-listings-data-analyst-operations-research-specialist-global-banking-data-straive-chennai-1-to-3-years-171226016225
 https://www.naukri.com/job-listings-data-analyst-s-p-capital-iq-india-pvt-ltd-bengaluru-1-to-3-years-111226916698
+https://www.naukri.com/job-listings-data-analyst-sg-analytics-chennai-1-to-2-years-181226028863
 https://www.naukri.com/job-listings-data-analyst-systematix-shares-stocks-mumbai-0-to-1-years-071226018973
 https://www.naukri.com/job-listings-data-analyst-trainee-naps-sbfc-finance-mumbai-all-areas-0-to-0-years-071226019795
 https://www.naukri.com/job-listings-data-analytics-analyst-i-teleperformance-global-business-private-limited-gurugram-1-to-2-years-091226946330
@@ -2753,6 +2770,7 @@ https://www.naukri.com/job-listings-hiring-for-business-analyst-finance-healthca
 https://www.naukri.com/job-listings-hiring-for-digital-content-management-sr-analyst-bangalore-sigma-allied-services-bengaluru-5-to-10-years-161226037585
 https://www.naukri.com/job-listings-hiring-for-financial-analyst-cognizant-hyderabad-7-to-11-years-251126025160
 https://www.naukri.com/job-listings-hiring-for-financial-reporting-consolidation-for-am-analyst-spes-staffing-solutions-noida-7-to-12-years-151226035520
+https://www.naukri.com/job-listings-hiring-for-fund-accounting-9-months-contract-remote-deloitte-shared-services-india-pune-2-to-5-years-181226028980
 https://www.naukri.com/job-listings-hiring-for-investigation-sr-analyst-hexaware-technologies-mumbai-suburban-navi-mumbai-mumbai-all-areas-2-to-5-years-250226021578
 https://www.naukri.com/job-listings-hiring-for-kyb-analyst-salary-upto-6lpa-rivera-manpower-services-bengaluru-1-to-5-years-171226013678
 https://www.naukri.com/job-listings-hiring-for-media-research-analyst-cognizant-chennai-2-to-6-years-021226055462
@@ -2858,6 +2876,7 @@ https://www.naukri.com/job-listings-kyc-analyst-international-kyc-tp-chennai-1-t
 https://www.naukri.com/job-listings-kyc-analyst-periodic-review-kiya-ai-mumbai-suburban-thane-navi-mumbai-4-to-5-years-291026030158
 https://www.naukri.com/job-listings-kyc-analyst-sightspectrum-hyderabad-bengaluru-1-to-4-years-081226013340
 https://www.naukri.com/job-listings-l2-monitoring-analyst-curl-tech-bengaluru-3-to-6-years-261126034004
+https://www.naukri.com/job-listings-l3-veeva-vault-analyst-bharat-veeva-vault-promomat-insights-clifyx-technology-mumbai-5-to-9-years-181226505629
 https://www.naukri.com/job-listings-lead-analyst-ar-fmc-technologies-india-pvt-ltd-noida-3-to-7-years-261026925226
 https://www.naukri.com/job-listings-lead-analyst-crisil-limited-pune-gurugram-3-to-8-years-081226006812
 https://www.naukri.com/job-listings-lead-analyst-gl-f-a-operations-fmc-technologies-india-pvt-ltd-noida-4-to-6-years-111226926852
@@ -3509,6 +3528,7 @@ https://www.naukri.com/job-listings-senior-analyst-project-manager-interior-fito
 https://www.naukri.com/job-listings-senior-analyst-r1-rcm-global-private-limited-hyderabad-2-to-5-years-091226946681
 https://www.naukri.com/job-listings-senior-analyst-r1-rcm-global-private-limited-noida-gurugram-2-to-5-years-171226934510
 https://www.naukri.com/job-listings-senior-analyst-r1-rcm-new-delhi-faridabad-gurugram-1-to-6-years-041226028849
+https://www.naukri.com/job-listings-senior-analyst-r1-rcm-new-delhi-gurugram-delhi-ncr-2-to-3-years-181226030280
 https://www.naukri.com/job-listings-senior-analyst-r2r-record-to-report-us-shift-noida-aspiring-mantra-noida-greater-noida-2-to-5-years-091226009785
 https://www.naukri.com/job-listings-senior-analyst-rcm-anka-healthcare-noida-1-to-5-years-251126034555
 https://www.naukri.com/job-listings-senior-analyst-rcm-physician-billing-anka-healthcare-noida-0-to-5-years-071226017754
