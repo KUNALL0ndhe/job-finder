@@ -212,6 +212,7 @@ https://de.indeed.com/viewjob?jk=aa66e3e43e70814d
 https://de.indeed.com/viewjob?jk=ab59049591db64bc
 https://de.indeed.com/viewjob?jk=abf09e0b30cbd420
 https://de.indeed.com/viewjob?jk=accd202dff3b7412
+https://de.indeed.com/viewjob?jk=acf46ac4feefcd44
 https://de.indeed.com/viewjob?jk=ae21a11834758dd2
 https://de.indeed.com/viewjob?jk=ae229137c397d578
 https://de.indeed.com/viewjob?jk=b00b1699e59e8a77
@@ -348,6 +349,7 @@ https://de.indeed.com/viewjob?jk=fecddb59e8fec288
 https://de.indeed.com/viewjob?jk=fef21c44b5d8616c
 https://de.indeed.com/viewjob?jk=fff1b52e6fe813ec
 https://ie.indeed.com/viewjob?jk=097e5abe19aef436
+https://ie.indeed.com/viewjob?jk=0a99558077078e2e
 https://ie.indeed.com/viewjob?jk=10bc1c400df6660a
 https://ie.indeed.com/viewjob?jk=12c564e8a9f89d6f
 https://ie.indeed.com/viewjob?jk=12dcf2512ae93ea4
@@ -366,6 +368,7 @@ https://ie.indeed.com/viewjob?jk=427352e58202982a
 https://ie.indeed.com/viewjob?jk=4416983a53a62fde
 https://ie.indeed.com/viewjob?jk=4e2892bd39fa18ff
 https://ie.indeed.com/viewjob?jk=5343eeef2dcb47af
+https://ie.indeed.com/viewjob?jk=53de47decf3ac107
 https://ie.indeed.com/viewjob?jk=558705bf580454f9
 https://ie.indeed.com/viewjob?jk=573d6df6c957bb08
 https://ie.indeed.com/viewjob?jk=576fd815251c75c4
@@ -402,6 +405,7 @@ https://ie.indeed.com/viewjob?jk=b89cd1010c6ee487
 https://ie.indeed.com/viewjob?jk=bca3b82dddba8cf3
 https://ie.indeed.com/viewjob?jk=bd9294cb3e7f1af6
 https://ie.indeed.com/viewjob?jk=c95930523c2244a3
+https://ie.indeed.com/viewjob?jk=cbf8146731fa62c5
 https://ie.indeed.com/viewjob?jk=cd5407ec8d151328
 https://ie.indeed.com/viewjob?jk=d03d02830d0ff55e
 https://ie.indeed.com/viewjob?jk=d457cfaae081b100
@@ -449,6 +453,7 @@ https://in.indeed.com/viewjob?jk=04c9254d22a09afb
 https://in.indeed.com/viewjob?jk=04e4e9460a61b0a2
 https://in.indeed.com/viewjob?jk=0583e804fa4b9a63
 https://in.indeed.com/viewjob?jk=058a10069f80692a
+https://in.indeed.com/viewjob?jk=05a9b1790552489e
 https://in.indeed.com/viewjob?jk=06108089734d7d0d
 https://in.indeed.com/viewjob?jk=063c339b1ea6e1c5
 https://in.indeed.com/viewjob?jk=06bc3ae96a9e9fed
@@ -1515,6 +1520,7 @@ https://in.indeed.com/viewjob?jk=e91e8ece9e6c6fc2
 https://in.indeed.com/viewjob?jk=e9272f80a96456ff
 https://in.indeed.com/viewjob?jk=e9706905cb547f0c
 https://in.indeed.com/viewjob?jk=e97e1b9c156aa08b
+https://in.indeed.com/viewjob?jk=e9a6b7ed1d94094a
 https://in.indeed.com/viewjob?jk=e9a9d1867a3c050e
 https://in.indeed.com/viewjob?jk=e9b67e7db38f4d21
 https://in.indeed.com/viewjob?jk=e9d516d467831806
@@ -1714,6 +1720,7 @@ https://nl.indeed.com/viewjob?jk=7ead8580dc548396
 https://nl.indeed.com/viewjob?jk=8071f9a32f12436b
 https://nl.indeed.com/viewjob?jk=84d49116bdf0d650
 https://nl.indeed.com/viewjob?jk=864f6118fb0ef761
+https://nl.indeed.com/viewjob?jk=87122c4081033b90
 https://nl.indeed.com/viewjob?jk=892388385f6532e0
 https://nl.indeed.com/viewjob?jk=8bedb08667d23f04
 https://nl.indeed.com/viewjob?jk=8d51d0ef4d9d5b6e
@@ -2484,6 +2491,7 @@ https://www.naukri.com/job-listings-hr-business-analyst-synmac-consultants-pvt-l
 https://www.naukri.com/job-listings-imft-product-analyst-transfer-pricing-johnson-johnson-hyderabad-bengaluru-5-to-10-years-031226031226
 https://www.naukri.com/job-listings-imft-technical-product-manager-johnson-johnson-hyderabad-bengaluru-10-to-20-years-031226030365
 https://www.naukri.com/job-listings-immediate-fte-hiring-product-manager-hyderabad-orcapod-consulting-services-hyderabad-12-to-18-years-141226009939
+https://www.naukri.com/job-listings-immediate-hiring-for-freelancing-supply-chain-business-analyst-sap-sunrise-biztech-systems-bengaluru-10-to-20-years-181226030559
 https://www.naukri.com/job-listings-immediate-opportunity-for-business-analyst-accion-labs-mumbai-pune-bengaluru-5-to-10-years-261126019893
 https://www.naukri.com/job-listings-india-business-analyst-inchcape-shipping-services-india-pvt-ltd-chennai-8-to-13-years-011226502267
 https://www.naukri.com/job-listings-insurance-business-analyst-functional-consultant-cognizant-hyderabad-pune-bengaluru-6-to-10-years-081226048414
@@ -3418,6 +3426,7 @@ https://www.naukri.com/job-listings-technical-product-manager-saas-0-to-1-sam-ma
 https://www.naukri.com/job-listings-technical-product-manager-tanisha-systems-pune-bengaluru-delhi-ncr-6-to-11-years-161226030136
 https://www.naukri.com/job-listings-technical-product-manager-virallens-advertising-bengaluru-4-to-8-years-181226016765
 https://www.naukri.com/job-listings-technical-product-manager-xebia-it-architects-pune-bengaluru-delhi-ncr-10-to-18-years-071226032479
+https://www.naukri.com/job-listings-technical-product-owner-careernet-hyderabad-5-to-10-years-181226030529
 https://www.naukri.com/job-listings-technical-product-owner-careernet-hyderabad-8-to-13-years-251126014722
 https://www.naukri.com/job-listings-technical-product-owner-manager-cognizant-kolkata-chennai-bengaluru-9-to-12-years-271126037341
 https://www.naukri.com/job-listings-technical-product-owner-venpa-staffing-bengaluru-20-to-25-years-261126031434
