@@ -643,6 +643,7 @@ https://in.indeed.com/viewjob?jk=297e3413b58dce7e
 https://in.indeed.com/viewjob?jk=29af9e67ba258c0b
 https://in.indeed.com/viewjob?jk=2a1e0e19d743d64f
 https://in.indeed.com/viewjob?jk=2a448c87a44b85d3
+https://in.indeed.com/viewjob?jk=2a6b8e3adc4405a6
 https://in.indeed.com/viewjob?jk=2a9ad7b5a4e5cc73
 https://in.indeed.com/viewjob?jk=2ae5d01c8087b550
 https://in.indeed.com/viewjob?jk=2beb7bea7279756f
@@ -877,6 +878,7 @@ https://in.indeed.com/viewjob?jk=5e757110467dc710
 https://in.indeed.com/viewjob?jk=5ee4865b28343eac
 https://in.indeed.com/viewjob?jk=5f2e2a23517460bc
 https://in.indeed.com/viewjob?jk=5f5ab9312537a32f
+https://in.indeed.com/viewjob?jk=5fe69eb6b2fda917
 https://in.indeed.com/viewjob?jk=5ff54d99138c1576
 https://in.indeed.com/viewjob?jk=605aa519889c9018
 https://in.indeed.com/viewjob?jk=606112de7ab5b805
@@ -1187,6 +1189,7 @@ https://in.indeed.com/viewjob?jk=9d909577a535d817
 https://in.indeed.com/viewjob?jk=9dc6400fb6ee93fe
 https://in.indeed.com/viewjob?jk=9ddabdd3cd3bc567
 https://in.indeed.com/viewjob?jk=9de2b97127539eb3
+https://in.indeed.com/viewjob?jk=9de60631d4470bc4
 https://in.indeed.com/viewjob?jk=9e0bf5f0ef1d47e7
 https://in.indeed.com/viewjob?jk=9e445f81adee37db
 https://in.indeed.com/viewjob?jk=9e4d0eab9726c8ea
@@ -1380,6 +1383,7 @@ https://in.indeed.com/viewjob?jk=c14eea293129f747
 https://in.indeed.com/viewjob?jk=c1afe5cf16355dd2
 https://in.indeed.com/viewjob?jk=c245d6efc2dc4d35
 https://in.indeed.com/viewjob?jk=c2535f5266fbbd8f
+https://in.indeed.com/viewjob?jk=c2a21711025190b0
 https://in.indeed.com/viewjob?jk=c2a8ad076ac16f75
 https://in.indeed.com/viewjob?jk=c2c49da008ae62fa
 https://in.indeed.com/viewjob?jk=c2ce7c2ec1e905c8
@@ -2184,6 +2188,7 @@ https://www.naukri.com/job-listings-business-analyst-leading-it-co-hindco-recrui
 https://www.naukri.com/job-listings-business-analyst-leading-it-co-hindco-recruitment-consultants-mumbai-3-to-8-years-271126953623
 https://www.naukri.com/job-listings-business-analyst-leading-it-co-hindco-recruitment-consultants-new-delhi-3-to-8-years-271126943946
 https://www.naukri.com/job-listings-business-analyst-lending-ai-projects-bdo-india-mumbai-5-to-10-years-250926033334
+https://www.naukri.com/job-listings-business-analyst-lenskart-gurugram-bhiwadi-4-to-9-years-191226012146
 https://www.naukri.com/job-listings-business-analyst-life-and-annuities-aggne-global-it-services-hyderabad-10-to-16-years-151226010181
 https://www.naukri.com/job-listings-business-analyst-life-asia-planit-testing-india-mumbai-all-areas-4-to-8-years-311026011016
 https://www.naukri.com/job-listings-business-analyst-life-insurance-and-annuities-aggne-global-it-services-hyderabad-10-to-15-years-111226020091

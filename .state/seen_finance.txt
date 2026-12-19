@@ -451,6 +451,7 @@ https://in.indeed.com/viewjob?jk=1812ab44b955520b
 https://in.indeed.com/viewjob?jk=18b05401398b30fc
 https://in.indeed.com/viewjob?jk=18b5831e69b8777b
 https://in.indeed.com/viewjob?jk=19004920725f0666
+https://in.indeed.com/viewjob?jk=191024e61a14fa9f
 https://in.indeed.com/viewjob?jk=1929cdb1f8b57cf3
 https://in.indeed.com/viewjob?jk=195bc761ecc2f40a
 https://in.indeed.com/viewjob?jk=1a2fc27edaea3e4a
@@ -1982,6 +1983,7 @@ https://www.naukri.com/job-listings-analyst-reinsurance-axa-global-business-serv
 https://www.naukri.com/job-listings-analyst-restructuring-india-kroll-llc-mumbai-new-delhi-2-to-3-years-081226952621
 https://www.naukri.com/job-listings-analyst-risk-reporting-and-analytics-vichara-technologies-hyderabad-delhi-ncr-5-to-8-years-290426017679
 https://www.naukri.com/job-listings-analyst-risk-reporting-and-analytics-vichara-technologies-hyderabad-delhi-ncr-mumbai-all-areas-5-to-8-years-171126009314
+https://www.naukri.com/job-listings-analyst-salesforce-developer-upl-limited-pune-5-to-9-years-191226011195
 https://www.naukri.com/job-listings-analyst-senior-analyst-compensation-total-rewards-trustklub-consulting-delhi-ncr-5-to-10-years-151226011619
 https://www.naukri.com/job-listings-analyst-senior-analyst-entrust-software-services-chennai-1-to-4-years-091226054112
 https://www.naukri.com/job-listings-analyst-senior-analyst-food-antibiotics-intertek-gurugram-3-to-4-years-060326032415
@@ -2297,6 +2299,7 @@ https://www.naukri.com/job-listings-creative-production-senior-analyst-accenture
 https://www.naukri.com/job-listings-creative-production-senior-analyst-accenture-solutions-pvt-ltd-navi-mumbai-5-to-8-years-151226932818
 https://www.naukri.com/job-listings-credit-analyst-ca-fresher-s-ofb-tech-mumbai-0-to-1-years-051226012151
 https://www.naukri.com/job-listings-credit-analyst-ca-fresher-s-oxyzo-financial-services-gurugram-0-to-1-years-031226045380
+https://www.naukri.com/job-listings-credit-analyst-cnh-industrial-gurugram-3-to-8-years-191226011585
 https://www.naukri.com/job-listings-credit-analyst-commercial-banking-sme-pegasus-international-mumbai-all-areas-3-to-8-years-161226012616
 https://www.naukri.com/job-listings-credit-analyst-corporates-crisil-limited-pune-1-to-3-years-011226031635
 https://www.naukri.com/job-listings-credit-analyst-credit-estimates-crisil-limited-pune-1-to-3-years-011226031635
