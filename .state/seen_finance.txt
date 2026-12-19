@@ -33,6 +33,7 @@ https://de.indeed.com/viewjob?jk=2f83c0829c7429eb
 https://de.indeed.com/viewjob?jk=334d63fa798ccc2f
 https://de.indeed.com/viewjob?jk=353e627329ce91d6
 https://de.indeed.com/viewjob?jk=3ae7005909afd800
+https://de.indeed.com/viewjob?jk=3f00dcf4dff07a43
 https://de.indeed.com/viewjob?jk=4438ab17cc6ff4d2
 https://de.indeed.com/viewjob?jk=49a493123dfdfed3
 https://de.indeed.com/viewjob?jk=49ccc5dbc1b44aa8
@@ -456,6 +457,7 @@ https://in.indeed.com/viewjob?jk=1a2fc27edaea3e4a
 https://in.indeed.com/viewjob?jk=1abef048bde54c8e
 https://in.indeed.com/viewjob?jk=1ae879961c159d16
 https://in.indeed.com/viewjob?jk=1ae93e3b48ccd709
+https://in.indeed.com/viewjob?jk=1b347f392af02b0a
 https://in.indeed.com/viewjob?jk=1b880558ef13e021
 https://in.indeed.com/viewjob?jk=1b9a91febf1bca10
 https://in.indeed.com/viewjob?jk=1bd8347bff0c27d2
@@ -3307,6 +3309,7 @@ https://www.naukri.com/job-listings-research-analyst-crisil-limited-pune-1-to-3-
 https://www.naukri.com/job-listings-research-analyst-crisil-pune-chennai-1-to-2-years-271126037791
 https://www.naukri.com/job-listings-research-analyst-crisil-pune-chennai-1-to-2-years-271126038072
 https://www.naukri.com/job-listings-research-analyst-databricks-sql-python-1-5-years-pune-crescendo-global-leadership-hiring-india-pune-1-to-6-years-241026004916
+https://www.naukri.com/job-listings-research-analyst-echowin-wealth-hyderabad-0-to-2-years-191226007870
 https://www.naukri.com/job-listings-research-analyst-for-formulation-analytical-research-development-biophore-hyderabad-3-to-6-years-281126011682
 https://www.naukri.com/job-listings-research-analyst-for-formulation-ar-d-department-biophore-hyderabad-2-to-6-years-101226013696
 https://www.naukri.com/job-listings-research-analyst-foxfire-services-mumbai-1-to-6-years-271126919978
@@ -3986,5 +3989,7 @@ https://www.naukri.com/job-listings-wfm-scheduling-analyst-i-teleperformance-glo
 https://www.naukri.com/job-listings-workday-finance-business-analyst-rsm-s-india-global-capability-center-hyderabad-bengaluru-delhi-ncr-2-to-6-years-021226047315
 https://www.naukri.com/job-listings-workday-finance-business-analyst-rsm-s-india-global-capability-center-hyderabad-gurugram-bengaluru-3-to-6-years-021226046945
 https://www.naukri.com/job-listings-workday-financials-functional-analyst-freelancer-gurugram-6-to-10-years-120826030407
+https://www.naukri.com/job-listings-workforce-analyst-wfm-reporting-analyst-rta-real-time-analyst-demographic-hr-services-new-delhi-gurugram-delhi-ncr-2-to-7-years-191226007991
+https://www.naukri.com/job-listings-workforce-analyst-wfm-senior-analyst-forecasting-demographic-hr-services-new-delhi-gurugram-delhi-ncr-7-to-12-years-191226008006
 https://www.naukri.com/job-listings-workplace-service-delivery-sr-analyst-accenture-solutions-pvt-ltd-pune-2-to-5-years-091226913202
 https://www.naukri.com/job-listings-workplace-service-delivery-sr-analyst-staffing-services-india-pune-2-to-5-years-141226907059
