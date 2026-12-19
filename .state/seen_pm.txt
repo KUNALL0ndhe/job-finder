@@ -92,6 +92,7 @@ https://de.indeed.com/viewjob?jk=50c643fd3359cb4d
 https://de.indeed.com/viewjob?jk=5112c1ad7bd50d1e
 https://de.indeed.com/viewjob?jk=53948e3240c5fdfd
 https://de.indeed.com/viewjob?jk=53b46a2458dc9f94
+https://de.indeed.com/viewjob?jk=54cce8d934f4a6a6
 https://de.indeed.com/viewjob?jk=55ce453f2d44f3f3
 https://de.indeed.com/viewjob?jk=562408813fcd870f
 https://de.indeed.com/viewjob?jk=569f8e35a61e6164
@@ -1296,6 +1297,7 @@ https://in.indeed.com/viewjob?jk=b1afe39f3150978c
 https://in.indeed.com/viewjob?jk=b1b468e54d8f2b21
 https://in.indeed.com/viewjob?jk=b1d259e86430ac8e
 https://in.indeed.com/viewjob?jk=b229ee94c4685e3d
+https://in.indeed.com/viewjob?jk=b278f313e6d2f431
 https://in.indeed.com/viewjob?jk=b2dd1983c9367012
 https://in.indeed.com/viewjob?jk=b30c2e7579385c8b
 https://in.indeed.com/viewjob?jk=b3140b9b9b56189d
@@ -3117,6 +3119,7 @@ https://www.naukri.com/job-listings-sap-product-manager-sd-thoucentric-bengaluru
 https://www.naukri.com/job-listings-sap-s-4hana-procure-to-pay-technical-product-owner-careernet-hyderabad-10-to-15-years-141226021599
 https://www.naukri.com/job-listings-sap-supply-chain-planning-technical-product-owner-careernet-hyderabad-11-to-17-years-141226014659
 https://www.naukri.com/job-listings-sciative-solutions-product-manager-ai-saas-ive-we-price-right-navi-mumbai-3-to-6-years-271126918522
+https://www.naukri.com/job-listings-scrum-master-agile-product-management-specialist-infosys-hyderabad-5-to-9-years-191226008052
 https://www.naukri.com/job-listings-security-business-analyst-data-analyst-luxoft-pune-5-to-10-years-151226018030
 https://www.naukri.com/job-listings-security-business-analyst-luxoft-india-llp-pune-5-to-10-years-111226911446
 https://www.naukri.com/job-listings-security-business-analyst-luxoft-india-llp-pune-5-to-10-years-111226916505
