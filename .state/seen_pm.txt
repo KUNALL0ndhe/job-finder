@@ -550,6 +550,7 @@ https://in.indeed.com/viewjob?jk=140aaa378018143a
 https://in.indeed.com/viewjob?jk=141c48162a02ec3c
 https://in.indeed.com/viewjob?jk=143042a005b90dd2
 https://in.indeed.com/viewjob?jk=1458a6aea49419d9
+https://in.indeed.com/viewjob?jk=147fbcc2e29d477e
 https://in.indeed.com/viewjob?jk=14ebbc3d4be1b91c
 https://in.indeed.com/viewjob?jk=1522281b6de2bbda
 https://in.indeed.com/viewjob?jk=155fc990a251e515
@@ -1073,6 +1074,7 @@ https://in.indeed.com/viewjob?jk=8a8a3908bb3c5250
 https://in.indeed.com/viewjob?jk=8a9971f090938a13
 https://in.indeed.com/viewjob?jk=8ab549dece035979
 https://in.indeed.com/viewjob?jk=8abb8cfdd4778858
+https://in.indeed.com/viewjob?jk=8b18a33c68d68bab
 https://in.indeed.com/viewjob?jk=8b1bd71ce2bd02da
 https://in.indeed.com/viewjob?jk=8b2a97bb9a3c439c
 https://in.indeed.com/viewjob?jk=8b3fdb9d2dea4a3d
@@ -2273,6 +2275,7 @@ https://www.naukri.com/job-listings-business-analyst-quality-assurance-process-e
 https://www.naukri.com/job-listings-business-analyst-quality-assurance-wipro-hyderabad-3-to-5-years-031226023537
 https://www.naukri.com/job-listings-business-analyst-quality-assurance-wipro-hyderabad-3-to-7-years-031226032130
 https://www.naukri.com/job-listings-business-analyst-qualitykiosk-gurugram-7-to-9-years-141226504677
+https://www.naukri.com/job-listings-business-analyst-r-k-placements-ahmedabad-3-to-6-years-191226009156
 https://www.naukri.com/job-listings-business-analyst-r01573140-brillio-2-bengaluru-4-to-6-years-121126503019
 https://www.naukri.com/job-listings-business-analyst-r01574284-brillio-2-bengaluru-4-to-6-years-251126501137
 https://www.naukri.com/job-listings-business-analyst-rarr-technologies-noida-gurugram-delhi-ncr-3-to-8-years-261126030615
@@ -2549,6 +2552,7 @@ https://www.naukri.com/job-listings-it-project-coordinator-female-business-analy
 https://www.naukri.com/job-listings-it-projects-business-analyst-cgi-information-systems-and-management-consultants-bengaluru-3-to-6-years-111226915387
 https://www.naukri.com/job-listings-junior-business-analyst-chandermauli-ahmedabad-0-to-3-years-051226013282
 https://www.naukri.com/job-listings-junior-business-analyst-fresh-grads-klouddb-hyderabad-0-to-2-years-151226017162
+https://www.naukri.com/job-listings-junior-business-analyst-srm-group-of-institutions-chennai-chennai-2-to-3-years-191226010110
 https://www.naukri.com/job-listings-junior-business-analyst-syansoft-gurugram-0-to-1-years-031226016841
 https://www.naukri.com/job-listings-junior-business-analyst-versify-tech-solutions-chennai-3-to-5-years-011226012376
 https://www.naukri.com/job-listings-junior-product-manager-infoblox-bengaluru-1-to-3-years-121126021979
@@ -3064,6 +3068,7 @@ https://www.naukri.com/job-listings-product-owner-idexcel-hyderabad-10-to-15-yea
 https://www.naukri.com/job-listings-product-owner-impelsys-bengaluru-9-to-14-years-011126003139
 https://www.naukri.com/job-listings-product-owner-incedo-hyderabad-chennai-7-to-9-years-121226009816
 https://www.naukri.com/job-listings-product-owner-infosys-limited-hyderabad-10-to-15-years-031126928838
+https://www.naukri.com/job-listings-product-owner-invoicemart-thane-5-to-8-years-041126012470
 https://www.naukri.com/job-listings-product-owner-it-innova-esi-bengaluru-3-to-6-years-081226911448
 https://www.naukri.com/job-listings-product-owner-kroll-llc-mumbai-hyderabad-bengaluru-5-to-10-years-081226908477
 https://www.naukri.com/job-listings-product-owner-lloyds-technology-centre-hyderabad-8-to-13-years-021226023200
