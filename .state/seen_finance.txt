@@ -1124,6 +1124,7 @@ https://in.indeed.com/viewjob?jk=8c4c4579b25e47bf
 https://in.indeed.com/viewjob?jk=8ca93fe6aad872da
 https://in.indeed.com/viewjob?jk=8cac7cb7eec67af8
 https://in.indeed.com/viewjob?jk=8cd5826948135e55
+https://in.indeed.com/viewjob?jk=8d9f355a4ce69b98
 https://in.indeed.com/viewjob?jk=8db27ea8f6651200
 https://in.indeed.com/viewjob?jk=8dc5082499acc811
 https://in.indeed.com/viewjob?jk=8dd705f31082072b
@@ -3809,6 +3810,7 @@ https://www.naukri.com/job-listings-sr-analyst-data-governance-and-quality-teksk
 https://www.naukri.com/job-listings-sr-analyst-data-operations-aladdin-mandatory-contract-role-captum-it-hyderabad-7-to-10-years-081226052066
 https://www.naukri.com/job-listings-sr-analyst-data-visualization-rrd-chennai-5-to-10-years-160726018799
 https://www.naukri.com/job-listings-sr-analyst-finance-business-partner-shashwath-solution-pune-3-to-5-years-141226915206
+https://www.naukri.com/job-listings-sr-analyst-financial-reporting-data-analyst-xpo-india-shared-services-pune-5-to-10-years-310826027235
 https://www.naukri.com/job-listings-sr-analyst-financial-systems-em-sol-co-in-bengaluru-4-to-9-years-251126028132
 https://www.naukri.com/job-listings-sr-analyst-french-fluency-diebold-hyderabad-6-to-10-years-241126012955
 https://www.naukri.com/job-listings-sr-analyst-hr-shared-services-tata-communications-ltd-pune-2-to-5-years-281026913384
