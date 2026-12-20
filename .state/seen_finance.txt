@@ -1080,6 +1080,7 @@ https://in.indeed.com/viewjob?jk=859bc60a7e9994fa
 https://in.indeed.com/viewjob?jk=85ba303ebb81953c
 https://in.indeed.com/viewjob?jk=85e267d75a57369b
 https://in.indeed.com/viewjob?jk=864beafd4d40bfa7
+https://in.indeed.com/viewjob?jk=86c3695f31e622bc
 https://in.indeed.com/viewjob?jk=86f03b8af19ba00f
 https://in.indeed.com/viewjob?jk=86fd681319f30730
 https://in.indeed.com/viewjob?jk=8700cea5d0916299
@@ -4025,6 +4026,7 @@ https://www.naukri.com/job-listings-wfm-real-time-analyst-i-teleperformance-glob
 https://www.naukri.com/job-listings-wfm-real-time-analyst-i-teleperformance-global-business-private-limited-gurugram-1-to-2-years-181226914396
 https://www.naukri.com/job-listings-wfm-real-time-analyst-i-teleperformance-global-business-private-limited-gurugram-1-to-2-years-261126913312
 https://www.naukri.com/job-listings-wfm-scheduling-analyst-i-teleperformance-global-business-private-limited-gurugram-3-to-8-years-281026925031
+https://www.naukri.com/job-listings-workday-finance-analyst-consultant-hiresquad-hyderabad-5-to-10-years-201226005465
 https://www.naukri.com/job-listings-workday-finance-business-analyst-rsm-s-india-global-capability-center-hyderabad-bengaluru-delhi-ncr-2-to-6-years-021226047315
 https://www.naukri.com/job-listings-workday-finance-business-analyst-rsm-s-india-global-capability-center-hyderabad-gurugram-bengaluru-3-to-6-years-021226046945
 https://www.naukri.com/job-listings-workday-financials-functional-analyst-freelancer-gurugram-6-to-10-years-120826030407
