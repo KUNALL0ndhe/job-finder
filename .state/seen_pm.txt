@@ -417,6 +417,7 @@ https://ie.indeed.com/viewjob?jk=9337163062513e49
 https://ie.indeed.com/viewjob?jk=945df622b601aa4e
 https://ie.indeed.com/viewjob?jk=99c5ba39bf79d5ab
 https://ie.indeed.com/viewjob?jk=9a9acfef9e772f32
+https://ie.indeed.com/viewjob?jk=9b3b9ed6af7e33a8
 https://ie.indeed.com/viewjob?jk=a774f0ef902f7d80
 https://ie.indeed.com/viewjob?jk=a95dc4c74ec5b6a4
 https://ie.indeed.com/viewjob?jk=ab15e66ff7034848
@@ -2062,6 +2063,7 @@ https://www.naukri.com/job-listings-business-analyst-concoct-human-resource-prac
 https://www.naukri.com/job-listings-business-analyst-connexion-group-bengaluru-8-to-12-years-281126011029
 https://www.naukri.com/job-listings-business-analyst-converge-staffing-solutions-new-delhi-2-to-4-years-011226014737
 https://www.naukri.com/job-listings-business-analyst-conversehr-business-solutions-hyderabad-gurugram-bengaluru-5-to-10-years-041226032059
+https://www.naukri.com/job-listings-business-analyst-corporate-action-sql-swift-iso-ifinsol-global-hyderabad-bengaluru-5-to-10-years-121126032158
 https://www.naukri.com/job-listings-business-analyst-corporate-actions-and-payments-ifinsol-global-hyderabad-bengaluru-5-to-10-years-121126008372
 https://www.naukri.com/job-listings-business-analyst-corporate-ev-brand-of-repute-pune-koregaon-peoplekart-consulting-pune-6-to-11-years-011226031651
 https://www.naukri.com/job-listings-business-analyst-counterparty-credit-risk-assessment-gg-tech-india-bengaluru-8-to-13-years-101226021924
@@ -2224,6 +2226,7 @@ https://www.naukri.com/job-listings-business-analyst-maneva-consulting-hyderabad
 https://www.naukri.com/job-listings-business-analyst-mango-analytics-hyderabad-chennai-mumbai-all-areas-14-to-24-years-151226024586
 https://www.naukri.com/job-listings-business-analyst-market-intelligence-evolet-healthcare-gurugram-5-to-7-years-141226005677
 https://www.naukri.com/job-listings-business-analyst-material-plus-gurugram-3-to-8-years-131126503788
+https://www.naukri.com/job-listings-business-analyst-max-dwarka-max-healthcare-new-delhi-8-to-13-years-121126011613
 https://www.naukri.com/job-listings-business-analyst-mdm-pri-india-it-services-kochi-bengaluru-5-to-10-years-081226021261
 https://www.naukri.com/job-listings-business-analyst-mdm-s360-pyramid-it-consulting-pune-7-to-12-years-011226031216
 https://www.naukri.com/job-listings-business-analyst-mdm-sketch-lighting-mumbai-5-to-7-years-271126920779
