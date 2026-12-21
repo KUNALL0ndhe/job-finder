@@ -1384,6 +1384,7 @@ https://in.indeed.com/viewjob?jk=b81a4aecadf0f12e
 https://in.indeed.com/viewjob?jk=b81a9584f2663cba
 https://in.indeed.com/viewjob?jk=b84cfe2309dc7eb9
 https://in.indeed.com/viewjob?jk=b852e52a798b4d9a
+https://in.indeed.com/viewjob?jk=b880d6266030f1bf
 https://in.indeed.com/viewjob?jk=b89393419de0629d
 https://in.indeed.com/viewjob?jk=b8b7d7d013138747
 https://in.indeed.com/viewjob?jk=b8e2f9a1e942cb1c
@@ -2138,6 +2139,7 @@ https://www.naukri.com/job-listings-business-advisory-senior-analyst-voice-accen
 https://www.naukri.com/job-listings-business-advisory-senior-analyst-voice-accenture-solutions-pvt-ltd-gurugram-5-to-8-years-141226905068
 https://www.naukri.com/job-listings-business-analyst-accenture-solutions-pvt-ltd-gurugram-7-to-12-years-151226922016
 https://www.naukri.com/job-listings-business-analyst-accion-labs-pune-bengaluru-mumbai-all-areas-7-to-14-years-141226010511
+https://www.naukri.com/job-listings-business-analyst-accion-labs-pune-bengaluru-mumbai-all-areas-7-to-15-years-211226011011
 https://www.naukri.com/job-listings-business-analyst-adecco-india-gurugram-0-to-3-years-040526009606
 https://www.naukri.com/job-listings-business-analyst-assistant-vice-president-avp-c2h-remote-abacus-service-bengaluru-6-to-13-years-071226028814
 https://www.naukri.com/job-listings-business-analyst-associate-portfolio-change-management-morgan-stanley-goregaon-2-to-5-years-141226010369
@@ -2339,6 +2341,7 @@ https://www.naukri.com/job-listings-credit-analyst-ca-fresher-s-oxyzo-financial-
 https://www.naukri.com/job-listings-credit-analyst-cnh-industrial-gurugram-3-to-8-years-191226011585
 https://www.naukri.com/job-listings-credit-analyst-commercial-banking-sme-pegasus-international-mumbai-all-areas-3-to-8-years-161226012616
 https://www.naukri.com/job-listings-credit-analyst-corporates-crisil-limited-pune-1-to-3-years-011226031635
+https://www.naukri.com/job-listings-credit-analyst-corteva-hyderabad-3-to-6-years-211226010619
 https://www.naukri.com/job-listings-credit-analyst-credit-estimates-crisil-limited-pune-1-to-3-years-011226031635
 https://www.naukri.com/job-listings-credit-analyst-crisil-limited-pune-1-to-3-years-111226022427
 https://www.naukri.com/job-listings-credit-analyst-crisil-pune-1-to-3-years-021226013270
@@ -2396,12 +2399,15 @@ https://www.naukri.com/job-listings-data-analyst-bangla-speaker-india-peroptyx-d
 https://www.naukri.com/job-listings-data-analyst-bfsi-regulatory-reporting-sbfc-finance-mumbai-3-to-5-years-101226019801
 https://www.naukri.com/job-listings-data-analyst-capital-domain-lib-cap-infotech-chennai-6-to-9-years-230726009342
 https://www.naukri.com/job-listings-data-analyst-careernet-bengaluru-2-to-4-years-111226015515
+https://www.naukri.com/job-listings-data-analyst-cubical-financial-services-limited-new-delhi-1-to-5-years-211226011059
 https://www.naukri.com/job-listings-data-analyst-data-engineer-four-star-realty-noida-0-to-3-years-181226019792
 https://www.naukri.com/job-listings-data-analyst-ey-pune-bengaluru-delhi-ncr-5-to-8-years-090926012020
 https://www.naukri.com/job-listings-data-analyst-finance-accounts-tgt-fuel-technologies-gurugram-2-to-3-years-031226031554
 https://www.naukri.com/job-listings-data-analyst-finance-aim-multiskills-jobs-bengaluru-2-to-5-years-111226011294
+https://www.naukri.com/job-listings-data-analyst-finolex-industries-fil-pune-4-to-9-years-201126015163
 https://www.naukri.com/job-listings-data-analyst-fresher-jobaaj-com-hyderabad-gurugram-bengaluru-0-to-2-years-171226035109
 https://www.naukri.com/job-listings-data-analyst-fresher-jobaaj-com-pune-bengaluru-mumbai-all-areas-0-to-2-years-071226002636
+https://www.naukri.com/job-listings-data-analyst-inventory-cavinkare-chennai-2-to-4-years-211226011148
 https://www.naukri.com/job-listings-data-analyst-livetech-india-mumbai-0-to-1-years-071226016040
 https://www.naukri.com/job-listings-data-analyst-matchlog-systems-mumbai-1-to-4-years-181226019338
 https://www.naukri.com/job-listings-data-analyst-operations-research-specialist-global-banking-data-straive-chennai-1-to-3-years-171226016225
@@ -2926,6 +2932,7 @@ https://www.naukri.com/job-listings-international-kyc-analyst-tp-chennai-1-to-4-
 https://www.naukri.com/job-listings-international-kyc-analyst-tp-chennai-1-to-5-years-170826015797
 https://www.naukri.com/job-listings-international-voice-senior-analyst-nlb-services-noida-0-to-5-years-080926015935
 https://www.naukri.com/job-listings-international-voice-sr-analyst-nlb-services-noida-1-to-6-years-231126007800
+https://www.naukri.com/job-listings-inventory-analyst-inventory-manager-cavinkare-chennai-2-to-4-years-211226010958
 https://www.naukri.com/job-listings-investment-advisor-mutual-funds-equity-insurance-salary-3-7-trinity-skill-works-ernakulam-palakkad-thrissur-1-to-6-years-150626039251
 https://www.naukri.com/job-listings-investment-analyst-bajaj-energy-mumbai-2-to-7-years-141226027430
 https://www.naukri.com/job-listings-investment-analyst-capri-global-capital-cgcl-mumbai-all-areas-6-to-10-years-011226024920
@@ -3497,6 +3504,7 @@ https://www.naukri.com/job-listings-senior-analyst-analyst-technical-derivatives
 https://www.naukri.com/job-listings-senior-analyst-api-platform-cardinal-health-bengaluru-2-to-5-years-021226043249
 https://www.naukri.com/job-listings-senior-analyst-application-security-s-p-capital-iq-india-pvt-ltd-noida-gurugram-4-to-8-years-031126918601
 https://www.naukri.com/job-listings-senior-analyst-application-services-everest-business-advisory-india-gurugram-bengaluru-1-to-6-years-031126028374
+https://www.naukri.com/job-listings-senior-analyst-ar-otc-ramboll-gurugram-4-to-8-years-211226011599
 https://www.naukri.com/job-listings-senior-analyst-assistant-manager-accounts-payable-qualicentric-ites-noida-8-to-12-years-111226016586
 https://www.naukri.com/job-listings-senior-analyst-assistant-manager-client-delivery-us-bookkeeping-qualicentric-ites-noida-8-to-13-years-101226020930
 https://www.naukri.com/job-listings-senior-analyst-assistant-manager-loan-operations-2-5-years-pa-crescendo-global-leadership-hiring-india-pune-delhi-ncr-mumbai-all-areas-2-to-7-years-091226049661

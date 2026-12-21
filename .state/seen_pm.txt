@@ -203,6 +203,7 @@ https://de.indeed.com/viewjob?jk=9e32ca2b731e5f0e
 https://de.indeed.com/viewjob?jk=9e643a2245ffdf66
 https://de.indeed.com/viewjob?jk=9ed4e267787de758
 https://de.indeed.com/viewjob?jk=9f53b0b6875344da
+https://de.indeed.com/viewjob?jk=a01020692b1cd73f
 https://de.indeed.com/viewjob?jk=a0fb4e78e06045e0
 https://de.indeed.com/viewjob?jk=a15b2f9320598bb4
 https://de.indeed.com/viewjob?jk=a3ad6e634f760eaa
@@ -1991,6 +1992,7 @@ https://www.naukri.com/job-listings-business-analyst-accenture-solutions-pvt-ltd
 https://www.naukri.com/job-listings-business-analyst-accenture-solutions-pvt-ltd-pune-5-to-10-years-171226920441
 https://www.naukri.com/job-listings-business-analyst-access-healthcare-chennai-4-to-6-years-011226012958
 https://www.naukri.com/job-listings-business-analyst-accion-labs-pune-bengaluru-mumbai-all-areas-7-to-14-years-141226010511
+https://www.naukri.com/job-listings-business-analyst-accion-labs-pune-bengaluru-mumbai-all-areas-7-to-15-years-211226011011
 https://www.naukri.com/job-listings-business-analyst-accounting-product-control-capco-pune-gurugram-bengaluru-7-to-12-years-071226032879
 https://www.naukri.com/job-listings-business-analyst-adecco-india-gurugram-0-to-3-years-040526009606
 https://www.naukri.com/job-listings-business-analyst-aep-cja-wipro-hyderabad-chennai-bengaluru-6-to-9-years-171226018740
@@ -1998,6 +2000,7 @@ https://www.naukri.com/job-listings-business-analyst-ai-automation-pearson-noida
 https://www.naukri.com/job-listings-business-analyst-ai-products-digital-solutions-rodic-consultants-new-delhi-5-to-10-years-071226023684
 https://www.naukri.com/job-listings-business-analyst-airport-operations-digiquad-solutions-new-delhi-7-to-9-years-261126019310
 https://www.naukri.com/job-listings-business-analyst-ait-global-pune-3-to-8-years-011226032070
+https://www.naukri.com/job-listings-business-analyst-aliqan-services-chennai-5-to-8-years-211226010995
 https://www.naukri.com/job-listings-business-analyst-alp-consulting-kolkata-hyderabad-bengaluru-12-to-20-years-151226027850
 https://www.naukri.com/job-listings-business-analyst-amantya-technologies-gurugram-6-to-9-years-041226015366
 https://www.naukri.com/job-listings-business-analyst-analytics-bdo-india-mumbai-all-areas-2-to-5-years-281026009184
@@ -3104,6 +3107,7 @@ https://www.naukri.com/job-listings-product-owner-accenture-solutions-pvt-ltd-pu
 https://www.naukri.com/job-listings-product-owner-ai-enabled-product-development-clean-harbors-hyderabad-12-to-16-years-140426017170
 https://www.naukri.com/job-listings-product-owner-amtech-software-bengaluru-4-to-9-years-201126030843
 https://www.naukri.com/job-listings-product-owner-anyworks-in-bengaluru-10-to-12-years-161226918550
+https://www.naukri.com/job-listings-product-owner-apptad-hyderabad-chennai-bengaluru-10-to-14-years-211226010880
 https://www.naukri.com/job-listings-product-owner-associate-director-dtcc-chennai-8-to-13-years-171226935726
 https://www.naukri.com/job-listings-product-owner-autosar-adas-international-shift-6-pm-to-3-am-aptiv-bengaluru-10-to-15-years-251126015878
 https://www.naukri.com/job-listings-product-owner-business-analyst-mnc-client-gurugram-imm-joiner-careernet-pune-bengaluru-delhi-ncr-4-to-8-years-071226022948
@@ -3301,6 +3305,7 @@ https://www.naukri.com/job-listings-senior-business-analyst-virtusa-hyderabad-ch
 https://www.naukri.com/job-listings-senior-business-analyst-with-azure-devops-luxoft-india-llp-mumbai-pune-chennai-8-to-13-years-031126918606
 https://www.naukri.com/job-listings-senior-business-analyst-with-banking-domain-abacus-service-hyderabad-chennai-bengaluru-5-to-10-years-171226024784
 https://www.naukri.com/job-listings-senior-business-analyst-with-elearning-domain-harbinger-systems-pune-10-to-15-years-201226005789
+https://www.naukri.com/job-listings-senior-business-analyst-with-logistics-and-supply-chain-exp-lumbini-elite-solutions-services-bengaluru-8-to-10-years-211226010946
 https://www.naukri.com/job-listings-senior-business-analyst-wroots-global-hyderabad-chennai-bengaluru-10-to-20-years-011226012658
 https://www.naukri.com/job-listings-senior-business-analyst-zen-data-shastra-bengaluru-3-to-7-years-031226034230
 https://www.naukri.com/job-listings-senior-business-analyst-zucol-services-mumbai-pune-5-to-10-years-161226013457
