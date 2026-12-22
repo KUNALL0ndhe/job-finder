@@ -415,6 +415,7 @@ https://de.indeed.com/viewjob?jk=f9fbcb32b1974198
 https://de.indeed.com/viewjob?jk=fa2838bc8c407c19
 https://de.indeed.com/viewjob?jk=fa392a5969af59b6
 https://de.indeed.com/viewjob?jk=fa4e091b6df7cb39
+https://de.indeed.com/viewjob?jk=fb96f368977f7ce6
 https://de.indeed.com/viewjob?jk=fbc498df986e367f
 https://de.indeed.com/viewjob?jk=fbd223d8bbddd47d
 https://de.indeed.com/viewjob?jk=fc8a68a27e48422b
@@ -466,6 +467,7 @@ https://ie.indeed.com/viewjob?jk=6100620079caaece
 https://ie.indeed.com/viewjob?jk=6145089f08af18b3
 https://ie.indeed.com/viewjob?jk=61c672af0036655d
 https://ie.indeed.com/viewjob?jk=61cb037d415bc158
+https://ie.indeed.com/viewjob?jk=634f69aee08a00a6
 https://ie.indeed.com/viewjob?jk=66697dc515c7459c
 https://ie.indeed.com/viewjob?jk=6f47648301124e39
 https://ie.indeed.com/viewjob?jk=70627a369d7d9e11
@@ -1082,6 +1084,7 @@ https://in.indeed.com/viewjob?jk=743052819533ab32
 https://in.indeed.com/viewjob?jk=74948f7eee36bd96
 https://in.indeed.com/viewjob?jk=74aef29e7bd0ef13
 https://in.indeed.com/viewjob?jk=74d3e0a12b179fbd
+https://in.indeed.com/viewjob?jk=74d6919f18cbd7d6
 https://in.indeed.com/viewjob?jk=75476f8adf4f460e
 https://in.indeed.com/viewjob?jk=7555746b697593fc
 https://in.indeed.com/viewjob?jk=75724cd93802d3bd
@@ -1630,6 +1633,7 @@ https://in.indeed.com/viewjob?jk=d57ebb577171e23e
 https://in.indeed.com/viewjob?jk=d5bcbca632ff5641
 https://in.indeed.com/viewjob?jk=d5c8f159c4eab3a1
 https://in.indeed.com/viewjob?jk=d5dccc74c6ea288f
+https://in.indeed.com/viewjob?jk=d60d2c3774a61fc2
 https://in.indeed.com/viewjob?jk=d6a20082630fd6a7
 https://in.indeed.com/viewjob?jk=d6a3ad3cc109e376
 https://in.indeed.com/viewjob?jk=d6bcc79a24f7ec87
@@ -1758,6 +1762,7 @@ https://in.indeed.com/viewjob?jk=f07e935a19efb359
 https://in.indeed.com/viewjob?jk=f11d97dbcf8384b3
 https://in.indeed.com/viewjob?jk=f123eb4fc7bf01a0
 https://in.indeed.com/viewjob?jk=f13e10d7bd7af0bc
+https://in.indeed.com/viewjob?jk=f1e597771f1802ba
 https://in.indeed.com/viewjob?jk=f1fc90a2516cb23a
 https://in.indeed.com/viewjob?jk=f22415324541317e
 https://in.indeed.com/viewjob?jk=f2412132f4b0b60e
@@ -1904,6 +1909,7 @@ https://nl.indeed.com/viewjob?jk=5e2b53a14552006a
 https://nl.indeed.com/viewjob?jk=62694e0525d50316
 https://nl.indeed.com/viewjob?jk=6344776509c25ce7
 https://nl.indeed.com/viewjob?jk=64504bcfef71e4c6
+https://nl.indeed.com/viewjob?jk=64b142d309e29a82
 https://nl.indeed.com/viewjob?jk=65880be77ba43db8
 https://nl.indeed.com/viewjob?jk=6621ead11eb6c51d
 https://nl.indeed.com/viewjob?jk=6652432174f3fd6c
@@ -2615,6 +2621,7 @@ https://www.naukri.com/job-listings-business-analyst-vbeyond-corporation-gurugra
 https://www.naukri.com/job-listings-business-analyst-vc-erp-consulting-ahmedabad-3-to-8-years-261126043652
 https://www.naukri.com/job-listings-business-analyst-veka-hyderabad-4-to-6-years-040925001260
 https://www.naukri.com/job-listings-business-analyst-ventures-hrd-centre-mumbai-all-areas-10-to-15-years-181226024769
+https://www.naukri.com/job-listings-business-analyst-virtusa-mumbai-6-to-9-years-221226034807
 https://www.naukri.com/job-listings-business-analyst-vitanatura-elements-kozhikode-0-to-3-years-171026015338
 https://www.naukri.com/job-listings-business-analyst-volody-com-mumbai-2-to-6-years-041126924072
 https://www.naukri.com/job-listings-business-analyst-vp-natwest-digital-services-india-pvt-ltd-gurugram-bengaluru-12-to-17-years-181226921425
@@ -3236,6 +3243,7 @@ https://www.naukri.com/job-listings-product-manager-pivotal-mumbai-all-areas-6-t
 https://www.naukri.com/job-listings-product-manager-policy-inclusion-bharat-banking-retail-assets-axis-bank-mumbai-all-areas-8-to-12-years-151026033987
 https://www.naukri.com/job-listings-product-manager-policybazaar-gurugram-delhi-ncr-4-to-7-years-101226040241
 https://www.naukri.com/job-listings-product-manager-policybazaar-noida-gurugram-delhi-ncr-4-to-8-years-221226019189
+https://www.naukri.com/job-listings-product-manager-pos-restaurant-tech-ai-first-food-hub-software-solutions-chennai-2-to-7-years-221226034113
 https://www.naukri.com/job-listings-product-manager-power-and-control-cable-lapp-india-bengaluru-8-to-10-years-111226026662
 https://www.naukri.com/job-listings-product-manager-power-solutions-websofts-solutions-chandigarh-5-to-7-years-161226000411
 https://www.naukri.com/job-listings-product-manager-power-systems-saas-eiris-innovations-pune-8-to-13-years-261126019452
