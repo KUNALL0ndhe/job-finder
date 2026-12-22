@@ -118,6 +118,7 @@ https://de.indeed.com/viewjob?jk=dba4d6d1a0788821
 https://de.indeed.com/viewjob?jk=ddfad2c23d97c36b
 https://de.indeed.com/viewjob?jk=de8b58353e789212
 https://de.indeed.com/viewjob?jk=deaba01a77c98ada
+https://de.indeed.com/viewjob?jk=ded4caa03a73229f
 https://de.indeed.com/viewjob?jk=e2397211173af778
 https://de.indeed.com/viewjob?jk=e43c8b99d6e39345
 https://de.indeed.com/viewjob?jk=e43f2de79822dfed
@@ -541,6 +542,7 @@ https://in.indeed.com/viewjob?jk=1f0f262027b9aa96
 https://in.indeed.com/viewjob?jk=1f18b10f31edd8f2
 https://in.indeed.com/viewjob?jk=1f3b347216cb053a
 https://in.indeed.com/viewjob?jk=1f48dc7135405fb6
+https://in.indeed.com/viewjob?jk=1f5d5bb42f9c137b
 https://in.indeed.com/viewjob?jk=1f7fd0c279be42cc
 https://in.indeed.com/viewjob?jk=1f840ec88db2891d
 https://in.indeed.com/viewjob?jk=204ce526cae35725
@@ -769,6 +771,7 @@ https://in.indeed.com/viewjob?jk=4311641686c3ab10
 https://in.indeed.com/viewjob?jk=4316e082c4c180d3
 https://in.indeed.com/viewjob?jk=43766bfc7952c8a2
 https://in.indeed.com/viewjob?jk=438291f540629719
+https://in.indeed.com/viewjob?jk=439b8e71cb392042
 https://in.indeed.com/viewjob?jk=439dcd61e39ed3ea
 https://in.indeed.com/viewjob?jk=43a0535f844430ce
 https://in.indeed.com/viewjob?jk=43ec641a076dde85
@@ -916,6 +919,7 @@ https://in.indeed.com/viewjob?jk=598f9ca969ca442b
 https://in.indeed.com/viewjob?jk=59d26a609a78fbc0
 https://in.indeed.com/viewjob?jk=5a04575fe877f5f2
 https://in.indeed.com/viewjob?jk=5a26eb75d5bdf1fd
+https://in.indeed.com/viewjob?jk=5a40272b699b0fc5
 https://in.indeed.com/viewjob?jk=5a4c3d169a671121
 https://in.indeed.com/viewjob?jk=5ab55a364f749e1e
 https://in.indeed.com/viewjob?jk=5adfcafdd9a631d2
@@ -1451,6 +1455,7 @@ https://in.indeed.com/viewjob?jk=b39fbd32ca4de7f2
 https://in.indeed.com/viewjob?jk=b41902ea0e3c642d
 https://in.indeed.com/viewjob?jk=b460dd38df983c01
 https://in.indeed.com/viewjob?jk=b485c74df951b942
+https://in.indeed.com/viewjob?jk=b4aa862f6f666d41
 https://in.indeed.com/viewjob?jk=b4cad4d8d72f996f
 https://in.indeed.com/viewjob?jk=b4de106b07ec9f1c
 https://in.indeed.com/viewjob?jk=b4f101411c4cf465
@@ -1707,6 +1712,7 @@ https://in.indeed.com/viewjob?jk=df2cb879b9f4a740
 https://in.indeed.com/viewjob?jk=df8bc63db24bb34a
 https://in.indeed.com/viewjob?jk=dfa61ed5d2647000
 https://in.indeed.com/viewjob?jk=dfab547c29198882
+https://in.indeed.com/viewjob?jk=e02822ba6288bf2f
 https://in.indeed.com/viewjob?jk=e061f8811a83f595
 https://in.indeed.com/viewjob?jk=e07199a9821d216e
 https://in.indeed.com/viewjob?jk=e09d407ed4962c32
@@ -1796,6 +1802,7 @@ https://in.indeed.com/viewjob?jk=f0789970a3bf9762
 https://in.indeed.com/viewjob?jk=f0d72ef83679c78f
 https://in.indeed.com/viewjob?jk=f103a6b5e17e94a1
 https://in.indeed.com/viewjob?jk=f15f0c652b4a259d
+https://in.indeed.com/viewjob?jk=f18ca2bdd31272e3
 https://in.indeed.com/viewjob?jk=f1b0810c81b9c668
 https://in.indeed.com/viewjob?jk=f1d869795c7db9ad
 https://in.indeed.com/viewjob?jk=f25abd7d22d21951
@@ -1844,6 +1851,7 @@ https://in.indeed.com/viewjob?jk=f8618ed046ab402e
 https://in.indeed.com/viewjob?jk=f88655a1adfc97ac
 https://in.indeed.com/viewjob?jk=f8e4029a5919835b
 https://in.indeed.com/viewjob?jk=f9542a9caa6621bf
+https://in.indeed.com/viewjob?jk=f97a4c8128ac5ac2
 https://in.indeed.com/viewjob?jk=f98615d25e3f4cf0
 https://in.indeed.com/viewjob?jk=f995beaccd281e22
 https://in.indeed.com/viewjob?jk=f9a6bd4ec1dde210
@@ -1854,6 +1862,7 @@ https://in.indeed.com/viewjob?jk=f9e3cfed76666901
 https://in.indeed.com/viewjob?jk=f9f6ff0d9e4dcea7
 https://in.indeed.com/viewjob?jk=faf2d27f78880228
 https://in.indeed.com/viewjob?jk=fb099791fba05e1f
+https://in.indeed.com/viewjob?jk=fb0ed67e61e98b27
 https://in.indeed.com/viewjob?jk=fb3c5e8240669cf3
 https://in.indeed.com/viewjob?jk=fb3d548615127675
 https://in.indeed.com/viewjob?jk=fbb86744de68c029
@@ -2804,6 +2813,7 @@ https://www.naukri.com/job-listings-financial-analyst-rsm-s-india-global-capabil
 https://www.naukri.com/job-listings-financial-analyst-sai-placement-vadodara-0-to-5-years-170126014388
 https://www.naukri.com/job-listings-financial-analyst-senior-cummins-pune-8-to-13-years-261126011708
 https://www.naukri.com/job-listings-financial-analyst-spinebiz-gurugram-4-to-6-years-261026013596
+https://www.naukri.com/job-listings-financial-analyst-structure-health-formerly-cotiviti-hyderabad-2-to-5-years-221226033333
 https://www.naukri.com/job-listings-financial-analyst-struggler-s-stop-gurugram-1-to-4-years-041226010078
 https://www.naukri.com/job-listings-financial-analyst-supreme-facility-management-pimpri-chinchwad-pune-5-to-10-years-041226012414
 https://www.naukri.com/job-listings-financial-analyst-swift-roadways-mumbai-1-to-2-years-071226016855
@@ -4145,6 +4155,7 @@ https://www.naukri.com/job-listings-sr-analyst-i-audit-compliance-shashwath-solu
 https://www.naukri.com/job-listings-sr-analyst-i-cyber-defense-invesco-hyderabad-pvt-ltd-hyderabad-9-to-11-years-081226911534
 https://www.naukri.com/job-listings-sr-analyst-iga-and-pam-multi-recruit-gurugram-5-to-8-years-171226016094
 https://www.naukri.com/job-listings-sr-analyst-ii-finance-business-partner-shashwath-solution-pune-6-to-10-years-141226915362
+https://www.naukri.com/job-listings-sr-analyst-indirect-tax-north-america-canada-unique-occupational-services-uos-bengaluru-4-to-9-years-221226033897
 https://www.naukri.com/job-listings-sr-analyst-infra-security-lead-shashwath-solution-noida-5-to-8-years-031226931365
 https://www.naukri.com/job-listings-sr-analyst-infra-security-lead-shashwath-solution-noida-5-to-8-years-141226914733
 https://www.naukri.com/job-listings-sr-analyst-infra-security-lead-shashwath-solution-pune-1-to-2-years-031226934098
