@@ -136,6 +136,7 @@ https://de.indeed.com/viewjob?jk=f73f7633fb2cd0f9
 https://de.indeed.com/viewjob?jk=f832785a5d853f5a
 https://de.indeed.com/viewjob?jk=f8a56a3f9edae387
 https://de.indeed.com/viewjob?jk=feae71ae5894e654
+https://de.indeed.com/viewjob?jk=ffef04480343a4eb
 https://ie.indeed.com/viewjob?jk=0093dbe210769633
 https://ie.indeed.com/viewjob?jk=00947d306f80cb4d
 https://ie.indeed.com/viewjob?jk=01062ddc825d1ed9
@@ -414,6 +415,7 @@ https://in.indeed.com/viewjob?jk=0c94e853a770960c
 https://in.indeed.com/viewjob?jk=0ce2cd4646a73791
 https://in.indeed.com/viewjob?jk=0cf4e29f381a8e0e
 https://in.indeed.com/viewjob?jk=0d409318c0fcb8ba
+https://in.indeed.com/viewjob?jk=0d78f0ac8e61064a
 https://in.indeed.com/viewjob?jk=0da15ab497c9d627
 https://in.indeed.com/viewjob?jk=0dcbd6eb709b5e3d
 https://in.indeed.com/viewjob?jk=0ddaaf25bbfe4df6
@@ -1461,6 +1463,7 @@ https://in.indeed.com/viewjob?jk=b39f8c8606c76b5e
 https://in.indeed.com/viewjob?jk=b39f8cda7d5698b7
 https://in.indeed.com/viewjob?jk=b39fbd32ca4de7f2
 https://in.indeed.com/viewjob?jk=b41902ea0e3c642d
+https://in.indeed.com/viewjob?jk=b44431f6f7b07793
 https://in.indeed.com/viewjob?jk=b460dd38df983c01
 https://in.indeed.com/viewjob?jk=b485c74df951b942
 https://in.indeed.com/viewjob?jk=b4aa862f6f666d41
@@ -2163,6 +2166,7 @@ https://www.naukri.com/job-listings-analyst-rnstdeos-bengaluru-1-to-4-years-2112
 https://www.naukri.com/job-listings-analyst-salesforce-developer-upl-limited-pune-5-to-9-years-191226011195
 https://www.naukri.com/job-listings-analyst-senior-analyst-compensation-total-rewards-trustklub-consulting-delhi-ncr-5-to-10-years-151226011619
 https://www.naukri.com/job-listings-analyst-senior-analyst-entrust-software-services-chennai-1-to-4-years-091226054112
+https://www.naukri.com/job-listings-analyst-senior-analyst-food-antibiotics-intertek-gurugram-1-to-3-years-060326032415
 https://www.naukri.com/job-listings-analyst-senior-analyst-food-antibiotics-intertek-gurugram-3-to-4-years-060326032415
 https://www.naukri.com/job-listings-analyst-senior-analyst-in-rcm-for-us-health-care-r1-rcm-noida-gurugram-0-to-4-years-181226020900
 https://www.naukri.com/job-listings-analyst-senior-analyst-mancer-consulting-services-gurugram-3-to-8-years-211226023839
