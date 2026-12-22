@@ -519,6 +519,7 @@ https://in.indeed.com/viewjob?jk=01a3217423e14fc7
 https://in.indeed.com/viewjob?jk=01a962dda145a8b6
 https://in.indeed.com/viewjob?jk=01cdc0b44536f262
 https://in.indeed.com/viewjob?jk=01db0b1f8adf5e68
+https://in.indeed.com/viewjob?jk=01ee691d308ceffc
 https://in.indeed.com/viewjob?jk=0274255168a91662
 https://in.indeed.com/viewjob?jk=02a21fa6111b5ac7
 https://in.indeed.com/viewjob?jk=02f8ca55f78675ba
@@ -750,6 +751,7 @@ https://in.indeed.com/viewjob?jk=3215c1d0a48e0543
 https://in.indeed.com/viewjob?jk=3229f60ce251e8b3
 https://in.indeed.com/viewjob?jk=328307ff2e681968
 https://in.indeed.com/viewjob?jk=3284d4730887c91d
+https://in.indeed.com/viewjob?jk=329a664f3be0f8a9
 https://in.indeed.com/viewjob?jk=329f4f04250ded53
 https://in.indeed.com/viewjob?jk=32ab27495d714c1c
 https://in.indeed.com/viewjob?jk=32fad93eb281d6b5
@@ -818,6 +820,7 @@ https://in.indeed.com/viewjob?jk=3df94fad36d49637
 https://in.indeed.com/viewjob?jk=3e26e7116485911d
 https://in.indeed.com/viewjob?jk=3e367df803a41326
 https://in.indeed.com/viewjob?jk=3e5ac4a32847f379
+https://in.indeed.com/viewjob?jk=3e707e192e36a6eb
 https://in.indeed.com/viewjob?jk=3ea50ee08913aaf5
 https://in.indeed.com/viewjob?jk=3ef4ae3a9cb4cda4
 https://in.indeed.com/viewjob?jk=3f18fa9ab66047cf
@@ -947,6 +950,7 @@ https://in.indeed.com/viewjob?jk=5a4b5152032bc407
 https://in.indeed.com/viewjob?jk=5a5320d4098a1b6d
 https://in.indeed.com/viewjob?jk=5bb5c0a7f34b1e40
 https://in.indeed.com/viewjob?jk=5bb815c1c30ba13e
+https://in.indeed.com/viewjob?jk=5bcf6f7d2a3b6386
 https://in.indeed.com/viewjob?jk=5bf3449dafd493bd
 https://in.indeed.com/viewjob?jk=5c025e3cef5efe6b
 https://in.indeed.com/viewjob?jk=5c2f42211f610825
@@ -975,6 +979,7 @@ https://in.indeed.com/viewjob?jk=6104c30d4f6c8562
 https://in.indeed.com/viewjob?jk=6119d132f073fe68
 https://in.indeed.com/viewjob?jk=613ef9ee5026b918
 https://in.indeed.com/viewjob?jk=61d1aaf2f60fd4a6
+https://in.indeed.com/viewjob?jk=61d1b0f9c0b6364e
 https://in.indeed.com/viewjob?jk=61dac350527b91ed
 https://in.indeed.com/viewjob?jk=620f0d8f42c1a433
 https://in.indeed.com/viewjob?jk=6295cdb5242424a4
@@ -987,6 +992,7 @@ https://in.indeed.com/viewjob?jk=665592c3e5adf285
 https://in.indeed.com/viewjob?jk=6665c50591add453
 https://in.indeed.com/viewjob?jk=6668d66c6dded88e
 https://in.indeed.com/viewjob?jk=6676e9b8199c76b8
+https://in.indeed.com/viewjob?jk=66bf72391f9805b4
 https://in.indeed.com/viewjob?jk=6737800650c0b4f4
 https://in.indeed.com/viewjob?jk=675bcb4de84f1b22
 https://in.indeed.com/viewjob?jk=676d279851e8edda
@@ -1431,6 +1437,7 @@ https://in.indeed.com/viewjob?jk=b6c9f61e82fda594
 https://in.indeed.com/viewjob?jk=b6eede4ccc7f3d65
 https://in.indeed.com/viewjob?jk=b6efa054ad4240e5
 https://in.indeed.com/viewjob?jk=b737094f3f9ef566
+https://in.indeed.com/viewjob?jk=b79dbedfe2f09f3d
 https://in.indeed.com/viewjob?jk=b7eabffe0bb24e0e
 https://in.indeed.com/viewjob?jk=b7fd3e779691df76
 https://in.indeed.com/viewjob?jk=b89393419de0629d
@@ -1752,6 +1759,7 @@ https://in.indeed.com/viewjob?jk=f7bfb021751a60d6
 https://in.indeed.com/viewjob?jk=f7c3de9cdd06f601
 https://in.indeed.com/viewjob?jk=f8d009250174bc15
 https://in.indeed.com/viewjob?jk=f91ffd69985df56b
+https://in.indeed.com/viewjob?jk=f92c9e6b850a7a33
 https://in.indeed.com/viewjob?jk=f986b1fda46a4ae1
 https://in.indeed.com/viewjob?jk=f9d01c05487ad367
 https://in.indeed.com/viewjob?jk=f9f3a327374de54a
@@ -2117,6 +2125,7 @@ https://www.naukri.com/job-listings-business-analyst-accenture-solutions-pvt-ltd
 https://www.naukri.com/job-listings-business-analyst-accenture-solutions-pvt-ltd-pune-5-to-10-years-171226920441
 https://www.naukri.com/job-listings-business-analyst-accenture-solutions-pvt-ltd-pune-5-to-10-years-211226915429
 https://www.naukri.com/job-listings-business-analyst-access-healthcare-chennai-4-to-6-years-011226012958
+https://www.naukri.com/job-listings-business-analyst-accion-labs-pune-bengaluru-mumbai-all-areas-10-to-15-years-221226022220
 https://www.naukri.com/job-listings-business-analyst-accion-labs-pune-bengaluru-mumbai-all-areas-7-to-14-years-141226010511
 https://www.naukri.com/job-listings-business-analyst-accion-labs-pune-bengaluru-mumbai-all-areas-7-to-15-years-211226011011
 https://www.naukri.com/job-listings-business-analyst-accion-labs-pune-bengaluru-mumbai-all-areas-7-to-15-years-221226018445
@@ -3110,6 +3119,7 @@ https://www.naukri.com/job-listings-product-manager-kotak-mahindra-bank-mumbai-a
 https://www.naukri.com/job-listings-product-manager-krayr-solutions-hyderabad-3-to-8-years-041226021731
 https://www.naukri.com/job-listings-product-manager-krayr-solutions-hyderabad-6-to-11-years-041226021731
 https://www.naukri.com/job-listings-product-manager-kyc-onboarding-mobikwik-gurugram-3-to-5-years-181226012186
+https://www.naukri.com/job-listings-product-manager-laboratory-instruments-remi-elektrotechnik-mumbai-all-areas-10-to-15-years-221226022226
 https://www.naukri.com/job-listings-product-manager-law-cl-educate-delhi-ncr-0-to-5-years-031226018769
 https://www.naukri.com/job-listings-product-manager-linux-laboratories-chennai-3-to-7-years-171226010111
 https://www.naukri.com/job-listings-product-manager-livspace-bengaluru-2-to-6-years-181226025834
