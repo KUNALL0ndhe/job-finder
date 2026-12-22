@@ -119,6 +119,7 @@ https://de.indeed.com/viewjob?jk=deaba01a77c98ada
 https://de.indeed.com/viewjob?jk=e2397211173af778
 https://de.indeed.com/viewjob?jk=e43c8b99d6e39345
 https://de.indeed.com/viewjob?jk=e43f2de79822dfed
+https://de.indeed.com/viewjob?jk=e5f65b5a31aa7891
 https://de.indeed.com/viewjob?jk=e8b3bdf37c3dbe6b
 https://de.indeed.com/viewjob?jk=e921ddcdfd752076
 https://de.indeed.com/viewjob?jk=e99473646d681a45
@@ -244,6 +245,7 @@ https://ie.indeed.com/viewjob?jk=7ca728193e6455c6
 https://ie.indeed.com/viewjob?jk=7fc718e40e305b7d
 https://ie.indeed.com/viewjob?jk=80da3eaf4d4230ff
 https://ie.indeed.com/viewjob?jk=834209cfa33e29bc
+https://ie.indeed.com/viewjob?jk=83a72b869ec6fbc1
 https://ie.indeed.com/viewjob?jk=8458674632f94488
 https://ie.indeed.com/viewjob?jk=845ecbd62335772c
 https://ie.indeed.com/viewjob?jk=84f8773aa969f45f
@@ -1858,6 +1860,7 @@ https://nl.indeed.com/viewjob?jk=2304698aadbe686f
 https://nl.indeed.com/viewjob?jk=253b4eb8d8d24214
 https://nl.indeed.com/viewjob?jk=263b66a526036cf6
 https://nl.indeed.com/viewjob?jk=2659b0f71e933e8c
+https://nl.indeed.com/viewjob?jk=27f9ecc60d091934
 https://nl.indeed.com/viewjob?jk=289c0f705573c36f
 https://nl.indeed.com/viewjob?jk=2dac143fefb1c091
 https://nl.indeed.com/viewjob?jk=31a71250eabc1bc7
@@ -2399,6 +2402,7 @@ https://www.naukri.com/job-listings-consumer-shop-insights-assoc-analyst-pepsico
 https://www.naukri.com/job-listings-content-analyst-female-sai-placement-vadodara-0-to-2-years-291026030906
 https://www.naukri.com/job-listings-content-analyst-talent-corner-hr-services-new-delhi-1-to-5-years-060726029476
 https://www.naukri.com/job-listings-content-development-senior-analyst-accenture-solutions-pvt-ltd-mumbai-5-to-8-years-111226920627
+https://www.naukri.com/job-listings-contract-learning-project-analyst-part-time-remote-india-o-infopro-learning-delhi-0-to-5-years-221226001847
 https://www.naukri.com/job-listings-contract-senior-analyst-nrr-4444-accenture-solutions-pvt-ltd-bengaluru-2-to-7-years-151226933425
 https://www.naukri.com/job-listings-control-reporting-asst-analyst-pepsico-global-business-services-india-llp-gurugram-1-to-3-years-051126911139
 https://www.naukri.com/job-listings-controllership-analyst-accenture-solutions-pvt-ltd-pune-3-to-5-years-301126912441
