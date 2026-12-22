@@ -543,6 +543,7 @@ https://in.indeed.com/viewjob?jk=076e2c9ec9ab0fc9
 https://in.indeed.com/viewjob?jk=07b0a7855b976823
 https://in.indeed.com/viewjob?jk=07f95e822b1759c7
 https://in.indeed.com/viewjob?jk=08424ce690729ede
+https://in.indeed.com/viewjob?jk=084b60dd22076647
 https://in.indeed.com/viewjob?jk=089b60161803f40a
 https://in.indeed.com/viewjob?jk=08a2f4b7b3a1ae2e
 https://in.indeed.com/viewjob?jk=08b0c2851aa8eacd
@@ -797,6 +798,7 @@ https://in.indeed.com/viewjob?jk=3b6ade908a3a2de1
 https://in.indeed.com/viewjob?jk=3b7c77de5887f9ca
 https://in.indeed.com/viewjob?jk=3bc0a617d7bd32e9
 https://in.indeed.com/viewjob?jk=3bf708cd8cbb6dcf
+https://in.indeed.com/viewjob?jk=3c1599210ae18a6c
 https://in.indeed.com/viewjob?jk=3c5fa745a3aadd91
 https://in.indeed.com/viewjob?jk=3c73066b41b57826
 https://in.indeed.com/viewjob?jk=3cb9cc24e795a555
@@ -1369,6 +1371,7 @@ https://in.indeed.com/viewjob?jk=abe20b561c75ca6a
 https://in.indeed.com/viewjob?jk=abe6e4dacdc9213f
 https://in.indeed.com/viewjob?jk=ac18eeff3b0c2578
 https://in.indeed.com/viewjob?jk=ac298ac1ac3e6cfc
+https://in.indeed.com/viewjob?jk=ac301fcf1b4e9ab8
 https://in.indeed.com/viewjob?jk=ac43a274cd6d47b1
 https://in.indeed.com/viewjob?jk=ac5668a8974cf683
 https://in.indeed.com/viewjob?jk=ac5b3d7d5e629ef3
@@ -2255,6 +2258,7 @@ https://www.naukri.com/job-listings-business-analyst-freshers-orcapod-consulting
 https://www.naukri.com/job-listings-business-analyst-functional-analyst-ltm-noida-gurugram-bengaluru-5-to-8-years-281126015988
 https://www.naukri.com/job-listings-business-analyst-gl-mizuho-global-services-chennai-11-to-16-years-031226014527
 https://www.naukri.com/job-listings-business-analyst-global-payplus-gpp-freelancer-pune-bengaluru-5-to-8-years-081226021085
+https://www.naukri.com/job-listings-business-analyst-goodwillz-galaxy-mumbai-4-to-7-years-221226010667
 https://www.naukri.com/job-listings-business-analyst-guidewire-claim-centre-integration-shashwath-solution-noida-10-to-14-years-031226933245
 https://www.naukri.com/job-listings-business-analyst-guidewire-claim-centre-integration-shashwath-solution-noida-3-to-8-years-031226930891
 https://www.naukri.com/job-listings-business-analyst-guidewire-claim-centre-integration-shashwath-solution-noida-3-to-8-years-141226914799
@@ -2469,6 +2473,7 @@ https://www.naukri.com/job-listings-business-analyst-servicenow-itsm-cmdb-itam-r
 https://www.naukri.com/job-listings-business-analyst-servicenow-itsm-cmdb-itam-reve-cloud-inc-bengaluru-bengaluru-5-to-8-years-261126917212
 https://www.naukri.com/job-listings-business-analyst-servicenow-nlb-services-noida-5-to-10-years-011226013932
 https://www.naukri.com/job-listings-business-analyst-settlements-turtix-digital-solutions-mumbai-7-to-10-years-021226014286
+https://www.naukri.com/job-listings-business-analyst-sg-analytics-bengaluru-5-to-7-years-221226009842
 https://www.naukri.com/job-listings-business-analyst-sg-india-bengaluru-8-to-12-years-300926009795
 https://www.naukri.com/job-listings-business-analyst-shashwath-solution-noida-2-to-3-years-031226933248
 https://www.naukri.com/job-listings-business-analyst-shashwath-solution-pune-0-to-2-years-041226927435
@@ -3527,6 +3532,7 @@ https://www.naukri.com/job-listings-senior-product-manager-technical-zinnia-digi
 https://www.naukri.com/job-listings-senior-product-manager-telecom-energy-experience-sitetracker-bengaluru-7-to-12-years-181226031153
 https://www.naukri.com/job-listings-senior-product-manager-u-s-bancorp-india-private-limited-chennai-10-to-13-years-151226932328
 https://www.naukri.com/job-listings-senior-product-manager-value-based-care-analytics-athenahealth-technology-private-limited-bengaluru-10-to-15-years-171226928768
+https://www.naukri.com/job-listings-senior-product-manager-visa-consolidated-support-services-india-pvt-ltd-bengaluru-8-to-13-years-221226910767
 https://www.naukri.com/job-listings-senior-product-manager-wabtec-corporation-hosur-15-to-20-years-171226016907
 https://www.naukri.com/job-listings-senior-product-manager-wells-fargo-international-solutions-private-ltd-bengaluru-4-to-9-years-021226913011
 https://www.naukri.com/job-listings-senior-product-manager-wockhardt-mumbai-4-to-10-years-091226002954

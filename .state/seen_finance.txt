@@ -78,6 +78,7 @@ https://de.indeed.com/viewjob?jk=8de25db2eec7f69b
 https://de.indeed.com/viewjob?jk=8f7ae1b26b5c5416
 https://de.indeed.com/viewjob?jk=9014c1861d5b55a4
 https://de.indeed.com/viewjob?jk=9210550a9fce2147
+https://de.indeed.com/viewjob?jk=9291d6bdca63182a
 https://de.indeed.com/viewjob?jk=94725b04b7244b24
 https://de.indeed.com/viewjob?jk=94dd0d067cd36259
 https://de.indeed.com/viewjob?jk=963f64c548931d8b
@@ -443,6 +444,7 @@ https://in.indeed.com/viewjob?jk=122f3be7ee1df21e
 https://in.indeed.com/viewjob?jk=1237cf919efa92f9
 https://in.indeed.com/viewjob?jk=124184b5cd75ea59
 https://in.indeed.com/viewjob?jk=126093cc56969b6a
+https://in.indeed.com/viewjob?jk=1268e1cc78f016b8
 https://in.indeed.com/viewjob?jk=1285b9bb0927178c
 https://in.indeed.com/viewjob?jk=128c4bfc5fe74203
 https://in.indeed.com/viewjob?jk=12a3db433a1cc7e3
@@ -3775,6 +3777,7 @@ https://www.naukri.com/job-listings-senior-analyst-mumbai-nangia-co-mumbai-all-a
 https://www.naukri.com/job-listings-senior-analyst-nav-reconciliation-eclerx-navi-mumbai-1-to-3-years-071226009420
 https://www.naukri.com/job-listings-senior-analyst-navsan-hyderabad-8-to-13-years-161226020247
 https://www.naukri.com/job-listings-senior-analyst-nlb-services-noida-gurugram-delhi-ncr-1-to-6-years-141226003011
+https://www.naukri.com/job-listings-senior-analyst-operational-excellence-green-belt-kiash-solution-vadodara-3-to-5-years-231026033750
 https://www.naukri.com/job-listings-senior-analyst-operations-performance-analytics-united-airlines-gurugram-4-to-8-years-171226026254
 https://www.naukri.com/job-listings-senior-analyst-ormg-hdfc-bank-limited-mumbai-0-to-1-years-211226002027
 https://www.naukri.com/job-listings-senior-analyst-otm-spotshine-consulting-delhi-hyderabad-8-to-12-years-251126027284
