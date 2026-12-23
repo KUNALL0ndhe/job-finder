@@ -301,6 +301,7 @@ https://de.indeed.com/viewjob?jk=bb7153e69487a06a
 https://de.indeed.com/viewjob?jk=bd086c7606347b3a
 https://de.indeed.com/viewjob?jk=bd67f08a6430170d
 https://de.indeed.com/viewjob?jk=bdf38cfd56c81fa5
+https://de.indeed.com/viewjob?jk=be0d993a99818936
 https://de.indeed.com/viewjob?jk=be6c2a2a5f6364cc
 https://de.indeed.com/viewjob?jk=be922fc468ffa599
 https://de.indeed.com/viewjob?jk=bf1d8486f0e99447
@@ -314,6 +315,7 @@ https://de.indeed.com/viewjob?jk=c147066b93ead674
 https://de.indeed.com/viewjob?jk=c21f277a73e20804
 https://de.indeed.com/viewjob?jk=c2424bc7a6e88f49
 https://de.indeed.com/viewjob?jk=c2a78dda41bf7e9a
+https://de.indeed.com/viewjob?jk=c2ad81a749ea54c7
 https://de.indeed.com/viewjob?jk=c2aef9a45ef3a1f3
 https://de.indeed.com/viewjob?jk=c2eb4b2283802cc4
 https://de.indeed.com/viewjob?jk=c2f521c4fa191bae
@@ -1761,6 +1763,7 @@ https://in.indeed.com/viewjob?jk=e7e779a188d75f77
 https://in.indeed.com/viewjob?jk=e82fe926bdf48ee7
 https://in.indeed.com/viewjob?jk=e89a8ad73dc3085f
 https://in.indeed.com/viewjob?jk=e89b91d7bdd784ab
+https://in.indeed.com/viewjob?jk=e9125820d7e84b2a
 https://in.indeed.com/viewjob?jk=e91e8ece9e6c6fc2
 https://in.indeed.com/viewjob?jk=e9272f80a96456ff
 https://in.indeed.com/viewjob?jk=e9706905cb547f0c
@@ -2027,6 +2030,7 @@ https://nl.indeed.com/viewjob?jk=a21503f7e2d47cbd
 https://nl.indeed.com/viewjob?jk=a2ab307e6453aa53
 https://nl.indeed.com/viewjob?jk=a31a061b69a1f6cb
 https://nl.indeed.com/viewjob?jk=a3c50176da00204c
+https://nl.indeed.com/viewjob?jk=a4ac0516ab924605
 https://nl.indeed.com/viewjob?jk=a5681e0e9eab15c9
 https://nl.indeed.com/viewjob?jk=a63b5d51e1bd2290
 https://nl.indeed.com/viewjob?jk=a72544dc43c96d57
@@ -2865,6 +2869,7 @@ https://www.naukri.com/job-listings-hcl-tech-product-owner-hcltech-noida-7-to-12
 https://www.naukri.com/job-listings-head-product-management-impelsys-bengaluru-15-to-22-years-171226034250
 https://www.naukri.com/job-listings-healthcare-business-analyst-cognizant-chennai-coimbatore-bengaluru-6-to-11-years-031226023888
 https://www.naukri.com/job-listings-healthcare-business-analyst-functional-consultant-cognizant-pune-chennai-bengaluru-5-to-10-years-081226049183
+https://www.naukri.com/job-listings-healthcare-business-analyst-qualitest-hyderabad-chennai-bengaluru-7-to-12-years-231226032333
 https://www.naukri.com/job-listings-healthcare-business-analyst-senior-associate-pwc-acceleration-center-india-hyderabad-pune-bengaluru-4-to-8-years-021226018824
 https://www.naukri.com/job-listings-hiring-business-analyst-need-candidates-from-service-based-company-technorucs-chennai-4-to-6-years-010726008698
 https://www.naukri.com/job-listings-hiring-for-business-analyst-domain-hcltech-hyderabad-chennai-bengaluru-5-to-10-years-171226027285
