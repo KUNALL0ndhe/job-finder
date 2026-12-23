@@ -276,6 +276,7 @@ https://ie.indeed.com/viewjob?jk=90eeac080ecb6677
 https://ie.indeed.com/viewjob?jk=9251b43dc09537c0
 https://ie.indeed.com/viewjob?jk=93c60d943df12df9
 https://ie.indeed.com/viewjob?jk=9722587f7d64de80
+https://ie.indeed.com/viewjob?jk=99da24f6634dfdcf
 https://ie.indeed.com/viewjob?jk=9a79d3332a2d49b2
 https://ie.indeed.com/viewjob?jk=9b25f87a326100cd
 https://ie.indeed.com/viewjob?jk=9b859a3d60203f1b
@@ -741,6 +742,7 @@ https://in.indeed.com/viewjob?jk=3b567ad9f7961622
 https://in.indeed.com/viewjob?jk=3b7ca517139caee9
 https://in.indeed.com/viewjob?jk=3b9702be40cc77ad
 https://in.indeed.com/viewjob?jk=3ba42c54de540d94
+https://in.indeed.com/viewjob?jk=3ba699d546c4b917
 https://in.indeed.com/viewjob?jk=3be2013d6146589b
 https://in.indeed.com/viewjob?jk=3bee11d98c334fe7
 https://in.indeed.com/viewjob?jk=3c0db6f338eda211
@@ -1186,6 +1188,7 @@ https://in.indeed.com/viewjob?jk=8136125cd75ddcff
 https://in.indeed.com/viewjob?jk=8143906161075c5f
 https://in.indeed.com/viewjob?jk=81674d078807f73c
 https://in.indeed.com/viewjob?jk=8174cdd56849f2fd
+https://in.indeed.com/viewjob?jk=8198113f68f6f5c9
 https://in.indeed.com/viewjob?jk=819d2b91bf4fa734
 https://in.indeed.com/viewjob?jk=81aefff795733e45
 https://in.indeed.com/viewjob?jk=81d38f623cad990f
@@ -1454,6 +1457,7 @@ https://in.indeed.com/viewjob?jk=aaa627ce1d5ccb2c
 https://in.indeed.com/viewjob?jk=aab65da6b58dd302
 https://in.indeed.com/viewjob?jk=ab2c6d6adb8e82c2
 https://in.indeed.com/viewjob?jk=ab401540003ad679
+https://in.indeed.com/viewjob?jk=ab5e8996768e9dc2
 https://in.indeed.com/viewjob?jk=ab89d883a45b855f
 https://in.indeed.com/viewjob?jk=abb9f54e6a664d5d
 https://in.indeed.com/viewjob?jk=abf457a19266a745
@@ -1617,6 +1621,7 @@ https://in.indeed.com/viewjob?jk=c37bac88be13d68b
 https://in.indeed.com/viewjob?jk=c39147a678618c68
 https://in.indeed.com/viewjob?jk=c394e1e4e0531242
 https://in.indeed.com/viewjob?jk=c39befe7cb3eff0f
+https://in.indeed.com/viewjob?jk=c3c5f51ac9a347bb
 https://in.indeed.com/viewjob?jk=c3e2c86e5a44c57c
 https://in.indeed.com/viewjob?jk=c3ead18ad5815674
 https://in.indeed.com/viewjob?jk=c4534514db61e472
@@ -1889,6 +1894,7 @@ https://in.indeed.com/viewjob?jk=f446546ed07c9f6b
 https://in.indeed.com/viewjob?jk=f45196040af8b06a
 https://in.indeed.com/viewjob?jk=f49ac0a8d569b4e0
 https://in.indeed.com/viewjob?jk=f4b1bf0f7cec985b
+https://in.indeed.com/viewjob?jk=f4c212f31198e1ae
 https://in.indeed.com/viewjob?jk=f4d91b6d18688dc7
 https://in.indeed.com/viewjob?jk=f595f870d27b92aa
 https://in.indeed.com/viewjob?jk=f5b7d184f0f4d81a
@@ -2051,6 +2057,7 @@ https://nl.indeed.com/viewjob?jk=f1889299e2823d34
 https://nl.indeed.com/viewjob?jk=f5891ec096e63e44
 https://nl.indeed.com/viewjob?jk=fc999a23b511c4d6
 https://nl.indeed.com/viewjob?jk=feaa6397f7ab6cf7
+https://nl.indeed.com/viewjob?jk=ff59ccb64a2d2c0a
 https://www.naukri.com/job-listings-aadc-industry-function-ai-data-cdi-analyst-accenture-solutions-pvt-ltd-gurugram-4-to-9-years-091226917059
 https://www.naukri.com/job-listings-aadc-industry-function-ai-data-pe-sr-analyst-accenture-solutions-pvt-ltd-hyderabad-5-to-8-years-041226923405
 https://www.naukri.com/job-listings-aadc-industry-function-ai-data-pe-sr-analyst-accenture-solutions-pvt-ltd-mumbai-4-to-9-years-091226914804
@@ -3837,6 +3844,7 @@ https://www.naukri.com/job-listings-sales-prog-incentive-mgmt-sr-analyst-accentu
 https://www.naukri.com/job-listings-sales-prog-incentive-mgmt-sr-analyst-accenture-solutions-pvt-ltd-gurugram-5-to-8-years-171226920156
 https://www.naukri.com/job-listings-sales-prog-incentive-mgmt-sr-analyst-accenture-solutions-pvt-ltd-gurugram-5-to-8-years-221226915163
 https://www.naukri.com/job-listings-sales-prog-incentive-mgmt-sr-analyst-inc-accenture-solutions-pvt-ltd-gurugram-5-to-8-years-041226923691
+https://www.naukri.com/job-listings-sales-quality-analyst-regalix-bengaluru-4-to-9-years-231226031085
 https://www.naukri.com/job-listings-sales-quality-analyst-regalix-bengaluru-5-to-10-years-041226032021
 https://www.naukri.com/job-listings-sales-support-executive-sbi-securities-sbicap-securities-navi-mumbai-1-to-5-years-111126023791
 https://www.naukri.com/job-listings-sam-senior-analyst-accenture-solutions-pvt-ltd-bengaluru-2-to-5-years-151226922986
