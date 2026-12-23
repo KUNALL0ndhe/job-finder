@@ -82,6 +82,7 @@ https://de.indeed.com/viewjob?jk=9210550a9fce2147
 https://de.indeed.com/viewjob?jk=9291d6bdca63182a
 https://de.indeed.com/viewjob?jk=94725b04b7244b24
 https://de.indeed.com/viewjob?jk=94dd0d067cd36259
+https://de.indeed.com/viewjob?jk=954fdc831578ed43
 https://de.indeed.com/viewjob?jk=963f64c548931d8b
 https://de.indeed.com/viewjob?jk=9a57fc29605272b1
 https://de.indeed.com/viewjob?jk=a0276b955701ffc7
@@ -2030,6 +2031,7 @@ https://www.naukri.com/job-listings-aadc-industry-function-ai-data-product-engin
 https://www.naukri.com/job-listings-accounting-analyst-excel-financial-reporting-conduent-bengaluru-3-to-8-years-271126924147
 https://www.naukri.com/job-listings-accounting-and-finance-analyst-payglocal-pune-1-to-3-years-261126038088
 https://www.naukri.com/job-listings-accounting-and-reporting-analyst-abb-india-limited-bengaluru-0-to-2-years-031226011795
+https://www.naukri.com/job-listings-accounting-and-reporting-analyst-abb-india-limited-bengaluru-0-to-2-years-231226010366
 https://www.naukri.com/job-listings-accounting-and-reporting-analyst-accounts-payable-abb-india-limited-bengaluru-0-to-2-years-041226008867
 https://www.naukri.com/job-listings-accounting-and-reporting-analyst-general-accounting-abb-india-limited-bengaluru-5-to-8-years-111226017649
 https://www.naukri.com/job-listings-accounting-and-reporting-sr-analyst-abb-india-limited-bengaluru-5-to-8-years-011226031555
@@ -2543,6 +2545,7 @@ https://www.naukri.com/job-listings-credit-analyst-commercial-banking-sme-pegasu
 https://www.naukri.com/job-listings-credit-analyst-corporates-crisil-limited-pune-1-to-3-years-011226031635
 https://www.naukri.com/job-listings-credit-analyst-corteva-hyderabad-3-to-6-years-211226010619
 https://www.naukri.com/job-listings-credit-analyst-credit-estimates-crisil-limited-pune-1-to-3-years-011226031635
+https://www.naukri.com/job-listings-credit-analyst-credit-underwriter-financial-institution-hyderabad-black-turtle-hyderabad-10-to-18-years-030926033313
 https://www.naukri.com/job-listings-credit-analyst-crisil-limited-pune-1-to-3-years-111226022427
 https://www.naukri.com/job-listings-credit-analyst-crisil-pune-1-to-3-years-021226013270
 https://www.naukri.com/job-listings-credit-analyst-digital-lending-anupam-finserv-limited-mumbai-all-areas-0-to-2-years-211226013294
@@ -2554,6 +2557,7 @@ https://www.naukri.com/job-listings-credit-analyst-kornferry-pune-2-to-6-years-3
 https://www.naukri.com/job-listings-credit-analyst-kotak-mahindra-bank-delhi-ncr-mumbai-all-areas-0-to-7-years-061126012720
 https://www.naukri.com/job-listings-credit-analyst-leveraged-finance-symphoni-hr-mumbai-2-to-5-years-181226023783
 https://www.naukri.com/job-listings-credit-analyst-non-banking-finance-company-nbfc-premier-consultants-mumbai-all-areas-4-to-9-years-211226006545
+https://www.naukri.com/job-listings-credit-analyst-novotree-minds-consulting-mumbai-ahmedabad-delhi-ncr-7-to-12-years-231226010268
 https://www.naukri.com/job-listings-credit-analyst-project-finance-infra-finance-1-years-pune-hybrid-crescendo-global-leadership-hiring-india-pune-1-to-4-years-281126009668
 https://www.naukri.com/job-listings-credit-analyst-project-finance-infrastructure-middle-office-management-2000-placements-and-recruitments-chennai-mumbai-all-areas-9-to-14-years-031226048410
 https://www.naukri.com/job-listings-credit-analyst-raiders-hunt-india-delhi-ncr-1-to-4-years-181226014651
@@ -2954,6 +2958,7 @@ https://www.naukri.com/job-listings-financial-planning-analyst-the-glove-hyderab
 https://www.naukri.com/job-listings-financial-planning-analyst-think-people-solutions-hyderabad-bengaluru-6-to-11-years-301126001855
 https://www.naukri.com/job-listings-financial-planning-analyst-wipro-pune-3-to-6-years-021126011928
 https://www.naukri.com/job-listings-financial-planning-and-analysis-analyst-abb-india-limited-bengaluru-2-to-5-years-021226024151
+https://www.naukri.com/job-listings-financial-planning-and-analysis-analyst-albireo-gurugram-4-to-9-years-231226010637
 https://www.naukri.com/job-listings-financial-planning-and-analysis-analyst-undisclosed-recruiter-gurugram-2-to-5-years-011226032832
 https://www.naukri.com/job-listings-financial-planning-and-analysis-fpna-analyst-team-lead-manager-demographic-hr-services-new-delhi-gurugram-delhi-ncr-3-to-8-years-220926007277
 https://www.naukri.com/job-listings-financial-planning-and-analyst-crisil-pune-chennai-gurugram-5-to-10-years-271126022327
@@ -3899,6 +3904,7 @@ https://www.naukri.com/job-listings-senior-analyst-iam-sailpoint-developer-thryv
 https://www.naukri.com/job-listings-senior-analyst-imaginators-try-going-beyond-bengaluru-4-to-6-years-041226012118
 https://www.naukri.com/job-listings-senior-analyst-indirect-tax-hyderabad-bdo-india-hyderabad-1-to-4-years-131026023905
 https://www.naukri.com/job-listings-senior-analyst-infosys-limited-bengaluru-5-to-7-years-301026913833
+https://www.naukri.com/job-listings-senior-analyst-innovation-forecast-elanco-innovation-and-alliance-centre-bengaluru-5-to-8-years-231226010630
 https://www.naukri.com/job-listings-senior-analyst-insurance-operations-marsh-mclennan-pune-1-to-4-years-280826009498
 https://www.naukri.com/job-listings-senior-analyst-intercompany-accounting-novotree-minds-consulting-bengaluru-4-to-7-years-221226014192
 https://www.naukri.com/job-listings-senior-analyst-internal-audit-naukri-e-hire-bengaluru-6-to-11-years-301126019354
