@@ -1390,6 +1390,7 @@ https://in.indeed.com/viewjob?jk=9d7540661b3e7406
 https://in.indeed.com/viewjob?jk=9e16b109ca86ebf8
 https://in.indeed.com/viewjob?jk=9e337c1e216d379c
 https://in.indeed.com/viewjob?jk=9e4c09450b590ec9
+https://in.indeed.com/viewjob?jk=9e6b25aa6c4358f5
 https://in.indeed.com/viewjob?jk=9e96cb490aa8e12d
 https://in.indeed.com/viewjob?jk=9f241cbc9fd80e84
 https://in.indeed.com/viewjob?jk=9f294cc07d4060c9
@@ -2064,6 +2065,7 @@ https://nl.indeed.com/viewjob?jk=c6039bf146fc4a25
 https://nl.indeed.com/viewjob?jk=ca5e93ab7814f368
 https://nl.indeed.com/viewjob?jk=cd8a3b87be0963f9
 https://nl.indeed.com/viewjob?jk=cfcfb72194988541
+https://nl.indeed.com/viewjob?jk=d17bbbbca475b84c
 https://nl.indeed.com/viewjob?jk=d36a130eeb237b05
 https://nl.indeed.com/viewjob?jk=da18b050b70fe2ec
 https://nl.indeed.com/viewjob?jk=dd8b0c9c3ad2e1c5
@@ -2627,6 +2629,7 @@ https://www.naukri.com/job-listings-credit-analyst-project-finance-infrastructur
 https://www.naukri.com/job-listings-credit-analyst-raiders-hunt-india-delhi-ncr-1-to-4-years-181226014651
 https://www.naukri.com/job-listings-credit-analyst-skd-group-of-institutions-noida-ghaziabad-greater-noida-0-to-0-years-191226014693
 https://www.naukri.com/job-listings-credit-analyst-tap-invest-bengaluru-2-to-4-years-081226911436
+https://www.naukri.com/job-listings-credit-analyst-veadvisory-and-consultants-mumbai-all-areas-1-to-3-years-241226008108
 https://www.naukri.com/job-listings-credit-analyst-working-capital-chandigarh-deputy-manager-manager-axis-bank-chandigarh-3-to-8-years-301026012554
 https://www.naukri.com/job-listings-credit-analyst-working-capital-chandigarh-manager-sr-manager-axis-bank-chandigarh-4-to-8-years-281026008032
 https://www.naukri.com/job-listings-credit-analyst-working-capital-chennai-madurai-ca-fresher-axis-bank-madurai-chennai-0-to-5-years-191126025636
