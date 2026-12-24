@@ -251,6 +251,7 @@ https://de.indeed.com/viewjob?jk=a14777f7f88adfd4
 https://de.indeed.com/viewjob?jk=a15b2f9320598bb4
 https://de.indeed.com/viewjob?jk=a1abcfc3d0251473
 https://de.indeed.com/viewjob?jk=a202a6a24c69830b
+https://de.indeed.com/viewjob?jk=a2de9c312f8a4082
 https://de.indeed.com/viewjob?jk=a3ad6e634f760eaa
 https://de.indeed.com/viewjob?jk=a3e7e8472268fa25
 https://de.indeed.com/viewjob?jk=a416fd117fd624bd
@@ -346,6 +347,7 @@ https://de.indeed.com/viewjob?jk=cb6a39f81b19c265
 https://de.indeed.com/viewjob?jk=cc6ac35c625ecc5c
 https://de.indeed.com/viewjob?jk=ccb87eb025282521
 https://de.indeed.com/viewjob?jk=cd03dd73431b04ca
+https://de.indeed.com/viewjob?jk=cdb2958441ec885b
 https://de.indeed.com/viewjob?jk=cde073e2b5fa02dc
 https://de.indeed.com/viewjob?jk=cdfe9f4024b1c8d2
 https://de.indeed.com/viewjob?jk=ced585467383e8b9
@@ -357,6 +359,7 @@ https://de.indeed.com/viewjob?jk=d081fd52518ee9c1
 https://de.indeed.com/viewjob?jk=d0c03a9cf17806ab
 https://de.indeed.com/viewjob?jk=d16424da10272e1e
 https://de.indeed.com/viewjob?jk=d1afdca389e773bb
+https://de.indeed.com/viewjob?jk=d229393c24b5e2c1
 https://de.indeed.com/viewjob?jk=d2a0f5c503154d8e
 https://de.indeed.com/viewjob?jk=d354f4d919336f43
 https://de.indeed.com/viewjob?jk=d3fe8bc9624560f1
@@ -2080,6 +2083,7 @@ https://nl.indeed.com/viewjob?jk=cdda2c08ded4c2e0
 https://nl.indeed.com/viewjob?jk=ceb2576694a1b35b
 https://nl.indeed.com/viewjob?jk=cefcf0a208fec692
 https://nl.indeed.com/viewjob?jk=d02d8fc916376492
+https://nl.indeed.com/viewjob?jk=d17bbbbca475b84c
 https://nl.indeed.com/viewjob?jk=d20af48340e87ea9
 https://nl.indeed.com/viewjob?jk=d2323f255be753d0
 https://nl.indeed.com/viewjob?jk=d27723229225614a
@@ -2607,6 +2611,7 @@ https://www.naukri.com/job-listings-business-analyst-product-analyst-page-indust
 https://www.naukri.com/job-listings-business-analyst-product-controlling-lucio-it-services-bengaluru-3-to-8-years-011226021935
 https://www.naukri.com/job-listings-business-analyst-product-management-photon-bengaluru-8-to-12-years-041226021968
 https://www.naukri.com/job-listings-business-analyst-product-management-photon-hyderabad-pune-chennai-8-to-12-years-041226021968
+https://www.naukri.com/job-listings-business-analyst-product-manager-supply-chain-warehouse-wms-tms-zend-consulting-services-mumbai-all-areas-6-to-11-years-241226008455
 https://www.naukri.com/job-listings-business-analyst-product-owner-anyworks-in-bengaluru-5-to-10-years-271126920331
 https://www.naukri.com/job-listings-business-analyst-product-owner-role-businessnext-noida-4-to-6-years-300724012119
 https://www.naukri.com/job-listings-business-analyst-project-lead-in-big-software-company-highrise-management-ahmedabad-4-to-9-years-021226051604
