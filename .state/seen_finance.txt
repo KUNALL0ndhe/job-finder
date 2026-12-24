@@ -1015,6 +1015,7 @@ https://in.indeed.com/viewjob?jk=5e091119f8747939
 https://in.indeed.com/viewjob?jk=5e30d13e378f7d4e
 https://in.indeed.com/viewjob?jk=5e6cf0b88d3ee517
 https://in.indeed.com/viewjob?jk=5e757110467dc710
+https://in.indeed.com/viewjob?jk=5e7f820371244b4c
 https://in.indeed.com/viewjob?jk=5eff68392f21ba9b
 https://in.indeed.com/viewjob?jk=5f385b0f0ca54042
 https://in.indeed.com/viewjob?jk=5f52d47af7cd330e
@@ -1368,6 +1369,7 @@ https://in.indeed.com/viewjob?jk=97d2b542204e0557
 https://in.indeed.com/viewjob?jk=9802fe94773ae900
 https://in.indeed.com/viewjob?jk=982e781843573424
 https://in.indeed.com/viewjob?jk=983e31ff9d155a3b
+https://in.indeed.com/viewjob?jk=984e36bb34f848f8
 https://in.indeed.com/viewjob?jk=985e51edc2c5ea96
 https://in.indeed.com/viewjob?jk=988aa4d15a10c231
 https://in.indeed.com/viewjob?jk=988bd1a78aed1ad2
@@ -2091,6 +2093,7 @@ https://nl.indeed.com/viewjob?jk=aa2116ba46d632b6
 https://nl.indeed.com/viewjob?jk=aaef19358b59f161
 https://nl.indeed.com/viewjob?jk=abc0112aa489147d
 https://nl.indeed.com/viewjob?jk=b03085e891fb201b
+https://nl.indeed.com/viewjob?jk=b4f92a139d6158d2
 https://nl.indeed.com/viewjob?jk=b50f908919cb65c0
 https://nl.indeed.com/viewjob?jk=b55dfecbb2f4ce26
 https://nl.indeed.com/viewjob?jk=be986152323bf146
@@ -2687,6 +2690,7 @@ https://www.naukri.com/job-listings-credit-analyst-novotree-minds-consulting-nav
 https://www.naukri.com/job-listings-credit-analyst-project-finance-infra-finance-1-years-pune-hybrid-crescendo-global-leadership-hiring-india-pune-1-to-4-years-281126009668
 https://www.naukri.com/job-listings-credit-analyst-project-finance-infrastructure-middle-office-management-2000-placements-and-recruitments-chennai-mumbai-all-areas-9-to-14-years-031226048410
 https://www.naukri.com/job-listings-credit-analyst-raiders-hunt-india-delhi-ncr-1-to-4-years-181226014651
+https://www.naukri.com/job-listings-credit-analyst-real-estate-astha-banerjee-bengaluru-5-to-10-years-241226028715
 https://www.naukri.com/job-listings-credit-analyst-skd-group-of-institutions-noida-ghaziabad-greater-noida-0-to-0-years-191226014693
 https://www.naukri.com/job-listings-credit-analyst-tap-invest-bengaluru-2-to-4-years-081226911436
 https://www.naukri.com/job-listings-credit-analyst-veadvisory-and-consultants-mumbai-all-areas-1-to-3-years-241226008108
