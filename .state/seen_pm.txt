@@ -40,6 +40,7 @@ https://de.indeed.com/viewjob?jk=1c2f5d90faa18a42
 https://de.indeed.com/viewjob?jk=1ca04898c037f31c
 https://de.indeed.com/viewjob?jk=1ca3f5050907c47b
 https://de.indeed.com/viewjob?jk=1d0d510ad21fa7d6
+https://de.indeed.com/viewjob?jk=1ee07f55cd2dd15d
 https://de.indeed.com/viewjob?jk=1f066de7f2a1efd2
 https://de.indeed.com/viewjob?jk=1f51378e13edd386
 https://de.indeed.com/viewjob?jk=1fdd0c4310c11f98
@@ -847,6 +848,7 @@ https://in.indeed.com/viewjob?jk=37e3d7426cb51388
 https://in.indeed.com/viewjob?jk=37fae87b7694bf03
 https://in.indeed.com/viewjob?jk=38832f8031a8743e
 https://in.indeed.com/viewjob?jk=3887e093752eb0e8
+https://in.indeed.com/viewjob?jk=38c9c7cbc37cd946
 https://in.indeed.com/viewjob?jk=3910c46baaa8b905
 https://in.indeed.com/viewjob?jk=3930816afbf851eb
 https://in.indeed.com/viewjob?jk=393f066fc51f684f
@@ -869,6 +871,7 @@ https://in.indeed.com/viewjob?jk=3b6ade908a3a2de1
 https://in.indeed.com/viewjob?jk=3b7c77de5887f9ca
 https://in.indeed.com/viewjob?jk=3bc0a617d7bd32e9
 https://in.indeed.com/viewjob?jk=3bf708cd8cbb6dcf
+https://in.indeed.com/viewjob?jk=3bf773da54c80d91
 https://in.indeed.com/viewjob?jk=3c1599210ae18a6c
 https://in.indeed.com/viewjob?jk=3c5fa745a3aadd91
 https://in.indeed.com/viewjob?jk=3c73066b41b57826
@@ -1578,6 +1581,7 @@ https://in.indeed.com/viewjob?jk=bec0823b8655fe05
 https://in.indeed.com/viewjob?jk=bedd73bfa84c573d
 https://in.indeed.com/viewjob?jk=beee6c3e58c43b82
 https://in.indeed.com/viewjob?jk=bef655d83be4df82
+https://in.indeed.com/viewjob?jk=bf02741c43f62285
 https://in.indeed.com/viewjob?jk=bf0a8f8015d8d3fe
 https://in.indeed.com/viewjob?jk=bf7aa2f3e655a97e
 https://in.indeed.com/viewjob?jk=bf989e1e33385f54
@@ -1651,6 +1655,7 @@ https://in.indeed.com/viewjob?jk=cb3abd6bf951d8f7
 https://in.indeed.com/viewjob?jk=cb522d3528c4ae30
 https://in.indeed.com/viewjob?jk=cb5f539139785c70
 https://in.indeed.com/viewjob?jk=cbd228ab7f181f4b
+https://in.indeed.com/viewjob?jk=cbebb1624dab6db6
 https://in.indeed.com/viewjob?jk=cc005a46ed6550af
 https://in.indeed.com/viewjob?jk=cc4254a5fb36e4ec
 https://in.indeed.com/viewjob?jk=cc4719427e56aadf
@@ -1906,6 +1911,7 @@ https://nl.indeed.com/viewjob?jk=0de86f6fdf26598a
 https://nl.indeed.com/viewjob?jk=0e2d47eefc4b4c01
 https://nl.indeed.com/viewjob?jk=0eeea6e422825588
 https://nl.indeed.com/viewjob?jk=109a2b19f838410e
+https://nl.indeed.com/viewjob?jk=116669767958e4ba
 https://nl.indeed.com/viewjob?jk=12c195df0f30d5ab
 https://nl.indeed.com/viewjob?jk=16064a618718b1ae
 https://nl.indeed.com/viewjob?jk=17b20ffa5e2088cd
@@ -2421,6 +2427,7 @@ https://www.naukri.com/job-listings-business-analyst-espire-infolabs-gurugram-10
 https://www.naukri.com/job-listings-business-analyst-excellon-software-nagpur-4-to-8-years-091226053961
 https://www.naukri.com/job-listings-business-analyst-excellon-software-nagpur-5-to-8-years-091226025588
 https://www.naukri.com/job-listings-business-analyst-executive-assistant-golden-opportunities-pvt-ltd-mumbai-andheri-2-to-5-years-281026916238
+https://www.naukri.com/job-listings-business-analyst-exiger-technologies-bengaluru-4-to-7-years-241226009455
 https://www.naukri.com/job-listings-business-analyst-exl-service-pune-3-to-6-years-231226013383
 https://www.naukri.com/job-listings-business-analyst-expleo-mumbai-all-areas-2-to-3-years-231226010624
 https://www.naukri.com/job-listings-business-analyst-fil-india-business-and-research-services-private-limited-bengaluru-2-to-4-years-231226929504
@@ -2428,6 +2435,7 @@ https://www.naukri.com/job-listings-business-analyst-finacle-inspirisys-navi-mum
 https://www.naukri.com/job-listings-business-analyst-finance-ai-digital-transformation-hitachi-energy-bengaluru-9-to-14-years-011226033548
 https://www.naukri.com/job-listings-business-analyst-finance-aicc-hitachi-energy-india-limited-bengaluru-8-to-13-years-111226914697
 https://www.naukri.com/job-listings-business-analyst-finance-healthcare-analytics-apollo-hospitals-chennai-5-to-10-years-280226013482
+https://www.naukri.com/job-listings-business-analyst-finance-malabar-gold-diamonds-kozhikode-7-to-12-years-241226010364
 https://www.naukri.com/job-listings-business-analyst-finance-quantum-phinance-pvt-ltd-mumbai-1-to-3-years-161226916198
 https://www.naukri.com/job-listings-business-analyst-financial-products-mumbai-powai-hcltech-mumbai-pune-8-to-13-years-261126001661
 https://www.naukri.com/job-listings-business-analyst-fintech-swaram-consultants-pune-7-to-12-years-271026025069
@@ -3633,6 +3641,7 @@ https://www.naukri.com/job-listings-senior-business-analyst-coders-brain-pune-ch
 https://www.naukri.com/job-listings-senior-business-analyst-coforge-gurugram-12-to-22-years-011226032598
 https://www.naukri.com/job-listings-senior-business-analyst-core-banking-sutherland-hyderabad-chennai-bengaluru-10-to-16-years-171226015197
 https://www.naukri.com/job-listings-senior-business-analyst-crm-sales-development-kone-elevator-india-pvt-ltd-chennai-2-to-5-years-271126017371
+https://www.naukri.com/job-listings-senior-business-analyst-dynamics-365-msc-technology-bengaluru-5-to-10-years-070526014859
 https://www.naukri.com/job-listings-senior-business-analyst-e-commerce-clean-harbors-bengaluru-6-to-10-years-310326018819
 https://www.naukri.com/job-listings-senior-business-analyst-equentis-wealth-advisory-mumbai-all-areas-5-to-8-years-211226014914
 https://www.naukri.com/job-listings-senior-business-analyst-erp-implementation-gep-worldwide-navi-mumbai-4-to-7-years-031226026323
@@ -3750,6 +3759,7 @@ https://www.naukri.com/job-listings-senior-product-analyst-firstprinciple-appsfo
 https://www.naukri.com/job-listings-senior-product-consultant-product-management-happiest-minds-technologies-bengaluru-13-to-16-years-271126016241
 https://www.naukri.com/job-listings-senior-product-management-manager-join-consultants-navi-mumbai-10-to-15-years-211226002342
 https://www.naukri.com/job-listings-senior-product-manager-365squared-bengaluru-7-to-12-years-251126033086
+https://www.naukri.com/job-listings-senior-product-manager-addverb-technologies-noida-4-to-8-years-241226011471
 https://www.naukri.com/job-listings-senior-product-manager-ai-ml-caterpillar-signs-gurugram-6-to-11-years-191126033881
 https://www.naukri.com/job-listings-senior-product-manager-alegeus-technologies-india-private-limited-bengaluru-10-to-15-years-291026926763
 https://www.naukri.com/job-listings-senior-product-manager-algoleap-technologies-pvt-ltd-bengaluru-10-to-15-years-240926017155
@@ -3842,6 +3852,8 @@ https://www.naukri.com/job-listings-senior-technical-product-manager-optum-noida
 https://www.naukri.com/job-listings-senior-techno-functional-business-analyst-e-solutions-hyderabad-pune-bengaluru-10-to-20-years-261126011977
 https://www.naukri.com/job-listings-senior-workday-business-analyst-workday-servicenow-sadup-softech-bengaluru-10-to-12-years-161226917960
 https://www.naukri.com/job-listings-senior-workday-product-manager-u-s-bancorp-india-private-limited-chennai-14-to-16-years-111226915269
+https://www.naukri.com/job-listings-senior-workday-product-manager-u-s-bancorp-india-private-limited-chennai-14-to-16-years-241226909005
+https://www.naukri.com/job-listings-service-product-manager-konecranes-pune-6-to-11-years-241226011151
 https://www.naukri.com/job-listings-service-product-manager-zf-india-private-limited-coimbatore-3-to-8-years-151226917328
 https://www.naukri.com/job-listings-servicenow-business-analyst-adroitent-hyderabad-pune-bengaluru-10-to-15-years-291026001479
 https://www.naukri.com/job-listings-servicenow-business-analyst-allegis-group-bengaluru-2-to-5-years-301126034734
