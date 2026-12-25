@@ -601,6 +601,7 @@ https://in.indeed.com/viewjob?jk=226968e0abc670c0
 https://in.indeed.com/viewjob?jk=22b56f04cd1f5729
 https://in.indeed.com/viewjob?jk=22d3e365250a7366
 https://in.indeed.com/viewjob?jk=230507169013d4f3
+https://in.indeed.com/viewjob?jk=233fd82a17ae0f59
 https://in.indeed.com/viewjob?jk=235d9952b9e68104
 https://in.indeed.com/viewjob?jk=236bcebd71e073e9
 https://in.indeed.com/viewjob?jk=2371620377a90edd
@@ -1530,6 +1531,7 @@ https://in.indeed.com/viewjob?jk=af3875bc8b370ea5
 https://in.indeed.com/viewjob?jk=afa258c91c942d76
 https://in.indeed.com/viewjob?jk=b00c4d1b71ac836e
 https://in.indeed.com/viewjob?jk=b05a16023922b92b
+https://in.indeed.com/viewjob?jk=b0658a7508726165
 https://in.indeed.com/viewjob?jk=b0815a1215bab88c
 https://in.indeed.com/viewjob?jk=b083aaeeb4460018
 https://in.indeed.com/viewjob?jk=b09a5d4c38dbb67e
@@ -2545,6 +2547,7 @@ https://www.naukri.com/job-listings-business-valuation-analyst-anlage-infotech-h
 https://www.naukri.com/job-listings-business-valuation-complex-securities-anlage-infotech-hyderabad-gurugram-bengaluru-2-to-7-years-191026006205
 https://www.naukri.com/job-listings-buyer-analyst-procurement-operations-order-management-quess-it-solutions-pune-2-to-6-years-021126024703
 https://www.naukri.com/job-listings-buyside-equity-research-analyst-intellectual-capital-hr-consulting-delhi-ncr-mumbai-all-areas-3-to-8-years-291126004314
+https://www.naukri.com/job-listings-ca-cma-r2r-senior-analyst-ankr-consulting-hyderabad-3-to-6-years-031026008937
 https://www.naukri.com/job-listings-ca-finance-fund-accounting-treasury-qi-cap-investments-mumbai-1-to-2-years-111226017998
 https://www.naukri.com/job-listings-ca-required-as-business-finance-mis-analyst-for-a-textile-co-in-mumba-one-march-india-mumbai-mumbai-5-to-9-years-241226015323
 https://www.naukri.com/job-listings-cae-analyst-cyient-hyderabad-3-to-8-years-111226015492
@@ -3091,6 +3094,7 @@ https://www.naukri.com/job-listings-financial-planning-analyst-future-domain-gur
 https://www.naukri.com/job-listings-financial-planning-analyst-gp-strategies-chennai-4-to-8-years-011226016639
 https://www.naukri.com/job-listings-financial-planning-analyst-hr-hai-ahmedabad-surat-vadodara-3-to-6-years-091226058331
 https://www.naukri.com/job-listings-financial-planning-analyst-husk-power-systems-noida-4-to-9-years-101126006929
+https://www.naukri.com/job-listings-financial-planning-analyst-imaginators-try-going-beyond-gurugram-1-to-6-years-251226008016
 https://www.naukri.com/job-listings-financial-planning-analyst-imaginators-try-going-beyond-gurugram-5-to-7-years-290926014412
 https://www.naukri.com/job-listings-financial-planning-analyst-imaginators-try-going-beyond-gurugram-delhi-ncr-5-to-8-years-041226030803
 https://www.naukri.com/job-listings-financial-planning-analyst-imaginators-try-going-beyond-new-delhi-gurugram-5-to-7-years-231226013954
@@ -4614,6 +4618,7 @@ https://www.naukri.com/job-listings-transaction-management-analyst-fxmm-operatio
 https://www.naukri.com/job-listings-transaction-management-analyst-natwest-digital-services-india-pvt-ltd-gurugram-6-to-7-years-161226933815
 https://www.naukri.com/job-listings-transaction-monitoring-analyst-bct-consulting-bengaluru-2-to-5-years-071226008863
 https://www.naukri.com/job-listings-transaction-monitoring-analyst-buzzworks-business-services-bengaluru-4-to-9-years-041226011297
+https://www.naukri.com/job-listings-transaction-monitoring-analyst-hyres-india-bengaluru-1-to-3-years-251226008003
 https://www.naukri.com/job-listings-transaction-monitoring-analyst-net-connect-bengaluru-2-to-5-years-211226005402
 https://www.naukri.com/job-listings-transaction-monitoring-analyst-teamware-solutions-bengaluru-3-to-7-years-021226046977
 https://www.naukri.com/job-listings-transaction-monitoring-analyst-teamware-solutions-bengaluru-3-to-8-years-041226013453
