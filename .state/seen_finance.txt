@@ -324,6 +324,7 @@ https://ie.indeed.com/viewjob?jk=d25050c37164ca9b
 https://ie.indeed.com/viewjob?jk=d4e7e30c1e948e39
 https://ie.indeed.com/viewjob?jk=d554abfcbfbf6353
 https://ie.indeed.com/viewjob?jk=d5cc6fd9d0e87549
+https://ie.indeed.com/viewjob?jk=d81b850b3f245309
 https://ie.indeed.com/viewjob?jk=d92600b468773603
 https://ie.indeed.com/viewjob?jk=db855a87536501ce
 https://ie.indeed.com/viewjob?jk=dc6d0a62796887ae
@@ -1981,6 +1982,7 @@ https://in.indeed.com/viewjob?jk=f8618ed046ab402e
 https://in.indeed.com/viewjob?jk=f88655a1adfc97ac
 https://in.indeed.com/viewjob?jk=f8e4029a5919835b
 https://in.indeed.com/viewjob?jk=f9542a9caa6621bf
+https://in.indeed.com/viewjob?jk=f9575828f1c7a7b6
 https://in.indeed.com/viewjob?jk=f97a4c8128ac5ac2
 https://in.indeed.com/viewjob?jk=f98615d25e3f4cf0
 https://in.indeed.com/viewjob?jk=f995beaccd281e22
@@ -4103,6 +4105,7 @@ https://www.naukri.com/job-listings-senior-analyst-data-scientist-genai-tiger-an
 https://www.naukri.com/job-listings-senior-analyst-data-scientist-stan-developer-anlage-infotech-chennai-6-to-11-years-041126012271
 https://www.naukri.com/job-listings-senior-analyst-devops-engineer-accenture-solutions-pvt-ltd-hyderabad-1-to-6-years-171226920091
 https://www.naukri.com/job-listings-senior-analyst-digital-marketing-jones-lang-lasalle-property-consultants-india-pv-t-ltd-gurugram-3-to-5-years-151226917561
+https://www.naukri.com/job-listings-senior-analyst-digital-reconciliation-p2p-dentsu-aegis-network-bengaluru-6-to-8-years-251226008970
 https://www.naukri.com/job-listings-senior-analyst-digital-transformation-gep-worldwide-mumbai-1-to-2-years-041226021494
 https://www.naukri.com/job-listings-senior-analyst-dodge-construction-network-kochi-3-to-5-years-111226040518
 https://www.naukri.com/job-listings-senior-analyst-domain-expert-ai-agentic-ai-automation-pre-sales-serendipity-corporate-services-bengaluru-8-to-12-years-141226916268
