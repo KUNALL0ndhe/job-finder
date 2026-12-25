@@ -877,6 +877,7 @@ https://in.indeed.com/viewjob?jk=3acfe2fa9db80bdd
 https://in.indeed.com/viewjob?jk=3ae1737a14e384f6
 https://in.indeed.com/viewjob?jk=3af301bf3a947601
 https://in.indeed.com/viewjob?jk=3b1fd23243533ed8
+https://in.indeed.com/viewjob?jk=3b401d2ae950fda6
 https://in.indeed.com/viewjob?jk=3b6ade908a3a2de1
 https://in.indeed.com/viewjob?jk=3b7c77de5887f9ca
 https://in.indeed.com/viewjob?jk=3bc0a617d7bd32e9
@@ -3234,6 +3235,7 @@ https://www.naukri.com/job-listings-product-manager-ai-and-digital-transformatio
 https://www.naukri.com/job-listings-product-manager-ai-content-framework-epam-systems-hyderabad-10-to-13-years-061126025853
 https://www.naukri.com/job-listings-product-manager-ai-epam-systems-hyderabad-chennai-bengaluru-10-to-13-years-040926022817
 https://www.naukri.com/job-listings-product-manager-ai-ml-analytics-kpi-partners-india-private-limited-hyderabad-bengaluru-4-to-8-years-031226012873
+https://www.naukri.com/job-listings-product-manager-ai-native-edtech-ask-ainstein-hyderabad-3-to-6-years-251226010526
 https://www.naukri.com/job-listings-product-manager-ai-native-strategy-execution-nxtwave-disruptive-technologies-hiring-for-a-client-bengaluru-8-to-10-years-101226037505
 https://www.naukri.com/job-listings-product-manager-aimil-new-delhi-0-to-6-years-301126020719
 https://www.naukri.com/job-listings-product-manager-alankit-new-delhi-4-to-9-years-041226022282
