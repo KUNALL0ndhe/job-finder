@@ -1822,6 +1822,7 @@ https://in.indeed.com/viewjob?jk=e7840a75bca7aaaf
 https://in.indeed.com/viewjob?jk=e7ae15b008d179c5
 https://in.indeed.com/viewjob?jk=e7e779a188d75f77
 https://in.indeed.com/viewjob?jk=e82fe926bdf48ee7
+https://in.indeed.com/viewjob?jk=e849b41bcea84377
 https://in.indeed.com/viewjob?jk=e89a8ad73dc3085f
 https://in.indeed.com/viewjob?jk=e89b91d7bdd784ab
 https://in.indeed.com/viewjob?jk=e8afc8583cb4c803
@@ -3469,6 +3470,7 @@ https://www.naukri.com/job-listings-product-manager-oncology-sun-pharma-mumbai-3
 https://www.naukri.com/job-listings-product-manager-oncology-sun-pharmaceutical-industries-ltd-mumbai-10-to-15-years-151226031239
 https://www.naukri.com/job-listings-product-manager-openings-in-bangalore-itc-infotech-bengaluru-7-to-12-years-031226034882
 https://www.naukri.com/job-listings-product-manager-operations-the-sleep-company-mumbai-3-to-6-years-280726004384
+https://www.naukri.com/job-listings-product-manager-orchid-pharma-gurugram-7-to-12-years-021226013686
 https://www.naukri.com/job-listings-product-manager-orchid-pharma-gurugram-8-to-13-years-021226013686
 https://www.naukri.com/job-listings-product-manager-owner-171226-122-sage-it-hyderabad-10-to-15-years-181226502452
 https://www.naukri.com/job-listings-product-manager-peopleone-technology-chennai-5-to-10-years-241226021387
@@ -3743,6 +3745,7 @@ https://www.naukri.com/job-listings-senior-business-analyst-bfsi-immediate-joine
 https://www.naukri.com/job-listings-senior-business-analyst-bliss-gvs-pharma-mumbai-3-to-7-years-181226026297
 https://www.naukri.com/job-listings-senior-business-analyst-bridge-global-kochi-6-to-10-years-211226011539
 https://www.naukri.com/job-listings-senior-business-analyst-broadridge-capital-markets-kk-software-associates-pune-bengaluru-8-to-10-years-041226010767
+https://www.naukri.com/job-listings-senior-business-analyst-business-intelligence-analytics-talent-advisors-bengaluru-3-to-6-years-261226005867
 https://www.naukri.com/job-listings-senior-business-analyst-capgemini-technology-services-india-limited-navi-mumbai-3-to-8-years-081226911678
 https://www.naukri.com/job-listings-senior-business-analyst-cashify-gurugram-7-to-12-years-101226033695
 https://www.naukri.com/job-listings-senior-business-analyst-cgi-hyderabad-8-to-12-years-151226034269
@@ -3817,6 +3820,7 @@ https://www.naukri.com/job-listings-senior-business-analyst-sarvika-technologies
 https://www.naukri.com/job-listings-senior-business-analyst-scm-aiml-epam-systems-chennai-coimbatore-5-to-8-years-061126025721
 https://www.naukri.com/job-listings-senior-business-analyst-servicenow-itsm-and-databricks-albireo-hyderabad-5-to-9-years-271126037529
 https://www.naukri.com/job-listings-senior-business-analyst-servicenow-itsm-irm-grc-nlb-services-noida-greater-noida-delhi-ncr-6-to-11-years-011226000338
+https://www.naukri.com/job-listings-senior-business-analyst-shree-ram-swaroop-digital-technology-pvt-ltd-lucknow-5-to-10-years-250724010433
 https://www.naukri.com/job-listings-senior-business-analyst-simple-logic-it-pvt-ltd-mumbai-all-areas-4-to-6-years-091226054699
 https://www.naukri.com/job-listings-senior-business-analyst-skillventory-mumbai-all-areas-8-to-13-years-231226025228
 https://www.naukri.com/job-listings-senior-business-analyst-solution-designer-prodapt-solutions-private-limited-pune-8-to-12-years-281026914265
