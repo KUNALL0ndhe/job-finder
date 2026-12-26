@@ -862,6 +862,7 @@ https://in.indeed.com/viewjob?jk=470e8ae2e2c119c2
 https://in.indeed.com/viewjob?jk=47a1e3a3fa918954
 https://in.indeed.com/viewjob?jk=47aa1c60ad04a1f7
 https://in.indeed.com/viewjob?jk=47c79b42a748a8f0
+https://in.indeed.com/viewjob?jk=47d1348a400baf39
 https://in.indeed.com/viewjob?jk=47fdd182d98c0de7
 https://in.indeed.com/viewjob?jk=481e2b5b07130c83
 https://in.indeed.com/viewjob?jk=4858c17b358fea61
@@ -1328,6 +1329,7 @@ https://in.indeed.com/viewjob?jk=8f668fbc3f656170
 https://in.indeed.com/viewjob?jk=8f9f9e14a4511c96
 https://in.indeed.com/viewjob?jk=8fa367fdd871b094
 https://in.indeed.com/viewjob?jk=90106e54c18fb641
+https://in.indeed.com/viewjob?jk=9053727d689a71c0
 https://in.indeed.com/viewjob?jk=9065ae2769a1adf9
 https://in.indeed.com/viewjob?jk=910dd48a53bd09bf
 https://in.indeed.com/viewjob?jk=91260eee8ce35ade
@@ -1375,6 +1377,7 @@ https://in.indeed.com/viewjob?jk=9747d5def104ae7e
 https://in.indeed.com/viewjob?jk=975d5e7d5b7a90c0
 https://in.indeed.com/viewjob?jk=975de0f159dbee7c
 https://in.indeed.com/viewjob?jk=975de4c43b502131
+https://in.indeed.com/viewjob?jk=978261ca9394f033
 https://in.indeed.com/viewjob?jk=97c8052323c7223c
 https://in.indeed.com/viewjob?jk=97d2b542204e0557
 https://in.indeed.com/viewjob?jk=9802fe94773ae900
@@ -2985,6 +2988,7 @@ https://www.naukri.com/job-listings-financial-analyst-fp-a-jobaaj-com-hyderabad-
 https://www.naukri.com/job-listings-financial-analyst-fp-a-mis-xllent-corporate-services-pvt-ltd-bengaluru-5-to-10-years-231226919630
 https://www.naukri.com/job-listings-financial-analyst-fresher-calibre-infotech-chennai-tiruchirappalli-coimbatore-0-to-0-years-211226016565
 https://www.naukri.com/job-listings-financial-analyst-fresher-calibre-infotech-madurai-karur-thoothukudi-0-to-0-years-041226020865
+https://www.naukri.com/job-listings-financial-analyst-freshers-eclerx-pune-0-to-1-years-261226002757
 https://www.naukri.com/job-listings-financial-analyst-gms-chennai-ahmedabad-bengaluru-4-to-9-years-081226908092
 https://www.naukri.com/job-listings-financial-analyst-happyrays-consultancy-and-services-delhi-gurugram-1-to-3-years-091226056449
 https://www.naukri.com/job-listings-financial-analyst-hexaware-technologies-thane-navi-mumbai-mumbai-all-areas-2-to-7-years-171126022612
@@ -3449,6 +3453,7 @@ https://www.naukri.com/job-listings-kyc-analyst-client-onboarding-kiya-ai-mumbai
 https://www.naukri.com/job-listings-kyc-analyst-international-kyc-tp-chennai-1-to-5-years-010926036889
 https://www.naukri.com/job-listings-kyc-analyst-periodic-review-kiya-ai-mumbai-suburban-thane-navi-mumbai-4-to-5-years-291026030158
 https://www.naukri.com/job-listings-kyc-analyst-sightspectrum-hyderabad-bengaluru-1-to-4-years-081226013340
+https://www.naukri.com/job-listings-kyc-analyst-trigger-education-services-gurugram-0-to-1-years-261226003399
 https://www.naukri.com/job-listings-kyc-quality-assurance-analyst-rnstdeos-pune-6-to-11-years-211226024794
 https://www.naukri.com/job-listings-l2-monitoring-analyst-curl-tech-bengaluru-3-to-6-years-261126034004
 https://www.naukri.com/job-listings-l2-monitoring-analyst-curl-tech-bengaluru-4-to-7-years-211226018000
@@ -3585,6 +3590,7 @@ https://www.naukri.com/job-listings-media-graphics-design-senior-analyst-accentu
 https://www.naukri.com/job-listings-media-graphics-design-senior-analyst-accenture-solutions-pvt-ltd-mumbai-5-to-8-years-261126938988
 https://www.naukri.com/job-listings-media-graphics-design-senior-analyst-albireo-bengaluru-5-to-8-years-171226011136
 https://www.naukri.com/job-listings-media-graphics-design-senior-analyst-inspiration-manpower-consultancy-bengaluru-5-to-9-years-171226018054
+https://www.naukri.com/job-listings-medicaid-amp-analyst-finance-gross-to-net-gtn-navlakha-management-services-mumbai-3-to-7-years-261226002574
 https://www.naukri.com/job-listings-medicaid-analyst-sun-pharmaceutical-industries-ltd-mumbai-7-to-12-years-181226018739
 https://www.naukri.com/job-listings-mega-drive-3rd-dec-26-ar-follow-up-analyst-sr-analyst-r1-rcm-gurugram-delhi-ncr-1-to-6-years-011226023234
 https://www.naukri.com/job-listings-mega-walkin-drive-for-senior-analyst-ar-follow-up-5-days-working-r1-rcm-gurugram-1-to-6-years-071226021173
