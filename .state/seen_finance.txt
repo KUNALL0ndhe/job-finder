@@ -1296,6 +1296,7 @@ https://in.indeed.com/viewjob?jk=8abb8cfdd4778858
 https://in.indeed.com/viewjob?jk=8abfc6d960859ec1
 https://in.indeed.com/viewjob?jk=8acb5774f21a5d51
 https://in.indeed.com/viewjob?jk=8b0c2d9fe2109e2d
+https://in.indeed.com/viewjob?jk=8b229d422da19096
 https://in.indeed.com/viewjob?jk=8b455212dc08461f
 https://in.indeed.com/viewjob?jk=8b4937bce79048da
 https://in.indeed.com/viewjob?jk=8ba81413e5a38acb
@@ -1349,6 +1350,7 @@ https://in.indeed.com/viewjob?jk=935407e5abe6bf29
 https://in.indeed.com/viewjob?jk=93e9fc4d634e9c35
 https://in.indeed.com/viewjob?jk=9406c8ea33bf5142
 https://in.indeed.com/viewjob?jk=9468a6cc29d3d598
+https://in.indeed.com/viewjob?jk=94920a23a889ae4b
 https://in.indeed.com/viewjob?jk=94b8f314e669f65e
 https://in.indeed.com/viewjob?jk=95156ffa392c6270
 https://in.indeed.com/viewjob?jk=95346d65e4a6c7c5
@@ -3779,6 +3781,7 @@ https://www.naukri.com/job-listings-qa-analyst-mappy-global-resources-hyderabad-
 https://www.naukri.com/job-listings-quality-analyst-call-center-bpo-sector-ibtevolve-ahmedabad-2-to-5-years-021226011439
 https://www.naukri.com/job-listings-quality-analyst-collections-recovery-fintech-cloud-noida-1-to-2-years-261126032553
 https://www.naukri.com/job-listings-quality-analyst-customer-service-email-process-hexaware-technologies-navi-mumbai-2-to-7-years-161226032080
+https://www.naukri.com/job-listings-quality-analyst-customer-success-b2b-saas-talent-advisors-bengaluru-2-to-5-years-261226005997
 https://www.naukri.com/job-listings-quality-analyst-email-process-r3-consultant-bengaluru-1-to-6-years-261126013622
 https://www.naukri.com/job-listings-quality-analyst-google-adwords-digital-marketing-tp-hyderabad-3-to-8-years-131126023605
 https://www.naukri.com/job-listings-quality-analyst-imarque-solutions-chennai-1-to-4-years-261126019595

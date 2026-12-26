@@ -690,6 +690,7 @@ https://in.indeed.com/viewjob?jk=147fbcc2e29d477e
 https://in.indeed.com/viewjob?jk=14ebbc3d4be1b91c
 https://in.indeed.com/viewjob?jk=1522281b6de2bbda
 https://in.indeed.com/viewjob?jk=155fc990a251e515
+https://in.indeed.com/viewjob?jk=15a9c611a16f1165
 https://in.indeed.com/viewjob?jk=15c6a77b559eecba
 https://in.indeed.com/viewjob?jk=160402562bf7dd84
 https://in.indeed.com/viewjob?jk=16077769150bd55e
@@ -1163,6 +1164,7 @@ https://in.indeed.com/viewjob?jk=7376ed1c0810583e
 https://in.indeed.com/viewjob?jk=740709883c92497d
 https://in.indeed.com/viewjob?jk=741ba09a80036256
 https://in.indeed.com/viewjob?jk=743052819533ab32
+https://in.indeed.com/viewjob?jk=7494751c85243d2e
 https://in.indeed.com/viewjob?jk=74948f7eee36bd96
 https://in.indeed.com/viewjob?jk=74aef29e7bd0ef13
 https://in.indeed.com/viewjob?jk=74d3e0a12b179fbd
@@ -1646,6 +1648,7 @@ https://in.indeed.com/viewjob?jk=c3a2a7ebb84ae23e
 https://in.indeed.com/viewjob?jk=c3c5f51ac9a347bb
 https://in.indeed.com/viewjob?jk=c3e44286678c929c
 https://in.indeed.com/viewjob?jk=c3edb19e3bc11f75
+https://in.indeed.com/viewjob?jk=c451f3d934c107f9
 https://in.indeed.com/viewjob?jk=c46afc68ace0cb3d
 https://in.indeed.com/viewjob?jk=c474c69a3b36654e
 https://in.indeed.com/viewjob?jk=c480f4ab5384df56
@@ -2666,6 +2669,7 @@ https://www.naukri.com/job-listings-business-analyst-novotree-minds-consulting-b
 https://www.naukri.com/job-listings-business-analyst-nuvama-wealth-and-investment-mumbai-2-to-5-years-171226025260
 https://www.naukri.com/job-listings-business-analyst-nyx-tech-solution-ahmedabad-3-to-5-years-231226021019
 https://www.naukri.com/job-listings-business-analyst-odex-india-solutions-mumbai-2-to-4-years-051226013508
+https://www.naukri.com/job-listings-business-analyst-officer-bao-rpd-high-tech-management-tiruchirappalli-0-to-2-years-261226006872
 https://www.naukri.com/job-listings-business-analyst-onzestt-services-hyderabad-pune-bengaluru-5-to-10-years-151226024483
 https://www.naukri.com/job-listings-business-analyst-opus-technologies-pune-5-to-10-years-041126020560
 https://www.naukri.com/job-listings-business-analyst-orcapod-consulting-services-gurugram-0-to-1-years-160926015812
