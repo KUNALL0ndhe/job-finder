@@ -1068,6 +1068,7 @@ https://in.indeed.com/viewjob?jk=5df0bcc52035cd38
 https://in.indeed.com/viewjob?jk=5e364ca8a08b13f7
 https://in.indeed.com/viewjob?jk=5e3a2042d940e06d
 https://in.indeed.com/viewjob?jk=5e757110467dc710
+https://in.indeed.com/viewjob?jk=5e7a0c6635aa1a0f
 https://in.indeed.com/viewjob?jk=5ee4865b28343eac
 https://in.indeed.com/viewjob?jk=5ef3a7ed55d7e735
 https://in.indeed.com/viewjob?jk=5f2e2a23517460bc
@@ -2559,6 +2560,7 @@ https://www.naukri.com/job-listings-business-analyst-insurance-domain-mandatory-
 https://www.naukri.com/job-listings-business-analyst-integration-cgi-information-systems-and-management-consultants-bengaluru-2-to-5-years-031126909628
 https://www.naukri.com/job-listings-business-analyst-intelli-search-services-bengaluru-delhi-ncr-3-to-6-years-011226031596
 https://www.naukri.com/job-listings-business-analyst-intern-21k-school-mindreflex-technologies-private-limited-bengaluru-0-to-1-years-251126503865
+https://www.naukri.com/job-listings-business-analyst-intern-biztech-consultancy-ahmedabad-0-to-1-years-271226002830
 https://www.naukri.com/job-listings-business-analyst-intern-freshers-orcapod-consulting-services-gurugram-0-to-2-years-220526019458
 https://www.naukri.com/job-listings-business-analyst-intern-freshers-orcapod-consulting-services-gurugram-0-to-3-years-220526019458
 https://www.naukri.com/job-listings-business-analyst-intern-motorola-solutions-kodiak-networks-india-private-limited-bengaluru-1-to-2-years-171226929086
