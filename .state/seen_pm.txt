@@ -726,6 +726,7 @@ https://in.indeed.com/viewjob?jk=1b1d392c17e684da
 https://in.indeed.com/viewjob?jk=1b7a644ac97a2c96
 https://in.indeed.com/viewjob?jk=1b9843f5de804073
 https://in.indeed.com/viewjob?jk=1bc3560f5604f110
+https://in.indeed.com/viewjob?jk=1bc4ad88a963a672
 https://in.indeed.com/viewjob?jk=1bc8941027dbf7f8
 https://in.indeed.com/viewjob?jk=1bd021d95dca77cb
 https://in.indeed.com/viewjob?jk=1be1002999905b86
@@ -4013,6 +4014,7 @@ https://www.naukri.com/job-listings-sfmc-business-analyst-kaizen-sra-technologie
 https://www.naukri.com/job-listings-sfmc-business-analyst-kaizen-sra-technologies-mumbai-all-areas-5-to-10-years-111126923944
 https://www.naukri.com/job-listings-software-business-analyst-navi-mumbai-it-department-universal-technocrats-navi-mumbai-1-to-6-years-101226019919
 https://www.naukri.com/job-listings-software-business-analyst-support-for-us-healthcare-vision-2k-hyderabad-2-to-5-years-151026028572
+https://www.naukri.com/job-listings-software-product-management-intern-pixelvide-hyderabad-0-to-1-years-271226003533
 https://www.naukri.com/job-listings-software-product-manager-kotak-mahindra-bank-bengaluru-12-to-16-years-091226057286
 https://www.naukri.com/job-listings-solution-consultant-business-analyst-desk-nine-bengaluru-2-to-5-years-181226024587
 https://www.naukri.com/job-listings-solution-consultant-business-analyst-desk-nine-bengaluru-2-to-6-years-041226021807
