@@ -1092,6 +1092,7 @@ https://in.indeed.com/viewjob?jk=6975cb7f08d1e658
 https://in.indeed.com/viewjob?jk=69bd35b6e90d03a3
 https://in.indeed.com/viewjob?jk=69d62378ce60f957
 https://in.indeed.com/viewjob?jk=6a2186562f737aa6
+https://in.indeed.com/viewjob?jk=6a500cb242da9fc6
 https://in.indeed.com/viewjob?jk=6a541d2844e0f588
 https://in.indeed.com/viewjob?jk=6a68a353e02f560a
 https://in.indeed.com/viewjob?jk=6a90976ddd2f51a0
@@ -1834,6 +1835,7 @@ https://in.indeed.com/viewjob?jk=dcade138beca1a8f
 https://in.indeed.com/viewjob?jk=dcae747e79c3e0ba
 https://in.indeed.com/viewjob?jk=dcc9f3f98ce62627
 https://in.indeed.com/viewjob?jk=dcd8e932d8b5f277
+https://in.indeed.com/viewjob?jk=dcd94dfea71d81cf
 https://in.indeed.com/viewjob?jk=dcdbf266ad6e1dff
 https://in.indeed.com/viewjob?jk=dd03963d80883212
 https://in.indeed.com/viewjob?jk=dd469977dc0ba1b4
@@ -2199,6 +2201,8 @@ https://www.naukri.com/job-listings-ai-ml-computational-science-analyst-accentur
 https://www.naukri.com/job-listings-ai-ml-computational-science-sr-analyst-accenture-solutions-pvt-ltd-bengaluru-5-to-8-years-301126915235
 https://www.naukri.com/job-listings-ai-ml-computational-science-sr-analyst-accenture-solutions-pvt-ltd-pune-5-to-8-years-271126918353
 https://www.naukri.com/job-listings-ai-trade-surveillance-controls-analyst-santriya-technologies-chennai-4-to-9-years-041126910215
+https://www.naukri.com/job-listings-alternative-investment-analyst-modelling-large-family-office-vertex-corporate-hyderabad-3-to-5-years-271226003110
+https://www.naukri.com/job-listings-alternative-investment-analyst-research-large-family-office-vertex-corporate-hyderabad-3-to-5-years-271226003145
 https://www.naukri.com/job-listings-alternative-investment-business-system-analyst-workvisory-services-llp-mumbai-pune-12-to-16-years-161226023921
 https://www.naukri.com/job-listings-alto-analyst-capco-technologies-pvt-ltd-bengaluru-2-to-7-years-041226504410
 https://www.naukri.com/job-listings-am-sr-sme-sr-analyst-rtr-gurgaon-imaginators-try-going-beyond-gurugram-4-to-9-years-100626009568
@@ -3286,6 +3290,7 @@ https://www.naukri.com/job-listings-graduate-fresher-mutual-fund-advisor-navi-mu
 https://www.naukri.com/job-listings-hcc-and-e-m-coding-team-lead-quality-analyst-immediate-openings-sagility-chennai-4-to-7-years-231226018540
 https://www.naukri.com/job-listings-head-fundraising-corporate-finance-quantsapp-mumbai-7-to-12-years-031226028958
 https://www.naukri.com/job-listings-head-of-equity-research-intellectual-capital-hr-consulting-mumbai-all-areas-10-to-16-years-171126034979
+https://www.naukri.com/job-listings-head-of-investments-alternative-investment-funds-family-office-vertex-corporate-hyderabad-12-to-18-years-271226003055
 https://www.naukri.com/job-listings-health-admin-services-senior-analyst-accenture-solutions-pvt-ltd-navi-mumbai-5-to-8-years-091226919876
 https://www.naukri.com/job-listings-health-admin-services-senior-analyst-accenture-solutions-pvt-ltd-navi-mumbai-5-to-8-years-091226943915
 https://www.naukri.com/job-listings-health-research-analyst-forward-mumbai-4-to-6-years-221026033212
