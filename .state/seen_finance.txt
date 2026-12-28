@@ -1583,6 +1583,7 @@ https://in.indeed.com/viewjob?jk=b2b96a1401388cb9
 https://in.indeed.com/viewjob?jk=b2dc3baa20849894
 https://in.indeed.com/viewjob?jk=b30dde5379ec9c27
 https://in.indeed.com/viewjob?jk=b315ec715d29e0c9
+https://in.indeed.com/viewjob?jk=b31c2d2bc8f3e42d
 https://in.indeed.com/viewjob?jk=b33f9e56fdd3502b
 https://in.indeed.com/viewjob?jk=b35da177385bc542
 https://in.indeed.com/viewjob?jk=b3648e1014b99597
@@ -1901,6 +1902,7 @@ https://in.indeed.com/viewjob?jk=e33f1cf7b78d42b8
 https://in.indeed.com/viewjob?jk=e371843023b3932d
 https://in.indeed.com/viewjob?jk=e37cd498c8d1febe
 https://in.indeed.com/viewjob?jk=e3a2987d35a83684
+https://in.indeed.com/viewjob?jk=e3bc349725a27a68
 https://in.indeed.com/viewjob?jk=e3d7d6a770e20729
 https://in.indeed.com/viewjob?jk=e3edbf66f915ed02
 https://in.indeed.com/viewjob?jk=e4442df1b5a048f5
@@ -2583,6 +2585,7 @@ https://www.naukri.com/job-listings-business-finance-analyst-ceragon-networks-ne
 https://www.naukri.com/job-listings-business-finance-analyst-k12-techno-services-bengaluru-1-to-4-years-250826012102
 https://www.naukri.com/job-listings-business-finance-analyst-mumbai-insolutionsglobal-in-solutions-global-isg-mumbai-3-to-4-years-021226016020
 https://www.naukri.com/job-listings-business-finance-senior-analyst-deutsche-bank-mumbai-all-areas-4-to-9-years-281126015671
+https://www.naukri.com/job-listings-business-functional-analyst-ntt-data-inc-gurugram-bengaluru-5-to-10-years-281226019902
 https://www.naukri.com/job-listings-business-intelligence-analyst-aarvi-encon-mumbai-all-areas-6-to-10-years-071226006272
 https://www.naukri.com/job-listings-business-intelligence-analyst-i-teleperformance-global-business-private-limited-gurugram-1-to-2-years-091226943910
 https://www.naukri.com/job-listings-business-intelligence-analyst-i-teleperformance-global-business-private-limited-gurugram-1-to-2-years-111226913459
@@ -4183,6 +4186,7 @@ https://www.naukri.com/job-listings-senior-analyst-billing-ey-gurugram-3-to-8-ye
 https://www.naukri.com/job-listings-senior-analyst-business-analyst-thryve-digital-health-llp-hyderabad-chennai-3-to-6-years-031226926512
 https://www.naukri.com/job-listings-senior-analyst-business-consulting-risk-ami-cns-risk-ernst-young-llp-mumbai-1-to-5-years-011226929250
 https://www.naukri.com/job-listings-senior-analyst-business-consulting-risk-fs-cns-risk-fsrm-ernst-young-llp-bengaluru-2-to-7-years-091226942175
+https://www.naukri.com/job-listings-senior-analyst-business-finance-corenza-chennai-2-to-4-years-281226019748
 https://www.naukri.com/job-listings-senior-analyst-business-intelligence-principal-global-services-pvt-ltd-hyderabad-4-to-7-years-101226020843
 https://www.naukri.com/job-listings-senior-analyst-business-intelligence-principal-global-services-pvt-ltd-hyderabad-4-to-7-years-151226031278
 https://www.naukri.com/job-listings-senior-analyst-business-metrics-data-governance-nxtwave-disruptive-technologies-hyderabad-4-to-6-years-121226014382
