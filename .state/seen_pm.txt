@@ -1678,6 +1678,7 @@ https://in.indeed.com/viewjob?jk=c3c5f51ac9a347bb
 https://in.indeed.com/viewjob?jk=c3e44286678c929c
 https://in.indeed.com/viewjob?jk=c3edb19e3bc11f75
 https://in.indeed.com/viewjob?jk=c451f3d934c107f9
+https://in.indeed.com/viewjob?jk=c467e3db7b4e6e19
 https://in.indeed.com/viewjob?jk=c46afc68ace0cb3d
 https://in.indeed.com/viewjob?jk=c474c69a3b36654e
 https://in.indeed.com/viewjob?jk=c480f4ab5384df56
@@ -2882,6 +2883,7 @@ https://www.naukri.com/job-listings-business-analyst-wealth-management-finoux-so
 https://www.naukri.com/job-listings-business-analyst-wealth-temenos-6-to-15-yrs-lib-cap-infotech-noida-pune-bengaluru-8-to-13-years-170826009635
 https://www.naukri.com/job-listings-business-analyst-webreinvent-technologies-gurugram-2-to-5-years-301126033640
 https://www.naukri.com/job-listings-business-analyst-whatsapp-search-advisers-services-guj-mumbai-4-to-4-years-281226016553
+https://www.naukri.com/job-listings-business-analyst-winjit-technologies-new-delhi-5-to-8-years-281226017262
 https://www.naukri.com/job-listings-business-analyst-wipro-hyderabad-3-to-5-years-031226023537
 https://www.naukri.com/job-listings-business-analyst-wipro-hyderabad-5-to-8-years-271026026580
 https://www.naukri.com/job-listings-business-analyst-with-ai-steward-cgi-information-systems-and-management-consultants-bengaluru-7-to-12-years-111226911669
@@ -2925,6 +2927,7 @@ https://www.naukri.com/job-listings-data-business-analyst-aml-kyc-financial-crim
 https://www.naukri.com/job-listings-data-business-analyst-bct-consulting-bengaluru-5-to-7-years-011226011355
 https://www.naukri.com/job-listings-data-engineer-business-analyst-algoleap-technologies-pvt-ltd-bangalore-rural-6-to-9-years-081226003509
 https://www.naukri.com/job-listings-data-product-manager-data-and-ai-net-connect-bengaluru-7-to-8-years-051126027325
+https://www.naukri.com/job-listings-data-product-manager-iopex-bengaluru-10-to-18-years-281226017418
 https://www.naukri.com/job-listings-data-product-owner-data-governance-quality-anblicks-solutions-hyderabad-8-to-13-years-081226046257
 https://www.naukri.com/job-listings-data-quality-product-owner-anblicks-solutions-hyderabad-10-to-20-years-151226017020
 https://www.naukri.com/job-listings-data-science-business-analyst-trinity-filtration-technologies-thane-0-to-1-years-211226009527
