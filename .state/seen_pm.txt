@@ -851,6 +851,7 @@ https://in.indeed.com/viewjob?jk=341826e1d21b1f6d
 https://in.indeed.com/viewjob?jk=3418b5fc345bae6d
 https://in.indeed.com/viewjob?jk=341c2c55326368e0
 https://in.indeed.com/viewjob?jk=344fd98da8f03d97
+https://in.indeed.com/viewjob?jk=344ff9921e7575c2
 https://in.indeed.com/viewjob?jk=3499055cfeee841a
 https://in.indeed.com/viewjob?jk=34e595a64da97314
 https://in.indeed.com/viewjob?jk=34f2fb6a48f64d0c
@@ -1226,6 +1227,7 @@ https://in.indeed.com/viewjob?jk=79e49dc8949db0f2
 https://in.indeed.com/viewjob?jk=79f24d7dbf07ac36
 https://in.indeed.com/viewjob?jk=79f8b102a4ae1e82
 https://in.indeed.com/viewjob?jk=7a20918af20d300c
+https://in.indeed.com/viewjob?jk=7a26b0e008089786
 https://in.indeed.com/viewjob?jk=7a5eac952c55c20e
 https://in.indeed.com/viewjob?jk=7a64503ece926624
 https://in.indeed.com/viewjob?jk=7a9f28ed91c7f5bd
@@ -2148,6 +2150,7 @@ https://nl.indeed.com/viewjob?jk=a63b5d51e1bd2290
 https://nl.indeed.com/viewjob?jk=a72544dc43c96d57
 https://nl.indeed.com/viewjob?jk=a728103b8d35aaad
 https://nl.indeed.com/viewjob?jk=a8a8c2c3a8d0347b
+https://nl.indeed.com/viewjob?jk=abad24152eecd076
 https://nl.indeed.com/viewjob?jk=ac893dac8d1f5f79
 https://nl.indeed.com/viewjob?jk=af26ceb9a0f8db1d
 https://nl.indeed.com/viewjob?jk=af849c12b4dcf587
@@ -2797,6 +2800,7 @@ https://www.naukri.com/job-listings-business-analyst-sails-software-solutions-pr
 https://www.naukri.com/job-listings-business-analyst-sales-3rd-party-payroll-persol-gurugram-3-to-7-years-201126012851
 https://www.naukri.com/job-listings-business-analyst-salesforce-sap-gm-modular-mumbai-mumbai-all-areas-4-to-7-years-081226050475
 https://www.naukri.com/job-listings-business-analyst-sap-hybris-hyderabad-location-techwave-consulting-hyderabad-8-to-13-years-131026043991
+https://www.naukri.com/job-listings-business-analyst-sap-k12-techno-services-bengaluru-2-to-5-years-151226029739
 https://www.naukri.com/job-listings-business-analyst-sapiens-billing-lib-cap-infotech-hyderabad-7-to-12-years-161126022076
 https://www.naukri.com/job-listings-business-analyst-saransh-software-solutions-hyderabad-bengaluru-delhi-ncr-6-to-10-years-211226002314
 https://www.naukri.com/job-listings-business-analyst-scrum-master-altimetrik-chennai-2-to-3-years-141226004823
@@ -3343,6 +3347,7 @@ https://www.naukri.com/job-listings-product-manager-asset-and-wealth-management-
 https://www.naukri.com/job-listings-product-manager-assistant-product-manager-cvd-sun-pharmaceutical-industries-ltd-mumbai-10-to-15-years-151226031046
 https://www.naukri.com/job-listings-product-manager-associate-cognizant-hyderabad-3-to-6-years-121026009213
 https://www.naukri.com/job-listings-product-manager-at-a-fintech-company-talentzo-delhi-bengaluru-2-to-5-years-221226032493
+https://www.naukri.com/job-listings-product-manager-aurionpro-mumbai-suburban-navi-mumbai-mumbai-all-areas-10-to-16-years-281226020604
 https://www.naukri.com/job-listings-product-manager-aurionpro-navi-mumbai-mumbai-all-areas-10-to-15-years-011226026894
 https://www.naukri.com/job-listings-product-manager-avalara-technologies-pvt-ltd-pune-3-to-8-years-221226930288
 https://www.naukri.com/job-listings-product-manager-b2b-saas-desk-nine-bengaluru-3-to-6-years-211226024297
