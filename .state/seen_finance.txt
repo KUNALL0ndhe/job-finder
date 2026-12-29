@@ -482,6 +482,7 @@ https://in.indeed.com/viewjob?jk=1064a9369b33e2de
 https://in.indeed.com/viewjob?jk=10a61a96e2b42421
 https://in.indeed.com/viewjob?jk=10aac14686b263cf
 https://in.indeed.com/viewjob?jk=10b182cda1a43c91
+https://in.indeed.com/viewjob?jk=10c9d45bf71c710a
 https://in.indeed.com/viewjob?jk=10e55d59e9c29e04
 https://in.indeed.com/viewjob?jk=10e622f89743d77b
 https://in.indeed.com/viewjob?jk=1132a14da07e3d3f
@@ -572,6 +573,7 @@ https://in.indeed.com/viewjob?jk=1caecc3cc7558515
 https://in.indeed.com/viewjob?jk=1cdd2b05f5b809e3
 https://in.indeed.com/viewjob?jk=1d01de30d5489862
 https://in.indeed.com/viewjob?jk=1d30cc5cd779bfee
+https://in.indeed.com/viewjob?jk=1d34526554956d7e
 https://in.indeed.com/viewjob?jk=1d3dfc878123da71
 https://in.indeed.com/viewjob?jk=1d41b2efbc6820f8
 https://in.indeed.com/viewjob?jk=1d47b0be3aed91eb
@@ -2592,6 +2594,7 @@ https://www.naukri.com/job-listings-business-analyst-with-banking-financial-serv
 https://www.naukri.com/job-listings-business-analyst-with-custody-and-settlements-luxoft-india-llp-bengaluru-7-to-12-years-241226927332
 https://www.naukri.com/job-listings-business-analyst-with-proxy-meeting-custody-and-settlements-luxoft-pune-bengaluru-8-to-13-years-171226009891
 https://www.naukri.com/job-listings-business-analyst-with-stock-markets-securities-experience-tecnics-integration-technologies-hyderabad-8-to-13-years-261126015778
+https://www.naukri.com/job-listings-business-analyst-with-trade-finance-virtusa-bengaluru-5-to-12-years-291226009240
 https://www.naukri.com/job-listings-business-development-analyst-signature-global-gurugram-4-to-7-years-270526022522
 https://www.naukri.com/job-listings-business-development-financial-analyst-blue-lion-fintech-gurugram-0-to-6-years-251126036461
 https://www.naukri.com/job-listings-business-development-manager-mutual-funds-connect-career-new-delhi-1-to-4-years-081226006850
@@ -4728,6 +4731,7 @@ https://www.naukri.com/job-listings-team-member-senior-team-member-private-equit
 https://www.naukri.com/job-listings-technical-analyst-flextrade-pune-2-to-6-years-050824011915
 https://www.naukri.com/job-listings-technical-analyst-forex-equity-market-bgps-systems-ahmedabad-0-to-5-years-171226016508
 https://www.naukri.com/job-listings-technical-analyst-midas-fintech-solutions-private-limited-mumbai-dadar-2-to-7-years-161226917432
+https://www.naukri.com/job-listings-technical-derivative-analyst-marwadi-financial-services-mumbai-2-to-5-years-291226009057
 https://www.naukri.com/job-listings-technical-research-analyst-tamil-techademy-bengaluru-1-to-2-years-181226013646
 https://www.naukri.com/job-listings-techno-functional-ba-custody-accounting-asset-servicing-e-solutions-hyderabad-pune-bengaluru-7-to-12-years-231126025967
 https://www.naukri.com/job-listings-techno-functional-business-analyst-mumbai-andheri-east-intelli-search-services-mumbai-all-areas-3-to-8-years-141126007472

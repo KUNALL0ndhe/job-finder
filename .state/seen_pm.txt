@@ -1619,6 +1619,7 @@ https://in.indeed.com/viewjob?jk=b9585550caf3c9d7
 https://in.indeed.com/viewjob?jk=b9787dea2a0e5d7e
 https://in.indeed.com/viewjob?jk=ba4a876d76795be3
 https://in.indeed.com/viewjob?jk=ba5d641e8133a719
+https://in.indeed.com/viewjob?jk=ba842c43aa2e5321
 https://in.indeed.com/viewjob?jk=ba8e7d473b3f7f23
 https://in.indeed.com/viewjob?jk=babb03511f08d422
 https://in.indeed.com/viewjob?jk=babb5c89644cdabd
@@ -2363,6 +2364,7 @@ https://www.naukri.com/job-listings-associate-technical-product-manager-intervie
 https://www.naukri.com/job-listings-avp-director-general-manager-manager-product-management-benovymed-healthcare-noida-gurugram-delhi-ncr-4-to-9-years-231226926450
 https://www.naukri.com/job-listings-avp-director-general-manager-manager-product-management-benovymed-healthcare-private-limited-chennai-4-to-9-years-291226907497
 https://www.naukri.com/job-listings-avp-director-general-manager-manager-product-management-benovymed-healthcare-private-limited-gurugram-4-to-9-years-231126913704
+https://www.naukri.com/job-listings-avp-director-general-manager-manager-product-management-benovymed-healthcare-private-limited-gurugram-4-to-9-years-291226907827
 https://www.naukri.com/job-listings-avp-director-general-manager-manager-product-management-benovymed-healthcare-private-limited-noida-gurugram-delhi-ncr-5-to-10-years-231226925583
 https://www.naukri.com/job-listings-avp-loan-iq-business-analyst-talent-hr-networks-bengaluru-5-to-10-years-051226009325
 https://www.naukri.com/job-listings-ba-sr-business-analyst-capital-markets-sql-regulatory-reporting-epam-systems-pune-gurugram-coimbatore-5-to-8-years-021226051075
@@ -2920,6 +2922,7 @@ https://www.naukri.com/job-listings-business-analyst-with-proxy-meeting-custody-
 https://www.naukri.com/job-listings-business-analyst-with-qa-testing-kiya-ai-mumbai-suburban-thane-mumbai-all-areas-7-to-10-years-081226022009
 https://www.naukri.com/job-listings-business-analyst-with-stock-markets-securities-experience-tecnics-integration-technologies-hyderabad-8-to-13-years-261126015778
 https://www.naukri.com/job-listings-business-analyst-with-swift-luxoft-india-llp-pune-3-to-8-years-031126918582
+https://www.naukri.com/job-listings-business-analyst-with-trade-finance-virtusa-bengaluru-5-to-12-years-291226009240
 https://www.naukri.com/job-listings-business-analyst-workfall-india-bengaluru-2-to-4-years-111226037852
 https://www.naukri.com/job-listings-business-analyst-yesssworks-mumbai-3-to-5-years-211226014827
 https://www.naukri.com/job-listings-business-analyst-yutrix-labs-pune-3-to-5-years-101226023723
@@ -2976,6 +2979,7 @@ https://www.naukri.com/job-listings-digital-product-manager-wells-fargo-internat
 https://www.naukri.com/job-listings-digital-sales-business-analyst-akzonobel-pune-2-to-7-years-111226023035
 https://www.naukri.com/job-listings-digitial-product-management-sr-analyst-pepsico-global-business-services-india-llp-hyderabad-gurugram-9-to-14-years-031126929104
 https://www.naukri.com/job-listings-director-business-product-management-conduent-kochi-bengaluru-18-to-28-years-081226007356
+https://www.naukri.com/job-listings-director-general-manager-manager-product-management-benovymed-healthcare-private-limited-nagpur-4-to-9-years-291226907638
 https://www.naukri.com/job-listings-director-product-management-cornerstone-ondemand-enterprise-indiaprivate-limited-hyderabad-10-to-15-years-031126914046
 https://www.naukri.com/job-listings-director-product-management-learning-cornerstone-ondemand-enterprise-indiaprivate-limited-pune-10-to-15-years-031126914060
 https://www.naukri.com/job-listings-director-senior-product-manager-artificial-intelligence-b2b-saas-l-consultbae-bengaluru-6-to-10-years-261026916554
