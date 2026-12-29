@@ -95,6 +95,7 @@ https://de.indeed.com/viewjob?jk=3b47258b4b289829
 https://de.indeed.com/viewjob?jk=3b7d5f785706fd44
 https://de.indeed.com/viewjob?jk=3f00dcf4dff07a43
 https://de.indeed.com/viewjob?jk=3f66c2d26da214f1
+https://de.indeed.com/viewjob?jk=3fe58b0ff5cbd396
 https://de.indeed.com/viewjob?jk=3ff6fb326ee47711
 https://de.indeed.com/viewjob?jk=41cbf5d2c794bbeb
 https://de.indeed.com/viewjob?jk=41fd0275d755fb00
@@ -344,6 +345,7 @@ https://de.indeed.com/viewjob?jk=c2eb4b2283802cc4
 https://de.indeed.com/viewjob?jk=c2f521c4fa191bae
 https://de.indeed.com/viewjob?jk=c3011e9ca7316d03
 https://de.indeed.com/viewjob?jk=c3380cb7385ae413
+https://de.indeed.com/viewjob?jk=c3b1d82b4aff9052
 https://de.indeed.com/viewjob?jk=c427c507519721b0
 https://de.indeed.com/viewjob?jk=c4d0136e08398900
 https://de.indeed.com/viewjob?jk=c56ae5c9146c5b83
@@ -431,6 +433,7 @@ https://de.indeed.com/viewjob?jk=e9ea04beb1176352
 https://de.indeed.com/viewjob?jk=ea1097155a61ea7a
 https://de.indeed.com/viewjob?jk=ea53bf094d0a1ea1
 https://de.indeed.com/viewjob?jk=ea711678fbe9da72
+https://de.indeed.com/viewjob?jk=ece58ba63ac5fc75
 https://de.indeed.com/viewjob?jk=ede2b22e62901896
 https://de.indeed.com/viewjob?jk=ee4bde0e9303085a
 https://de.indeed.com/viewjob?jk=eec5d45e70c41856
@@ -1372,6 +1375,7 @@ https://in.indeed.com/viewjob?jk=8e07d2a2db3abdff
 https://in.indeed.com/viewjob?jk=8e2d4c322195da16
 https://in.indeed.com/viewjob?jk=8e30e41f338b568f
 https://in.indeed.com/viewjob?jk=8e64fe02dac2f192
+https://in.indeed.com/viewjob?jk=8f7f02eb30cf48a5
 https://in.indeed.com/viewjob?jk=8fcb4a92b8d3a38c
 https://in.indeed.com/viewjob?jk=904e66ff4c14ad7a
 https://in.indeed.com/viewjob?jk=9085d501ec78b951
@@ -1537,6 +1541,7 @@ https://in.indeed.com/viewjob?jk=a7bdea46f5e71ad6
 https://in.indeed.com/viewjob?jk=a7c11bcf08f5ea64
 https://in.indeed.com/viewjob?jk=a7e97672fee768a8
 https://in.indeed.com/viewjob?jk=a801fd3ecc696363
+https://in.indeed.com/viewjob?jk=a82fdf6d6c5006af
 https://in.indeed.com/viewjob?jk=a8904a28e817b7d4
 https://in.indeed.com/viewjob?jk=a8bbed4ec5d5f895
 https://in.indeed.com/viewjob?jk=a8d93e8beeb1880b
@@ -1867,6 +1872,7 @@ https://in.indeed.com/viewjob?jk=e189e238645e92c5
 https://in.indeed.com/viewjob?jk=e1c04b3f4eafc879
 https://in.indeed.com/viewjob?jk=e232558b38cdb3b8
 https://in.indeed.com/viewjob?jk=e24c12d19009327b
+https://in.indeed.com/viewjob?jk=e26e8137b79a1084
 https://in.indeed.com/viewjob?jk=e2951b5adbf52dfd
 https://in.indeed.com/viewjob?jk=e2c0e0171d1dc05d
 https://in.indeed.com/viewjob?jk=e2fe95c579576ade
@@ -2173,6 +2179,7 @@ https://nl.indeed.com/viewjob?jk=9734321b15841b8e
 https://nl.indeed.com/viewjob?jk=993572c63a07d82e
 https://nl.indeed.com/viewjob?jk=99b65f23d78b5881
 https://nl.indeed.com/viewjob?jk=9bb2d6fa0f14a79a
+https://nl.indeed.com/viewjob?jk=9bb6a9d459f34548
 https://nl.indeed.com/viewjob?jk=9c7410c24b1a3422
 https://nl.indeed.com/viewjob?jk=9cd4686100b5f337
 https://nl.indeed.com/viewjob?jk=9d178b536dde7774
@@ -3430,6 +3437,7 @@ https://www.naukri.com/job-listings-product-manager-associate-cognizant-hyderaba
 https://www.naukri.com/job-listings-product-manager-at-a-fintech-company-talentzo-delhi-bengaluru-2-to-5-years-221226032493
 https://www.naukri.com/job-listings-product-manager-aurionpro-mumbai-suburban-navi-mumbai-mumbai-all-areas-10-to-16-years-281226020604
 https://www.naukri.com/job-listings-product-manager-aurionpro-navi-mumbai-mumbai-all-areas-10-to-15-years-011226026894
+https://www.naukri.com/job-listings-product-manager-automation-coronis-ajuba-solutions-chennai-10-to-20-years-291226025713
 https://www.naukri.com/job-listings-product-manager-avalara-technologies-pvt-ltd-pune-3-to-8-years-221226930288
 https://www.naukri.com/job-listings-product-manager-b2b-saas-desk-nine-bengaluru-3-to-6-years-211226024297
 https://www.naukri.com/job-listings-product-manager-bajaj-finance-pune-3-to-6-years-101226930655
