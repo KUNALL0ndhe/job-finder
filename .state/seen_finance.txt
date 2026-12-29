@@ -635,6 +635,7 @@ https://in.indeed.com/viewjob?jk=249fe1e130bc25ad
 https://in.indeed.com/viewjob?jk=24c407a77811badd
 https://in.indeed.com/viewjob?jk=252af95532ae88c2
 https://in.indeed.com/viewjob?jk=253e46250054bf73
+https://in.indeed.com/viewjob?jk=25673b3c9c811ecf
 https://in.indeed.com/viewjob?jk=258444677dc57e5c
 https://in.indeed.com/viewjob?jk=25d8036546acd82d
 https://in.indeed.com/viewjob?jk=25f12d65c10a9a7f
@@ -1109,6 +1110,7 @@ https://in.indeed.com/viewjob?jk=6648a78d1f5b6f36
 https://in.indeed.com/viewjob?jk=6666d5d6eff53762
 https://in.indeed.com/viewjob?jk=666b953c181626e5
 https://in.indeed.com/viewjob?jk=669b9d0eaa285b4c
+https://in.indeed.com/viewjob?jk=66a0bb2c69f7e0db
 https://in.indeed.com/viewjob?jk=66b15d8ec25c204b
 https://in.indeed.com/viewjob?jk=66cc10625446ea81
 https://in.indeed.com/viewjob?jk=6721cfce363025dc
@@ -3078,6 +3080,7 @@ https://www.naukri.com/job-listings-financial-analyst-ca-intermediate-finspan-ad
 https://www.naukri.com/job-listings-financial-analyst-cambium-networks-bengaluru-0-to-1-years-271126920564
 https://www.naukri.com/job-listings-financial-analyst-cambium-networks-bengaluru-0-to-2-years-081226911885
 https://www.naukri.com/job-listings-financial-analyst-corenza-bengaluru-1-to-6-years-141226019540
+https://www.naukri.com/job-listings-financial-analyst-corenza-pune-4-to-5-years-291226025045
 https://www.naukri.com/job-listings-financial-analyst-coretech-infosystems-thiruvananthapuram-0-to-2-years-211226013255
 https://www.naukri.com/job-listings-financial-analyst-corporate-finance-restaurant-chain-in-india-sg-oasis-mumbai-4-to-6-years-131226002627
 https://www.naukri.com/job-listings-financial-analyst-creative-hands-hr-hyderabad-chennai-bengaluru-0-to-4-years-081226003146
@@ -3466,6 +3469,7 @@ https://www.naukri.com/job-listings-hiring-mutual-fund-advisor-ghansoli-navi-mum
 https://www.naukri.com/job-listings-hiring-quality-analyst-bpo-apollo-health-axis-hyderabad-1-to-5-years-171026015078
 https://www.naukri.com/job-listings-hiring-r2r-accounting-analyst-french-language-chennai-trigent-software-chennai-4-to-9-years-181126033056
 https://www.naukri.com/job-listings-hiring-rta-real-time-analyst-axis-services-bengaluru-3-to-5-years-101226020102
+https://www.naukri.com/job-listings-hiring-senior-analyst-customer-support-for-banking-process-6la-bonus-rivera-manpower-services-bengaluru-1-to-5-years-291226025234
 https://www.naukri.com/job-listings-hiring-senior-analyst-for-sanctions-screening-sar-ctc-8lac-rivera-manpower-services-bengaluru-2-to-6-years-281226009236
 https://www.naukri.com/job-listings-hiring-sme-team-leader-sales-mutual-funds-gurgaon-paisabazaar-paisabazaar-gurugram-1-to-6-years-171226032568
 https://www.naukri.com/job-listings-hiring-sr-analyst-ai-data-security-v-soft-consulting-pune-6-to-10-years-161226039428
