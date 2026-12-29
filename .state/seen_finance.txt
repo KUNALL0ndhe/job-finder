@@ -8,6 +8,7 @@ https://de.indeed.com/viewjob?jk=02f5a8d37fd1fcc4
 https://de.indeed.com/viewjob?jk=03f53be28ec63360
 https://de.indeed.com/viewjob?jk=065b84f427112d8e
 https://de.indeed.com/viewjob?jk=06758588ccdb0abc
+https://de.indeed.com/viewjob?jk=0958629c450ba7ee
 https://de.indeed.com/viewjob?jk=0ae48c277c75c9da
 https://de.indeed.com/viewjob?jk=0b04390c3736c652
 https://de.indeed.com/viewjob?jk=0b60ed062a9dc996
@@ -37,6 +38,7 @@ https://de.indeed.com/viewjob?jk=29067d266c392110
 https://de.indeed.com/viewjob?jk=2a19a43cb56ea2c1
 https://de.indeed.com/viewjob?jk=2e408d1243857fd4
 https://de.indeed.com/viewjob?jk=2f83c0829c7429eb
+https://de.indeed.com/viewjob?jk=325ac1e80eb96d34
 https://de.indeed.com/viewjob?jk=334d63fa798ccc2f
 https://de.indeed.com/viewjob?jk=353e627329ce91d6
 https://de.indeed.com/viewjob?jk=3ae7005909afd800
@@ -45,6 +47,7 @@ https://de.indeed.com/viewjob?jk=4438ab17cc6ff4d2
 https://de.indeed.com/viewjob?jk=49a493123dfdfed3
 https://de.indeed.com/viewjob?jk=49ccc5dbc1b44aa8
 https://de.indeed.com/viewjob?jk=49cce1be08e108ed
+https://de.indeed.com/viewjob?jk=4f30f807af40e3c5
 https://de.indeed.com/viewjob?jk=5112c1ad7bd50d1e
 https://de.indeed.com/viewjob?jk=51c2c856620facbf
 https://de.indeed.com/viewjob?jk=5296f44bdc288480
@@ -68,6 +71,7 @@ https://de.indeed.com/viewjob?jk=781b795f71c5a442
 https://de.indeed.com/viewjob?jk=7b97ba7e02399803
 https://de.indeed.com/viewjob?jk=7d087b0d74172f02
 https://de.indeed.com/viewjob?jk=7f7f423c4e98f4fa
+https://de.indeed.com/viewjob?jk=81c3f59b15b86da1
 https://de.indeed.com/viewjob?jk=821a2117f3018523
 https://de.indeed.com/viewjob?jk=823b304a333367c2
 https://de.indeed.com/viewjob?jk=85cda0f67b0d6e33
@@ -211,6 +215,7 @@ https://ie.indeed.com/viewjob?jk=40ff21c63ebd0676
 https://ie.indeed.com/viewjob?jk=45363d4b092fb811
 https://ie.indeed.com/viewjob?jk=4604085560982304
 https://ie.indeed.com/viewjob?jk=461101b5f2aa0e58
+https://ie.indeed.com/viewjob?jk=46d1edaafc772bf4
 https://ie.indeed.com/viewjob?jk=47ac6a9b4075903e
 https://ie.indeed.com/viewjob?jk=4ac48a7201232154
 https://ie.indeed.com/viewjob?jk=4ca863d215c80311
@@ -1119,6 +1124,7 @@ https://in.indeed.com/viewjob?jk=6759378733d6258c
 https://in.indeed.com/viewjob?jk=67751221d2b08163
 https://in.indeed.com/viewjob?jk=678a807b14fcc950
 https://in.indeed.com/viewjob?jk=67a426ad06a12a44
+https://in.indeed.com/viewjob?jk=67f3825d3bbd7a88
 https://in.indeed.com/viewjob?jk=6861ebe714d74142
 https://in.indeed.com/viewjob?jk=68eca8a1fc0a81d2
 https://in.indeed.com/viewjob?jk=693edeca372ab2cb
@@ -1247,6 +1253,7 @@ https://in.indeed.com/viewjob?jk=7bb4023185873da7
 https://in.indeed.com/viewjob?jk=7c3f2f31b592d6d5
 https://in.indeed.com/viewjob?jk=7c4cbb3172551e32
 https://in.indeed.com/viewjob?jk=7c6f82cfd3e27aef
+https://in.indeed.com/viewjob?jk=7ca42daddf001032
 https://in.indeed.com/viewjob?jk=7cb43dacf054c27d
 https://in.indeed.com/viewjob?jk=7cc45fbec5744718
 https://in.indeed.com/viewjob?jk=7ccb1838daec98f4
@@ -2117,8 +2124,10 @@ https://nl.indeed.com/viewjob?jk=070a5c939cdbf8c4
 https://nl.indeed.com/viewjob?jk=08238c0a57106498
 https://nl.indeed.com/viewjob?jk=08f5df60529c125c
 https://nl.indeed.com/viewjob?jk=0957ca7cf761ac24
+https://nl.indeed.com/viewjob?jk=09b2926fd163a398
 https://nl.indeed.com/viewjob?jk=0c2948512d093f20
 https://nl.indeed.com/viewjob?jk=13fa41e07f6eb53e
+https://nl.indeed.com/viewjob?jk=15b0678a5f5f0414
 https://nl.indeed.com/viewjob?jk=183d9053093cdde5
 https://nl.indeed.com/viewjob?jk=1b04e71d5b956f6c
 https://nl.indeed.com/viewjob?jk=1cce693ca61aafa7
@@ -3343,6 +3352,7 @@ https://www.naukri.com/job-listings-front-office-project-manager-business-analys
 https://www.naukri.com/job-listings-functional-analyst-quality-analyst-iob-institutional-order-book-team-mumbai-8-to-12-years-101226020810
 https://www.naukri.com/job-listings-functional-business-analyst-exp-fund-accounting-hybrid-intelli-search-services-mumbai-all-areas-3-to-8-years-161026014642
 https://www.naukri.com/job-listings-functional-product-analyst-trade-finance-thakral-one-solutions-pvt-ltd-bengaluru-4-to-9-years-111226926821
+https://www.naukri.com/job-listings-fund-accountant-black-turtle-bengaluru-10-to-15-years-291226026342
 https://www.naukri.com/job-listings-fund-accountant-csc-mumbai-0-to-0-years-081226055301
 https://www.naukri.com/job-listings-fund-accountant-finsq-gurugram-4-to-9-years-011226030215
 https://www.naukri.com/job-listings-fund-accountant-hedge-funds-ca-fresher-mbafresher-investmentbanking-teamware-solutions-mumbai-0-to-4-years-111226017999
