@@ -355,6 +355,7 @@ https://ie.indeed.com/viewjob?jk=f063d5f0bc873d22
 https://ie.indeed.com/viewjob?jk=f353963323d6df30
 https://ie.indeed.com/viewjob?jk=f5406853102438d5
 https://ie.indeed.com/viewjob?jk=f54387a995574a6d
+https://ie.indeed.com/viewjob?jk=f545e63b9b6e0f85
 https://ie.indeed.com/viewjob?jk=f6f9d67363bb77ea
 https://ie.indeed.com/viewjob?jk=f70025625c127b10
 https://ie.indeed.com/viewjob?jk=f77029f17f1f5ecf
@@ -1340,6 +1341,7 @@ https://in.indeed.com/viewjob?jk=85ba303ebb81953c
 https://in.indeed.com/viewjob?jk=85e267d75a57369b
 https://in.indeed.com/viewjob?jk=86449a2cb88619ef
 https://in.indeed.com/viewjob?jk=864beafd4d40bfa7
+https://in.indeed.com/viewjob?jk=869c6328b7aadce2
 https://in.indeed.com/viewjob?jk=86c3695f31e622bc
 https://in.indeed.com/viewjob?jk=86f03b8af19ba00f
 https://in.indeed.com/viewjob?jk=86fd681319f30730
@@ -2270,6 +2272,7 @@ https://nl.indeed.com/viewjob?jk=ee84eae34c20e509
 https://nl.indeed.com/viewjob?jk=f048372e8d6c61bf
 https://nl.indeed.com/viewjob?jk=f1889299e2823d34
 https://nl.indeed.com/viewjob?jk=f5891ec096e63e44
+https://nl.indeed.com/viewjob?jk=f9650356f4f74b2f
 https://nl.indeed.com/viewjob?jk=fc999a23b511c4d6
 https://nl.indeed.com/viewjob?jk=feaa6397f7ab6cf7
 https://nl.indeed.com/viewjob?jk=ff59ccb64a2d2c0a
@@ -3027,6 +3030,7 @@ https://www.naukri.com/job-listings-digital-mktg-advisory-senior-analyst-accentu
 https://www.naukri.com/job-listings-digital-mktg-advisory-senior-analyst-accenture-solutions-pvt-ltd-mumbai-5-to-8-years-151226922421
 https://www.naukri.com/job-listings-digital-mktg-advisory-senior-analyst-accenture-solutions-pvt-ltd-mumbai-5-to-8-years-211226915774
 https://www.naukri.com/job-listings-digital-mktg-advisory-senior-analyst-accenture-solutions-pvt-ltd-mumbai-5-to-8-years-301226919532
+https://www.naukri.com/job-listings-digital-qa-senior-analyst-omnicom-global-solutions-gurugram-5-to-10-years-301226028319
 https://www.naukri.com/job-listings-digitial-product-management-sr-analyst-pepsico-global-business-services-india-llp-hyderabad-gurugram-9-to-14-years-031126929104
 https://www.naukri.com/job-listings-director-fund-raising-investor-relations-promilo-pune-6-to-11-years-081226908132
 https://www.naukri.com/job-listings-dlp-analyst-ericsson-india-global-services-pvt-ltd-kolkata-3-to-8-years-221226501037
@@ -4815,6 +4819,7 @@ https://www.naukri.com/job-listings-sr-analyst-sales-support-tata-communications
 https://www.naukri.com/job-listings-sr-analyst-sr-sme-tl-am-rtr-ggn-imaginators-try-going-beyond-gurugram-delhi-ncr-5-to-10-years-240226022862
 https://www.naukri.com/job-listings-sr-analyst-supply-chain-analytics-infosun-technology-mumbai-chennai-3-to-5-years-091226029733
 https://www.naukri.com/job-listings-sr-analyst-tax-compliance-backfiling-avalara-technologies-pvt-ltd-pune-3-to-4-years-111226926254
+https://www.naukri.com/job-listings-sr-analyst-test-engineer-thryve-digital-health-llp-hyderabad-chennai-3-to-6-years-301226927008
 https://www.naukri.com/job-listings-sr-associate-analyst-black-turtle-bengaluru-2-to-6-years-301126035305
 https://www.naukri.com/job-listings-sr-associate-credit-analyst-fynx-capital-ltd-mumbai-suburban-2-to-4-years-081226048134
 https://www.naukri.com/job-listings-sr-billing-analyst-immediate-joiners-bengaluru-venpa-staffing-bengaluru-5-to-10-years-111225016338

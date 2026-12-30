@@ -173,6 +173,7 @@ https://de.indeed.com/viewjob?jk=671f8fe1064d62db
 https://de.indeed.com/viewjob?jk=67e7c93bcb8475f8
 https://de.indeed.com/viewjob?jk=67fe897a1f952769
 https://de.indeed.com/viewjob?jk=68271942bab679ac
+https://de.indeed.com/viewjob?jk=68789fffb438fd81
 https://de.indeed.com/viewjob?jk=687b5efc4f26ec18
 https://de.indeed.com/viewjob?jk=6a0b568d29b944af
 https://de.indeed.com/viewjob?jk=6acf0dfcd9b66977
@@ -1122,6 +1123,7 @@ https://in.indeed.com/viewjob?jk=5bf3449dafd493bd
 https://in.indeed.com/viewjob?jk=5c025e3cef5efe6b
 https://in.indeed.com/viewjob?jk=5c2f42211f610825
 https://in.indeed.com/viewjob?jk=5c3755e65030a75e
+https://in.indeed.com/viewjob?jk=5c6e2edd8106b1d0
 https://in.indeed.com/viewjob?jk=5c815b3a634cb90e
 https://in.indeed.com/viewjob?jk=5d0ddcdd6deae1f4
 https://in.indeed.com/viewjob?jk=5d1f97a9abde0f87
@@ -1433,6 +1435,7 @@ https://in.indeed.com/viewjob?jk=9293b5a1f304a747
 https://in.indeed.com/viewjob?jk=92bb3c246df28166
 https://in.indeed.com/viewjob?jk=92c2228c509bbd2b
 https://in.indeed.com/viewjob?jk=92dcf577e6ebf88e
+https://in.indeed.com/viewjob?jk=92f6e75c3746377b
 https://in.indeed.com/viewjob?jk=92fbc2beb9e8e3e5
 https://in.indeed.com/viewjob?jk=932171320d602dc9
 https://in.indeed.com/viewjob?jk=935407e5abe6bf29
@@ -2317,6 +2320,7 @@ https://nl.indeed.com/viewjob?jk=f06e054a3d355fff
 https://nl.indeed.com/viewjob?jk=f0838f2fb037851b
 https://nl.indeed.com/viewjob?jk=f1ab35861854da42
 https://nl.indeed.com/viewjob?jk=f1dfa73e2521810d
+https://nl.indeed.com/viewjob?jk=f273eca63804d71b
 https://nl.indeed.com/viewjob?jk=f342d89c59b98b0d
 https://nl.indeed.com/viewjob?jk=f3db8444fc346049
 https://nl.indeed.com/viewjob?jk=f5c1d461c13c5553
@@ -2324,6 +2328,7 @@ https://nl.indeed.com/viewjob?jk=f5eb137765bcb5ed
 https://nl.indeed.com/viewjob?jk=f66c4420b02b6268
 https://nl.indeed.com/viewjob?jk=f6f401cd63a24986
 https://nl.indeed.com/viewjob?jk=f811ca4ce610c658
+https://nl.indeed.com/viewjob?jk=f9650356f4f74b2f
 https://nl.indeed.com/viewjob?jk=fb2152879d97f867
 https://www.naukri.com/job-listings-advisor-product-management-thryve-digital-health-llp-chennai-2-to-6-years-301226925411
 https://www.naukri.com/job-listings-aem-product-manager-infinites-hr-services-pune-hyderabad-pune-bengaluru-8-to-11-years-301126007637
@@ -3555,6 +3560,7 @@ https://www.naukri.com/job-listings-product-manager-digital-solutions-it-mumbai-
 https://www.naukri.com/job-listings-product-manager-digital-twin-ports-terminals-cma-cgm-mumbai-5-to-10-years-081226021329
 https://www.naukri.com/job-listings-product-manager-distribution-of-wealth-products-rgx-research-mumbai-2-to-6-years-221226024475
 https://www.naukri.com/job-listings-product-manager-domestic-modular-switches-bangalore-talent-leads-hr-bengaluru-5-to-10-years-081226049028
+https://www.naukri.com/job-listings-product-manager-drives-luna-technologies-private-limited-new-delhi-3-to-8-years-301226926748
 https://www.naukri.com/job-listings-product-manager-ecko-cables-mohali-3-to-4-years-081226013107
 https://www.naukri.com/job-listings-product-manager-elgi-equipments-coimbatore-7-to-10-years-231126020422
 https://www.naukri.com/job-listings-product-manager-endurance-international-group-mumbai-3-to-7-years-111226024633
@@ -3802,6 +3808,7 @@ https://www.naukri.com/job-listings-product-manager-smc-finance-delhi-ncr-5-to-8
 https://www.naukri.com/job-listings-product-manager-smc-global-securities-delhi-ncr-3-to-5-years-291226018925
 https://www.naukri.com/job-listings-product-manager-sme-equitas-small-finance-bank-chennai-5-to-10-years-161226030191
 https://www.naukri.com/job-listings-product-manager-sme-skillventory-chennai-5-to-10-years-221226032184
+https://www.naukri.com/job-listings-product-manager-specialist-butterfly-valves-flowserve-india-controls-pvt-limited-bengaluru-10-to-15-years-301226926194
 https://www.naukri.com/job-listings-product-manager-spectrum-talent-management-gujarat-maharashtra-2-to-7-years-031126021377
 https://www.naukri.com/job-listings-product-manager-speed-cloud-supreme-nxtgen-bengaluru-3-to-5-years-221226014394
 https://www.naukri.com/job-listings-product-manager-starclinch-new-delhi-1-to-3-years-231226926925
@@ -3949,6 +3956,7 @@ https://www.naukri.com/job-listings-salesforce-business-analyst-hexaware-technol
 https://www.naukri.com/job-listings-salesforce-business-analyst-hexaware-technologies-pune-chennai-bengaluru-4-to-6-years-011226032506
 https://www.naukri.com/job-listings-salesforce-business-analyst-life-sciences-deloitte-us-india-offices-hyderabad-bengaluru-3-to-8-years-210725023488
 https://www.naukri.com/job-listings-salesforce-business-analyst-lsc-senior-associate-pwc-acceleration-center-india-hyderabad-pune-bengaluru-4-to-8-years-121226015456
+https://www.naukri.com/job-listings-salesforce-business-analyst-moxieit-digital-bengaluru-delhi-ncr-10-to-18-years-301226926330
 https://www.naukri.com/job-listings-salesforce-business-analyst-net-connect-bengaluru-0-to-0-years-081226053078
 https://www.naukri.com/job-listings-salesforce-business-analyst-net-connect-delhi-ncr-7-to-11-years-281226014018
 https://www.naukri.com/job-listings-salesforce-business-analyst-seasearcher-india-chennai-4-to-9-years-271126056898
