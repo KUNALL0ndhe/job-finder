@@ -543,6 +543,7 @@ https://in.indeed.com/viewjob?jk=163a8fbc53f6ff9a
 https://in.indeed.com/viewjob?jk=163e2116516a82fa
 https://in.indeed.com/viewjob?jk=1661926e5adde12d
 https://in.indeed.com/viewjob?jk=16b2ef8a70c75edb
+https://in.indeed.com/viewjob?jk=16c39ae4d303ba4d
 https://in.indeed.com/viewjob?jk=16d531320b8b1fde
 https://in.indeed.com/viewjob?jk=16dbc5dc33790c0e
 https://in.indeed.com/viewjob?jk=16f8706f29ee744f
@@ -2645,6 +2646,7 @@ https://www.naukri.com/job-listings-business-analyst-newgen-mumbai-all-areas-3-t
 https://www.naukri.com/job-listings-business-analyst-paramatrix-technologies-pune-7-to-9-years-101226017736
 https://www.naukri.com/job-listings-business-analyst-photon-bengaluru-4-to-8-years-141226025999
 https://www.naukri.com/job-listings-business-analyst-prior-hr-services-pune-mumbai-all-areas-3-to-7-years-281226015221
+https://www.naukri.com/job-listings-business-analyst-protiviti-india-hyderabad-pune-bengaluru-8-to-12-years-301226015586
 https://www.naukri.com/job-listings-business-analyst-r-k-placements-ahmedabad-3-to-6-years-191226009156
 https://www.naukri.com/job-listings-business-analyst-rampup-techno-solutions-chennai-0-to-1-years-301126005159
 https://www.naukri.com/job-listings-business-analyst-recruise-india-consulting-bengaluru-5-to-7-years-101226023126
@@ -3054,6 +3056,7 @@ https://www.naukri.com/job-listings-finance-accounting-banking-capital-reporting
 https://www.naukri.com/job-listings-finance-analyst-accounts-receivable-billing-cash-application-visa-consolidated-support-services-india-pvt-ltd-bengaluru-3-to-5-years-171226928733
 https://www.naukri.com/job-listings-finance-analyst-accurate-hires-vadodara-0-to-2-years-071226005158
 https://www.naukri.com/job-listings-finance-analyst-ar-billing-invoice-generation-ncr-corporation-india-pvt-ltd-mumbai-1-to-6-years-170826007973
+https://www.naukri.com/job-listings-finance-analyst-ca-inter-semi-qualified-ca-vr-advisory-hyderabad-0-to-2-years-301226015781
 https://www.naukri.com/job-listings-finance-analyst-data-analytics-ecolab-global-services-pune-2-to-5-years-171226032361
 https://www.naukri.com/job-listings-finance-analyst-fp-a-aspire-succeed-hr-pune-3-to-8-years-230926913080
 https://www.naukri.com/job-listings-finance-analyst-innov8-oyo-prism-oyo-gurugram-1-to-6-years-071226006050
@@ -3610,6 +3613,7 @@ https://www.naukri.com/job-listings-investment-corporate-banking-analyst-black-t
 https://www.naukri.com/job-listings-investment-data-analyst-symphoni-hr-mumbai-8-to-12-years-231226027735
 https://www.naukri.com/job-listings-investment-operations-associate-remote-semetrics-technologies-ahmedabad-1-to-6-years-191226015833
 https://www.naukri.com/job-listings-investment-operations-associate-remote-semetrics-technologies-coimbatore-1-to-6-years-241226008444
+https://www.naukri.com/job-listings-investment-operations-associate-remote-semetrics-technologies-jaipur-1-to-6-years-301226015342
 https://www.naukri.com/job-listings-investment-research-analyst-global-markets-portfolio-strategy-ai-ska-alliance-raipur-5-to-10-years-191226015113
 https://www.naukri.com/job-listings-investor-relations-and-fundraising-debt-angels-venture-private-limited-mumbai-5-to-10-years-021226021080
 https://www.naukri.com/job-listings-investor-reporting-analyst-cgi-hyderabad-1-to-5-years-031126010833
@@ -3639,6 +3643,7 @@ https://www.naukri.com/job-listings-junior-research-analyst-merit-data-and-techn
 https://www.naukri.com/job-listings-junior-valuation-analyst-sharp-409a-bengaluru-0-to-1-years-081226911759
 https://www.naukri.com/job-listings-kyc-analyst-aml-analyst-net-connect-bengaluru-3-to-8-years-031226028304
 https://www.naukri.com/job-listings-kyc-analyst-client-onboarding-kiya-ai-mumbai-2-to-3-years-151226034875
+https://www.naukri.com/job-listings-kyc-analyst-enrich-money-chennai-0-to-1-years-301226016425
 https://www.naukri.com/job-listings-kyc-analyst-international-kyc-tp-chennai-1-to-5-years-010926036889
 https://www.naukri.com/job-listings-kyc-analyst-periodic-review-kiya-ai-mumbai-suburban-thane-navi-mumbai-4-to-5-years-291026030158
 https://www.naukri.com/job-listings-kyc-analyst-sightspectrum-hyderabad-bengaluru-1-to-4-years-081226013340
@@ -3800,6 +3805,7 @@ https://www.naukri.com/job-listings-merger-and-acquisition-analyst-nexdigm-skp-m
 https://www.naukri.com/job-listings-merger-and-acquisition-analyst-think-people-solutions-pune-chennai-bengaluru-4-to-9-years-041226030839
 https://www.naukri.com/job-listings-mgr-sr-mgr-ai-business-analyst-turning-point-manpower-consultants-mumbai-6-to-8-years-141226023792
 https://www.naukri.com/job-listings-middle-office-investment-operations-teamware-solutions-chennai-1-to-4-years-251126027856
+https://www.naukri.com/job-listings-middle-office-trade-support-derivatives-teamware-solutions-chennai-1-to-5-years-301226016072
 https://www.naukri.com/job-listings-mis-analyst-aaditas-hr-advisory-mumbai-1-to-4-years-071026048349
 https://www.naukri.com/job-listings-mis-analyst-finance-accounts-shahi-bengaluru-1-to-4-years-011226030783
 https://www.naukri.com/job-listings-mis-cost-analyst-finance-accounts-independent-recruitment-consultant-freelancer-pune-3-to-5-years-241126021052
@@ -4364,6 +4370,7 @@ https://www.naukri.com/job-listings-senior-analyst-dodge-construction-network-ko
 https://www.naukri.com/job-listings-senior-analyst-domain-expert-ai-agentic-ai-automation-pre-sales-serendipity-corporate-services-bengaluru-8-to-12-years-141226916268
 https://www.naukri.com/job-listings-senior-analyst-domain-expert-ai-agentic-ai-automation-serendipity-corporate-services-bengaluru-8-to-10-years-141226916301
 https://www.naukri.com/job-listings-senior-analyst-eclerx-mumbai-all-areas-2-to-4-years-271126056487
+https://www.naukri.com/job-listings-senior-analyst-ehrs-hercolleagues-bengaluru-4-to-6-years-301226016619
 https://www.naukri.com/job-listings-senior-analyst-energy-and-utility-exemplar-luxury-group-bengaluru-3-to-7-years-031126019711
 https://www.naukri.com/job-listings-senior-analyst-enterprise-incident-management-invesco-hyderabad-pvt-ltd-hyderabad-3-to-5-years-261126939739
 https://www.naukri.com/job-listings-senior-analyst-environmental-testing-air-stack-sludge-atmy-analytical-labs-private-limited-greater-noida-3-to-8-years-281126013479
