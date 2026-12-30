@@ -6,6 +6,7 @@ https://de.indeed.com/viewjob?jk=01c7d3e971f2203d
 https://de.indeed.com/viewjob?jk=0274aa9153286041
 https://de.indeed.com/viewjob?jk=02f5a8d37fd1fcc4
 https://de.indeed.com/viewjob?jk=03f53be28ec63360
+https://de.indeed.com/viewjob?jk=0523bcdeb62e7cdf
 https://de.indeed.com/viewjob?jk=065b84f427112d8e
 https://de.indeed.com/viewjob?jk=06758588ccdb0abc
 https://de.indeed.com/viewjob?jk=0958629c450ba7ee
@@ -866,6 +867,7 @@ https://in.indeed.com/viewjob?jk=42394364783af76c
 https://in.indeed.com/viewjob?jk=425f7df9426afccf
 https://in.indeed.com/viewjob?jk=426c6f1f65aa4891
 https://in.indeed.com/viewjob?jk=42d46a693282780b
+https://in.indeed.com/viewjob?jk=42e8864783c7a33e
 https://in.indeed.com/viewjob?jk=430bdcc11ab3a439
 https://in.indeed.com/viewjob?jk=4311641686c3ab10
 https://in.indeed.com/viewjob?jk=4316e082c4c180d3
@@ -1666,6 +1668,7 @@ https://in.indeed.com/viewjob?jk=b6a1ad67d5e1ad2c
 https://in.indeed.com/viewjob?jk=b6d1dc5d4ef42589
 https://in.indeed.com/viewjob?jk=b704ccd04aeaaf61
 https://in.indeed.com/viewjob?jk=b71c4447a57ce43b
+https://in.indeed.com/viewjob?jk=b7478f781c6d3436
 https://in.indeed.com/viewjob?jk=b7719ec4024be0a9
 https://in.indeed.com/viewjob?jk=b784aa5f650d1919
 https://in.indeed.com/viewjob?jk=b7b7674ca96c4cf7
@@ -2839,6 +2842,7 @@ https://www.naukri.com/job-listings-credit-analyst-kornferry-pune-2-to-6-years-3
 https://www.naukri.com/job-listings-credit-analyst-kotak-mahindra-bank-delhi-ncr-mumbai-all-areas-0-to-7-years-061126012720
 https://www.naukri.com/job-listings-credit-analyst-leveraged-finance-symphoni-hr-mumbai-2-to-5-years-181226023783
 https://www.naukri.com/job-listings-credit-analyst-non-banking-finance-company-nbfc-premier-consultants-mumbai-all-areas-4-to-9-years-211226006545
+https://www.naukri.com/job-listings-credit-analyst-novotree-minds-consulting-delhi-ncr-10-to-16-years-301226008345
 https://www.naukri.com/job-listings-credit-analyst-novotree-minds-consulting-mumbai-ahmedabad-delhi-ncr-7-to-12-years-231226010268
 https://www.naukri.com/job-listings-credit-analyst-novotree-minds-consulting-navi-mumbai-mumbai-all-areas-8-to-12-years-231226013064
 https://www.naukri.com/job-listings-credit-analyst-project-finance-infra-finance-1-years-pune-hybrid-crescendo-global-leadership-hiring-india-pune-1-to-4-years-281126009668
@@ -3493,6 +3497,7 @@ https://www.naukri.com/job-listings-hiring-quality-analyst-bpo-apollo-health-axi
 https://www.naukri.com/job-listings-hiring-r2r-accounting-analyst-french-language-chennai-trigent-software-chennai-4-to-9-years-181126033056
 https://www.naukri.com/job-listings-hiring-rta-real-time-analyst-axis-services-bengaluru-3-to-5-years-101226020102
 https://www.naukri.com/job-listings-hiring-senior-analyst-customer-support-for-banking-process-6la-bonus-rivera-manpower-services-bengaluru-1-to-5-years-291226025234
+https://www.naukri.com/job-listings-hiring-senior-analyst-customer-support-for-banking-process-6la-rivera-manpower-services-bengaluru-1-to-5-years-301226008150
 https://www.naukri.com/job-listings-hiring-senior-analyst-for-sanctions-screening-sar-ctc-8lac-rivera-manpower-services-bengaluru-2-to-6-years-281226009236
 https://www.naukri.com/job-listings-hiring-sme-team-leader-sales-mutual-funds-gurgaon-paisabazaar-paisabazaar-gurugram-1-to-6-years-171226032568
 https://www.naukri.com/job-listings-hiring-sr-analyst-ai-data-security-v-soft-consulting-pune-6-to-10-years-161226039428
