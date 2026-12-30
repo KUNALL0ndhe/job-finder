@@ -810,6 +810,7 @@ https://in.indeed.com/viewjob?jk=3a1208701d8ec93f
 https://in.indeed.com/viewjob?jk=3a205f658dfb2c05
 https://in.indeed.com/viewjob?jk=3a305f9015afe9eb
 https://in.indeed.com/viewjob?jk=3a3ed02f41c584e9
+https://in.indeed.com/viewjob?jk=3a7dd348b6eb9430
 https://in.indeed.com/viewjob?jk=3a9db341f7265a24
 https://in.indeed.com/viewjob?jk=3ab647a95d6cd186
 https://in.indeed.com/viewjob?jk=3aeae43b21243f6f
@@ -1262,6 +1263,7 @@ https://in.indeed.com/viewjob?jk=78e5857b46c6addb
 https://in.indeed.com/viewjob?jk=78ede96ed11c0761
 https://in.indeed.com/viewjob?jk=7910bfa94dd73e48
 https://in.indeed.com/viewjob?jk=7954b0dbe0704212
+https://in.indeed.com/viewjob?jk=798c8ef787fb9244
 https://in.indeed.com/viewjob?jk=79ab5773569f5ef5
 https://in.indeed.com/viewjob?jk=79acd22b62caf1c5
 https://in.indeed.com/viewjob?jk=79bb981e6b439861
@@ -1584,6 +1586,7 @@ https://in.indeed.com/viewjob?jk=a8270a6151b1de1c
 https://in.indeed.com/viewjob?jk=a831b0ab7d25455a
 https://in.indeed.com/viewjob?jk=a87a3bd85d48628f
 https://in.indeed.com/viewjob?jk=a8a9b64cced40b9d
+https://in.indeed.com/viewjob?jk=a8ab6ffa17e4020d
 https://in.indeed.com/viewjob?jk=a8b39075dd318706
 https://in.indeed.com/viewjob?jk=a911b89f466d0243
 https://in.indeed.com/viewjob?jk=a9364e965827efc7
@@ -1988,6 +1991,7 @@ https://in.indeed.com/viewjob?jk=e3d7d6a770e20729
 https://in.indeed.com/viewjob?jk=e3edbf66f915ed02
 https://in.indeed.com/viewjob?jk=e4442df1b5a048f5
 https://in.indeed.com/viewjob?jk=e4496e4028cfdd18
+https://in.indeed.com/viewjob?jk=e4578ff488a4fa22
 https://in.indeed.com/viewjob?jk=e4707a36e02b469f
 https://in.indeed.com/viewjob?jk=e4733b493a623996
 https://in.indeed.com/viewjob?jk=e48c45117f9da60a
@@ -2028,6 +2032,7 @@ https://in.indeed.com/viewjob?jk=ec5a836054e94f7d
 https://in.indeed.com/viewjob?jk=ecab1bf4013ec95d
 https://in.indeed.com/viewjob?jk=ecb37db74d58a953
 https://in.indeed.com/viewjob?jk=ecc68ce2a2dd62e3
+https://in.indeed.com/viewjob?jk=ecd2b58e16342248
 https://in.indeed.com/viewjob?jk=ed530666f545b7b3
 https://in.indeed.com/viewjob?jk=ed6570f1e4d10bf2
 https://in.indeed.com/viewjob?jk=ed6d20c44008ff1d
@@ -2110,6 +2115,7 @@ https://in.indeed.com/viewjob?jk=f7c8a8834b9d5949
 https://in.indeed.com/viewjob?jk=f8349bac6e7d97ca
 https://in.indeed.com/viewjob?jk=f8618ed046ab402e
 https://in.indeed.com/viewjob?jk=f88655a1adfc97ac
+https://in.indeed.com/viewjob?jk=f8a3d615271f7ea7
 https://in.indeed.com/viewjob?jk=f8e4029a5919835b
 https://in.indeed.com/viewjob?jk=f9542a9caa6621bf
 https://in.indeed.com/viewjob?jk=f9575828f1c7a7b6
@@ -2154,6 +2160,7 @@ https://in.indeed.com/viewjob?jk=ff985c3f59471baf
 https://in.indeed.com/viewjob?jk=ffb77c146b8f6a0d
 https://nl.indeed.com/viewjob?jk=02e8094c51f4a640
 https://nl.indeed.com/viewjob?jk=05c85fdd38a1ac2d
+https://nl.indeed.com/viewjob?jk=061cc898cf961cdf
 https://nl.indeed.com/viewjob?jk=070a5c939cdbf8c4
 https://nl.indeed.com/viewjob?jk=08238c0a57106498
 https://nl.indeed.com/viewjob?jk=08f5df60529c125c
@@ -2418,6 +2425,7 @@ https://www.naukri.com/job-listings-analyst-indospace-development-management-mum
 https://www.naukri.com/job-listings-analyst-insights-guidepoint-mumbai-3-to-8-years-181226501294
 https://www.naukri.com/job-listings-analyst-integrity-mentors-pvt-ltd-gurugram-0-to-3-years-251126026914
 https://www.naukri.com/job-listings-analyst-investment-reporting-great-west-global-business-services-bengaluru-3-to-8-years-221226021566
+https://www.naukri.com/job-listings-analyst-investments-real-estate-alpine-executive-search-mumbai-mumbai-all-areas-2-to-7-years-301226028052
 https://www.naukri.com/job-listings-analyst-investor-accounting-mba-m-com-freshers-only-onity-group-bengaluru-0-to-0-years-091226043587
 https://www.naukri.com/job-listings-analyst-iqvia-biotech-bengaluru-0-to-3-years-271126502732
 https://www.naukri.com/job-listings-analyst-jones-lang-lasalle-property-consultants-india-pv-t-ltd-bengaluru-0-to-5-years-181226913901
@@ -2560,6 +2568,7 @@ https://www.naukri.com/job-listings-assurance-sr-associate-2-pe-funds-rsm-delive
 https://www.naukri.com/job-listings-australian-investment-analyst-funds-etfs-portfolio-reporting-sand-martin-consultants-gurugram-2-to-6-years-021226051508
 https://www.naukri.com/job-listings-australian-mortgage-process-credit-analyst-ambient-consultancy-mumbai-mumbai-all-areas-0-to-2-years-161226017678
 https://www.naukri.com/job-listings-avp-business-planning-analyst-bean-hr-consulting-gurugram-6-to-11-years-221226019187
+https://www.naukri.com/job-listings-avp-investor-relations-corporate-development-m-a-and-fundraising-fyndbridge-consulting-services-mumbai-navi-mumbai-mumbai-all-areas-6-to-10-years-301226027899
 https://www.naukri.com/job-listings-avp-loan-iq-business-analyst-talent-hr-networks-bengaluru-5-to-10-years-051226009325
 https://www.naukri.com/job-listings-avp-manager-mutual-fund-asset-mgmt-co-corporate-marketing-bharathire-com-private-limited-pune-delhi-ncr-mumbai-all-areas-3-to-8-years-310826913382
 https://www.naukri.com/job-listings-avp-private-equity-fund-accounting-apex-group-pune-gurugram-bengaluru-8-to-13-years-121226012654
@@ -2855,6 +2864,7 @@ https://www.naukri.com/job-listings-creative-production-senior-analyst-accenture
 https://www.naukri.com/job-listings-creative-production-senior-analyst-accenture-solutions-pvt-ltd-mumbai-6-to-11-years-281226903661
 https://www.naukri.com/job-listings-creative-production-senior-analyst-accenture-solutions-pvt-ltd-navi-mumbai-5-to-8-years-091226913405
 https://www.naukri.com/job-listings-creative-production-senior-analyst-accenture-solutions-pvt-ltd-navi-mumbai-5-to-8-years-151226932818
+https://www.naukri.com/job-listings-credit-analyst-africa-markets-intellectual-capital-hr-consulting-mumbai-all-areas-5-to-8-years-301226028054
 https://www.naukri.com/job-listings-credit-analyst-axis-bank-noida-4-to-9-years-291226012586
 https://www.naukri.com/job-listings-credit-analyst-axis-finance-afl-mumbai-4-to-8-years-211226007511
 https://www.naukri.com/job-listings-credit-analyst-bangalore-nlb-services-bangalore-rural-bengaluru-3-to-7-years-231226030423
@@ -4426,6 +4436,7 @@ https://www.naukri.com/job-listings-senior-analyst-finance-performance-reporting
 https://www.naukri.com/job-listings-senior-analyst-finance-the-founders-foundry-mumbai-2-to-6-years-091226029723
 https://www.naukri.com/job-listings-senior-analyst-financial-management-jones-lang-lasalle-property-consultants-india-pv-t-ltd-gurugram-0-to-4-years-151226917281
 https://www.naukri.com/job-listings-senior-analyst-financial-management-jones-lang-lasalle-property-consultants-india-pv-t-ltd-gurugram-7-to-12-years-071226923164
+https://www.naukri.com/job-listings-senior-analyst-financial-management-jones-lang-lasalle-property-consultants-india-pv-t-ltd-gurugram-7-to-12-years-301226923675
 https://www.naukri.com/job-listings-senior-analyst-financial-planning-and-analysis-xpo-india-shared-services-pune-7-to-10-years-301126002296
 https://www.naukri.com/job-listings-senior-analyst-financial-services-hindco-recruitment-consultants-bengaluru-2-to-7-years-271126955717
 https://www.naukri.com/job-listings-senior-analyst-financial-services-hindco-recruitment-consultants-gurugram-2-to-7-years-271126946036
@@ -4589,6 +4600,7 @@ https://www.naukri.com/job-listings-senior-business-analyst-and-pmo-global-corpo
 https://www.naukri.com/job-listings-senior-business-analyst-bajaj-finance-limited-pune-4-to-6-years-051126933831
 https://www.naukri.com/job-listings-senior-business-analyst-broadridge-capital-markets-kk-software-associates-pune-bengaluru-8-to-10-years-041226010767
 https://www.naukri.com/job-listings-senior-business-analyst-cashify-gurugram-7-to-12-years-101226033695
+https://www.naukri.com/job-listings-senior-business-analyst-fil-india-business-and-research-services-private-limited-bengaluru-3-to-8-years-301226925222
 https://www.naukri.com/job-listings-senior-business-analyst-finance-costing-atlas-copco-group-pune-6-to-9-years-081226030316
 https://www.naukri.com/job-listings-senior-business-analyst-guidewire-epam-systems-hyderabad-pune-chennai-5-to-8-years-051126025561
 https://www.naukri.com/job-listings-senior-business-analyst-investment-banking-epam-systems-pune-5-to-8-years-061126026029
