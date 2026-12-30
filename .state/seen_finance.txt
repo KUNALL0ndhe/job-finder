@@ -1140,6 +1140,7 @@ https://in.indeed.com/viewjob?jk=678a807b14fcc950
 https://in.indeed.com/viewjob?jk=67a426ad06a12a44
 https://in.indeed.com/viewjob?jk=67f3825d3bbd7a88
 https://in.indeed.com/viewjob?jk=6861ebe714d74142
+https://in.indeed.com/viewjob?jk=68867db42f354519
 https://in.indeed.com/viewjob?jk=68eca8a1fc0a81d2
 https://in.indeed.com/viewjob?jk=693edeca372ab2cb
 https://in.indeed.com/viewjob?jk=6946f0bce3453d61
@@ -2917,6 +2918,7 @@ https://www.naukri.com/job-listings-data-analyst-capital-domain-lib-cap-infotech
 https://www.naukri.com/job-listings-data-analyst-careernet-bengaluru-2-to-4-years-111226015515
 https://www.naukri.com/job-listings-data-analyst-cubical-financial-services-limited-new-delhi-1-to-5-years-211226011059
 https://www.naukri.com/job-listings-data-analyst-data-engineer-four-star-realty-noida-0-to-3-years-181226019792
+https://www.naukri.com/job-listings-data-analyst-ehrs-hercolleagues-gurugram-2-to-5-years-301226017148
 https://www.naukri.com/job-listings-data-analyst-ey-pune-bengaluru-delhi-ncr-5-to-8-years-090926012020
 https://www.naukri.com/job-listings-data-analyst-finance-accounts-tgt-fuel-technologies-gurugram-2-to-3-years-031226031554
 https://www.naukri.com/job-listings-data-analyst-finance-aim-multiskills-jobs-bengaluru-2-to-5-years-111226011294
@@ -3202,6 +3204,7 @@ https://www.naukri.com/job-listings-financial-analyst-talent-imperii-bengaluru-5
 https://www.naukri.com/job-listings-financial-analyst-talentstream-bengaluru-2-to-6-years-291226024750
 https://www.naukri.com/job-listings-financial-analyst-talentstream-bengaluru-3-to-7-years-161226037734
 https://www.naukri.com/job-listings-financial-analyst-tcg-digital-mumbai-3-to-6-years-141226028695
+https://www.naukri.com/job-listings-financial-analyst-teamware-solutions-bengaluru-4-to-7-years-301226017964
 https://www.naukri.com/job-listings-financial-analyst-technogen-vadodara-2-to-6-years-101226015628
 https://www.naukri.com/job-listings-financial-analyst-the-algebra-group-new-delhi-1-to-2-years-181226029674
 https://www.naukri.com/job-listings-financial-analyst-the-glove-bengaluru-delhi-ncr-mumbai-all-areas-1-to-4-years-151226017684
@@ -3702,6 +3705,7 @@ https://www.naukri.com/job-listings-learning-operations-senior-analyst-accenture
 https://www.naukri.com/job-listings-learning-operations-senior-analyst-accenture-solutions-pvt-ltd-mumbai-5-to-8-years-091226916042
 https://www.naukri.com/job-listings-learning-operations-senior-analyst-accenture-solutions-pvt-ltd-mumbai-5-to-8-years-171226920187
 https://www.naukri.com/job-listings-learning-operations-senior-analyst-accenture-solutions-pvt-ltd-navi-mumbai-5-to-8-years-091226921165
+https://www.naukri.com/job-listings-legal-compliance-analyst-ehrs-hercolleagues-bengaluru-2-to-6-years-301226017515
 https://www.naukri.com/job-listings-linguistics-analyst-telus-digital-ai-data-solutions-bengaluru-0-to-3-years-271126506629
 https://www.naukri.com/job-listings-loan-iq-senior-analyst-thakral-one-solutions-pvt-ltd-bengaluru-2-to-5-years-111126911597
 https://www.naukri.com/job-listings-loan-iq-senior-business-analyst-avp-thakral-one-solutions-pvt-ltd-bengaluru-6-to-9-years-121126931821
