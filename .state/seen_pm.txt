@@ -2268,6 +2268,7 @@ https://nl.indeed.com/viewjob?jk=a63b5d51e1bd2290
 https://nl.indeed.com/viewjob?jk=a72544dc43c96d57
 https://nl.indeed.com/viewjob?jk=a728103b8d35aaad
 https://nl.indeed.com/viewjob?jk=a8a8c2c3a8d0347b
+https://nl.indeed.com/viewjob?jk=aa020595d2728159
 https://nl.indeed.com/viewjob?jk=abad24152eecd076
 https://nl.indeed.com/viewjob?jk=ac42a6310faabc08
 https://nl.indeed.com/viewjob?jk=ac893dac8d1f5f79
@@ -3029,6 +3030,7 @@ https://www.naukri.com/job-listings-business-analyst-sql-cerebra-new-delhi-hyder
 https://www.naukri.com/job-listings-business-analyst-sql-insurance-data-analysis-power-bi-crescendo-global-leadership-hiring-india-pune-gurugram-bengaluru-3-to-8-years-271126057420
 https://www.naukri.com/job-listings-business-analyst-srs-infoway-bengaluru-10-to-15-years-311226915954
 https://www.naukri.com/job-listings-business-analyst-srs-infoway-bengaluru-7-to-12-years-311226921608
+https://www.naukri.com/job-listings-business-analyst-srs-infoway-mumbai-6-to-8-years-311226923247
 https://www.naukri.com/job-listings-business-analyst-straive-hyderabad-gurugram-bengaluru-2-to-6-years-111126012470
 https://www.naukri.com/job-listings-business-analyst-strategy-growth-studio-farms-gurugram-5-to-8-years-181226020007
 https://www.naukri.com/job-listings-business-analyst-strategy-market-insights-dhoot-transmission-bengaluru-4-to-5-years-081226951569
@@ -3057,6 +3059,7 @@ https://www.naukri.com/job-listings-business-analyst-techolution-hyderabad-3-to-
 https://www.naukri.com/job-listings-business-analyst-techrays-navi-mumbai-1-to-3-years-251126024364
 https://www.naukri.com/job-listings-business-analyst-teksystems-global-services-hyderabad-bengaluru-7-to-12-years-271126054285
 https://www.naukri.com/job-listings-business-analyst-teleperformance-global-business-private-limited-gurugram-0-to-5-years-281026925193
+https://www.naukri.com/job-listings-business-analyst-teleperformance-global-business-private-limited-gurugram-0-to-5-years-311226924130
 https://www.naukri.com/job-listings-business-analyst-telliant-systems-chennai-4-to-8-years-171226037572
 https://www.naukri.com/job-listings-business-analyst-test-lead-systems-e-solutions-chennai-5-to-10-years-091226027140
 https://www.naukri.com/job-listings-business-analyst-test-lead-systems-nec-corporation-chennai-5-to-8-years-061226001309
@@ -3396,6 +3399,7 @@ https://www.naukri.com/job-listings-manager-business-analyst-product-management-
 https://www.naukri.com/job-listings-manager-business-analyst-sales-operations-skillventory-pune-8-to-13-years-171126019153
 https://www.naukri.com/job-listings-manager-business-product-management-evolute-group-mumbai-bengaluru-mumbai-all-areas-6-to-11-years-261126041503
 https://www.naukri.com/job-listings-manager-product-management-ai-ml-generative-ai-platforms-visa-consolidated-support-services-india-pvt-ltd-bengaluru-2-to-7-years-111226914773
+https://www.naukri.com/job-listings-manager-product-management-ai-ml-generative-ai-platforms-visa-consolidated-support-services-india-pvt-ltd-bengaluru-2-to-7-years-311226923802
 https://www.naukri.com/job-listings-manager-product-management-indegene-pune-bengaluru-10-to-12-years-091226010287
 https://www.naukri.com/job-listings-manager-product-management-integrations-avalara-technologies-pvt-ltd-pune-4-to-9-years-281226914419
 https://www.naukri.com/job-listings-manager-product-management-voltas-mumbai-5-to-10-years-071226032062
@@ -3999,6 +4003,7 @@ https://www.naukri.com/job-listings-product-owner-salesforce-seikor-group-mumbai
 https://www.naukri.com/job-listings-product-owner-sapiens-p-c-insurance-platform-7-14-yrs-lib-cap-infotech-hyderabad-7-to-12-years-191126013376
 https://www.naukri.com/job-listings-product-owner-signitives-it-solutions-hyderabad-chennai-bengaluru-5-to-10-years-301226017230
 https://www.naukri.com/job-listings-product-owner-srs-infoway-bengaluru-6-to-11-years-311226921529
+https://www.naukri.com/job-listings-product-owner-srs-infoway-bengaluru-8-to-13-years-311226921918
 https://www.naukri.com/job-listings-product-owner-srs-infoway-gurugram-8-to-13-years-311226919077
 https://www.naukri.com/job-listings-product-owner-srs-infoway-pune-8-to-13-years-261126038300
 https://www.naukri.com/job-listings-product-owner-synechron-navi-mumbai-chennai-mumbai-all-areas-5-to-9-years-081226044865
@@ -4417,6 +4422,7 @@ https://www.naukri.com/job-listings-sr-product-manager-product-manager-taxation-
 https://www.naukri.com/job-listings-sr-product-manager-silvermine-software-india-pvt-ltd-bengaluru-6-to-11-years-171226503638
 https://www.naukri.com/job-listings-sr-product-manager-technical-3-point-hrm-gurugram-4-to-9-years-301126026334
 https://www.naukri.com/job-listings-sr-product-manager-visa-consolidated-support-services-india-pvt-ltd-bengaluru-5-to-10-years-221226927879
+https://www.naukri.com/job-listings-sr-product-manager-visa-consolidated-support-services-india-pvt-ltd-bengaluru-5-to-10-years-311226923789
 https://www.naukri.com/job-listings-sr-product-manager-visa-consolidated-support-services-india-pvt-ltd-bengaluru-8-to-13-years-241226917742
 https://www.naukri.com/job-listings-sr-product-owner-hr-tools-nokia-solutions-and-networks-india-p-ltd-bengaluru-5-to-10-years-311226917143
 https://www.naukri.com/job-listings-sr-staff-product-manager-ai-ge-renewable-energy-technologies-private-limited-bengaluru-5-to-10-years-241226917258
@@ -4521,6 +4527,7 @@ https://www.naukri.com/job-listings-urgent-bfsi-hiring-at-nucsoft-ltd-for-busine
 https://www.naukri.com/job-listings-urgent-hiring-business-analyst-insurance-mdindia-pune-3-to-8-years-100726021993
 https://www.naukri.com/job-listings-urgent-hiring-business-analyst-payments-pwc-india-mumbai-all-areas-3-to-8-years-250826026216
 https://www.naukri.com/job-listings-urgent-hiring-for-big4-itom-business-analyst-immediate-joiner-contactx-resource-management-pvt-ltd-mumbai-bengaluru-5-to-10-years-281026911167
+https://www.naukri.com/job-listings-urgent-hiring-for-product-manager-srs-infoway-bengaluru-7-to-12-years-311226923348
 https://www.naukri.com/job-listings-urgent-hiring-sr-business-analyst-capital-market-at-wissen-blr-mum-wissen-technology-bangalore-rural-bengaluru-mumbai-all-areas-8-to-13-years-251126035027
 https://www.naukri.com/job-listings-urgent-immediate-hiring-business-analyst-pm-ist-night-shifts-audigold-virtual-services-kolkata-0-to-4-years-161226043348
 https://www.naukri.com/job-listings-urgent-opening-for-application-owner-product-owner-3i-infotech-thane-navi-mumbai-mumbai-all-areas-3-to-4-years-081226044668
