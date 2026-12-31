@@ -326,6 +326,7 @@ https://de.indeed.com/viewjob?jk=b55973ddc0f4ec8b
 https://de.indeed.com/viewjob?jk=b61199ac22b27c66
 https://de.indeed.com/viewjob?jk=b641abdc180bd088
 https://de.indeed.com/viewjob?jk=b758474f3c1aa051
+https://de.indeed.com/viewjob?jk=b7790024b684d585
 https://de.indeed.com/viewjob?jk=b7edc0b6798255d0
 https://de.indeed.com/viewjob?jk=b7f13a344ada08b4
 https://de.indeed.com/viewjob?jk=b83680f93505dee5
@@ -719,6 +720,7 @@ https://in.indeed.com/viewjob?jk=11a64da3c094d7bd
 https://in.indeed.com/viewjob?jk=11b3921b1281e7f4
 https://in.indeed.com/viewjob?jk=1205585752b0ae82
 https://in.indeed.com/viewjob?jk=120faca40cec00cc
+https://in.indeed.com/viewjob?jk=125358d810d70bbc
 https://in.indeed.com/viewjob?jk=1268b08420860f8c
 https://in.indeed.com/viewjob?jk=128b855bd7793a98
 https://in.indeed.com/viewjob?jk=12b0da04a244a723
@@ -2158,6 +2160,7 @@ https://nl.indeed.com/viewjob?jk=39a47bfafd2ccdb1
 https://nl.indeed.com/viewjob?jk=3a1deebe38cc8ddf
 https://nl.indeed.com/viewjob?jk=3a540c5ea98a6c0b
 https://nl.indeed.com/viewjob?jk=3bf5bf28c30e864e
+https://nl.indeed.com/viewjob?jk=3d47845160f20efa
 https://nl.indeed.com/viewjob?jk=3eece37f5178daa9
 https://nl.indeed.com/viewjob?jk=3fd10f22bcca1e5a
 https://nl.indeed.com/viewjob?jk=4053fbda99053486
@@ -3005,6 +3008,7 @@ https://www.naukri.com/job-listings-business-analyst-servicenow-grc-vivid-edge-c
 https://www.naukri.com/job-listings-business-analyst-servicenow-itsm-cmdb-itam-reve-cloud-inc-bengaluru-5-to-8-years-261126912369
 https://www.naukri.com/job-listings-business-analyst-servicenow-itsm-cmdb-itam-reve-cloud-inc-bengaluru-bengaluru-5-to-8-years-261126917212
 https://www.naukri.com/job-listings-business-analyst-servicenow-nlb-services-noida-5-to-10-years-011226013932
+https://www.naukri.com/job-listings-business-analyst-servicenow-reve-cloud-inc-bengaluru-5-to-8-years-311226925790
 https://www.naukri.com/job-listings-business-analyst-settlements-turtix-digital-solutions-mumbai-7-to-10-years-021226014286
 https://www.naukri.com/job-listings-business-analyst-sg-analytics-bengaluru-5-to-7-years-221226009842
 https://www.naukri.com/job-listings-business-analyst-sg-india-bengaluru-8-to-12-years-300926009795
