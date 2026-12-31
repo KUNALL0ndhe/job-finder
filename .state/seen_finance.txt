@@ -412,6 +412,7 @@ https://in.indeed.com/viewjob?jk=04b03fe2f67fced5
 https://in.indeed.com/viewjob?jk=04e4e9460a61b0a2
 https://in.indeed.com/viewjob?jk=05332d770343fd52
 https://in.indeed.com/viewjob?jk=054978afbae4822d
+https://in.indeed.com/viewjob?jk=054c138da838389c
 https://in.indeed.com/viewjob?jk=057403fbd0524983
 https://in.indeed.com/viewjob?jk=057544f366bc70f6
 https://in.indeed.com/viewjob?jk=058355f26bf9b8fa
@@ -2392,6 +2393,7 @@ https://www.naukri.com/job-listings-analyst-chemical-department-ficci-research-a
 https://www.naukri.com/job-listings-analyst-cir-applied-intelligence-the-hackett-group-hyderabad-3-to-6-years-040926020183
 https://www.naukri.com/job-listings-analyst-clifyx-technology-mumbai-1-to-4-years-181226502944
 https://www.naukri.com/job-listings-analyst-consultant-innergize-solutions-pvt-ltd-mumbai-worli-1-to-2-years-271126920434
+https://www.naukri.com/job-listings-analyst-consultant-innergize-solutions-pvt-ltd-mumbai-worli-1-to-2-years-311226920183
 https://www.naukri.com/job-listings-analyst-corporate-actions-oaktree-capital-management-hyderabad-6-to-11-years-251126502266
 https://www.naukri.com/job-listings-analyst-cpra-retail-hdfc-bank-limited-gurugram-0-to-1-years-211226002011
 https://www.naukri.com/job-listings-analyst-cushman-wakefield-india-pvt-ltd-hyderabad-0-to-5-years-171226934184
@@ -2717,6 +2719,7 @@ https://www.naukri.com/job-listings-business-analyst-supply-chain-management-45k
 https://www.naukri.com/job-listings-business-analyst-techno-functional-mumbai-andheri-east-hybrid-intelli-search-services-mumbai-all-areas-3-to-8-years-131126010253
 https://www.naukri.com/job-listings-business-analyst-teleperformance-global-business-private-limited-gurugram-0-to-5-years-281026925193
 https://www.naukri.com/job-listings-business-analyst-trade-finance-supply-chain-finance-anyworks-in-bengaluru-9-to-10-years-271126920323
+https://www.naukri.com/job-listings-business-analyst-trade-finance-supply-chain-finance-anyworks-in-bengaluru-9-to-10-years-311226920011
 https://www.naukri.com/job-listings-business-analyst-transfer-agency-multifonds-bangalore-allegis-global-solutions-ags-bengaluru-5-to-8-years-021226021726
 https://www.naukri.com/job-listings-business-analyst-transorg-mumbai-all-areas-3-to-5-years-180526014481
 https://www.naukri.com/job-listings-business-analyst-truetech-solutions-bengaluru-6-to-9-years-101226014584
@@ -3815,6 +3818,7 @@ https://www.naukri.com/job-listings-linguistics-analyst-telus-digital-ai-data-so
 https://www.naukri.com/job-listings-loan-iq-senior-analyst-thakral-one-solutions-pvt-ltd-bengaluru-2-to-5-years-111126911597
 https://www.naukri.com/job-listings-loan-iq-senior-business-analyst-avp-thakral-one-solutions-pvt-ltd-bengaluru-6-to-9-years-121126931821
 https://www.naukri.com/job-listings-loaniq-business-analyst-processq-india-bengaluru-5-to-10-years-031226021952
+https://www.naukri.com/job-listings-looking-for-business-analyst-srs-infoway-bengaluru-10-to-15-years-311226921058
 https://www.naukri.com/job-listings-looking-for-business-analyst-with-trade-finance-experience-digiedge-worli-mumbai-3-to-8-years-041226021555
 https://www.naukri.com/job-listings-looking-for-trade-settlement-profile-with-mutual-fund-background-trusha-deepak-joshi-mumbai-mumbai-suburban-5-to-10-years-161226017083
 https://www.naukri.com/job-listings-m-a-analyst-accenture-solutions-pvt-ltd-gurugram-2-to-7-years-251126918854
