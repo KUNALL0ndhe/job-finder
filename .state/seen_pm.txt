@@ -627,6 +627,7 @@ https://in.indeed.com/viewjob?jk=0274255168a91662
 https://in.indeed.com/viewjob?jk=02a21fa6111b5ac7
 https://in.indeed.com/viewjob?jk=02f8ca55f78675ba
 https://in.indeed.com/viewjob?jk=0301dd570e576456
+https://in.indeed.com/viewjob?jk=03355847d56faa30
 https://in.indeed.com/viewjob?jk=0392e8d9a0edfd69
 https://in.indeed.com/viewjob?jk=03c9e8917af7de9a
 https://in.indeed.com/viewjob?jk=03eccdf1938df34d
@@ -1312,6 +1313,7 @@ https://in.indeed.com/viewjob?jk=7cf4132389dc4839
 https://in.indeed.com/viewjob?jk=7d0b17af3340f463
 https://in.indeed.com/viewjob?jk=7dafd48fda304976
 https://in.indeed.com/viewjob?jk=7df411ecb8b5c459
+https://in.indeed.com/viewjob?jk=7dfd27a3da188628
 https://in.indeed.com/viewjob?jk=7e0e98a147cb6356
 https://in.indeed.com/viewjob?jk=7e2294af1312f465
 https://in.indeed.com/viewjob?jk=7eb71981ec357fc2
@@ -1549,6 +1551,7 @@ https://in.indeed.com/viewjob?jk=a1432e759df6cd42
 https://in.indeed.com/viewjob?jk=a18c84252a0b7ce1
 https://in.indeed.com/viewjob?jk=a1a8459ca83c4f95
 https://in.indeed.com/viewjob?jk=a1ae6ce5ab9ca813
+https://in.indeed.com/viewjob?jk=a1c523876a337877
 https://in.indeed.com/viewjob?jk=a1f0d1782061420d
 https://in.indeed.com/viewjob?jk=a1f499bafa309854
 https://in.indeed.com/viewjob?jk=a26e27219f116091
@@ -1794,6 +1797,7 @@ https://in.indeed.com/viewjob?jk=c7388c4745d3b75a
 https://in.indeed.com/viewjob?jk=c745757121728e99
 https://in.indeed.com/viewjob?jk=c7c27455866525cd
 https://in.indeed.com/viewjob?jk=c7c71ea6b9f27059
+https://in.indeed.com/viewjob?jk=c82b5dbbfa080ed9
 https://in.indeed.com/viewjob?jk=c83acedc79845ea8
 https://in.indeed.com/viewjob?jk=c847a34af15e2213
 https://in.indeed.com/viewjob?jk=c85fbfb330c5c86d
@@ -3230,6 +3234,7 @@ https://www.naukri.com/job-listings-hr-business-analyst-synmac-consultants-pvt-l
 https://www.naukri.com/job-listings-imft-product-analyst-transfer-pricing-johnson-johnson-hyderabad-bengaluru-5-to-10-years-031226031226
 https://www.naukri.com/job-listings-imft-technical-product-manager-johnson-johnson-hyderabad-bengaluru-10-to-20-years-031226030365
 https://www.naukri.com/job-listings-immediate-fte-hiring-product-manager-hyderabad-orcapod-consulting-services-hyderabad-12-to-18-years-141226009939
+https://www.naukri.com/job-listings-immediate-hiring-for-business-analyst-insurance-gurgaon-wfo-amosta-gurugram-3-to-5-years-311226011704
 https://www.naukri.com/job-listings-immediate-hiring-for-freelancing-supply-chain-business-analyst-sap-sunrise-biztech-systems-bengaluru-10-to-20-years-181226030559
 https://www.naukri.com/job-listings-immediate-opportunity-for-business-analyst-accion-labs-mumbai-pune-bengaluru-5-to-10-years-261126019893
 https://www.naukri.com/job-listings-india-business-analyst-inchcape-shipping-services-india-pvt-ltd-chennai-8-to-13-years-011226502267
@@ -3854,6 +3859,7 @@ https://www.naukri.com/job-listings-product-manager-tile-adhesives-omam-consulta
 https://www.naukri.com/job-listings-product-manager-titan-company-bengaluru-8-to-9-years-041226014869
 https://www.naukri.com/job-listings-product-manager-trade-forex-rbl-bank-mumbai-13-to-17-years-261126026640
 https://www.naukri.com/job-listings-product-manager-travel-ai-llm-ave-promagne-business-solutions-noida-gurugram-3-to-8-years-301226922169
+https://www.naukri.com/job-listings-product-manager-travel-ai-llm-ave-promagne-business-solutions-noida-new-delhi-gurugram-new-delhi-gurgaon-noida-3-to-8-years-311226911614
 https://www.naukri.com/job-listings-product-manager-travel-tech-quadlabs-technologies-gurugram-5-to-10-years-141026029324
 https://www.naukri.com/job-listings-product-manager-tvs-electronics-hyderabad-chennai-bengaluru-4-to-8-years-171126027766
 https://www.naukri.com/job-listings-product-manager-u-s-bancorp-india-private-limited-chennai-5-to-8-years-141226902366
@@ -4464,6 +4470,7 @@ https://www.naukri.com/job-listings-urgent-opening-for-business-analyst-loan-ori
 https://www.naukri.com/job-listings-urgent-opening-for-business-analyst-with-astrosoft-technologies-at-hyd-astrosoft-technologies-hyderabad-4-to-9-years-281126009930
 https://www.naukri.com/job-listings-urgent-opportunity-for-business-analyst-hexaware-technologies-mumbai-pune-chennai-3-to-8-years-301126034500
 https://www.naukri.com/job-listings-walk-in-drive-business-analyst-banking-sttm-data-12th-dec-hexaware-technologies-bengaluru-8-to-12-years-111226013981
+https://www.naukri.com/job-listings-wealth-bank-iso-giso-business-analyst-centre-for-recruitment-selection-hyderabad-pune-bengaluru-10-to-20-years-261226007370
 https://www.naukri.com/job-listings-web-product-owner-dforth-technologies-chennai-5-to-7-years-081226911275
 https://www.naukri.com/job-listings-webex-product-manager-insight-global-bengaluru-8-to-10-years-101226021620
 https://www.naukri.com/job-listings-wipro-business-analyst-naukri-e-hire-hyderabad-pune-bengaluru-7-to-12-years-221226014836
