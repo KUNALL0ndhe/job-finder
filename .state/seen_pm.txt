@@ -28,6 +28,7 @@ https://de.indeed.com/viewjob?jk=1142b0c0718a1747
 https://de.indeed.com/viewjob?jk=12bc23bf10849d8b
 https://de.indeed.com/viewjob?jk=134c7c63d53e07ae
 https://de.indeed.com/viewjob?jk=13a600410bc881fa
+https://de.indeed.com/viewjob?jk=13e906647d47437b
 https://de.indeed.com/viewjob?jk=1432d0778da80a6b
 https://de.indeed.com/viewjob?jk=14586885a80c0650
 https://de.indeed.com/viewjob?jk=14ad79be5930f1f1
@@ -1001,6 +1002,7 @@ https://in.indeed.com/viewjob?jk=446dec4c46851370
 https://in.indeed.com/viewjob?jk=44bc83d95e419c5c
 https://in.indeed.com/viewjob?jk=44df4e16afd92131
 https://in.indeed.com/viewjob?jk=44edb54b2d0e92dd
+https://in.indeed.com/viewjob?jk=45338870946c41ee
 https://in.indeed.com/viewjob?jk=453b30e577063fc5
 https://in.indeed.com/viewjob?jk=455133ccb6829a8e
 https://in.indeed.com/viewjob?jk=4579bb2c4e7c4a8b
@@ -1115,6 +1117,7 @@ https://in.indeed.com/viewjob?jk=585eda9e2cd9405a
 https://in.indeed.com/viewjob?jk=58bb6e686c3066f3
 https://in.indeed.com/viewjob?jk=5937045562900d29
 https://in.indeed.com/viewjob?jk=593f3ef7e3157f27
+https://in.indeed.com/viewjob?jk=59f702decaa2b61e
 https://in.indeed.com/viewjob?jk=5a362473cd0df93a
 https://in.indeed.com/viewjob?jk=5a4b5152032bc407
 https://in.indeed.com/viewjob?jk=5a5320d4098a1b6d
@@ -2048,6 +2051,7 @@ https://in.indeed.com/viewjob?jk=f731b248f3f7a9e7
 https://in.indeed.com/viewjob?jk=f73f5d806f610240
 https://in.indeed.com/viewjob?jk=f7bfb021751a60d6
 https://in.indeed.com/viewjob?jk=f7c3de9cdd06f601
+https://in.indeed.com/viewjob?jk=f83c65ba5d865fc6
 https://in.indeed.com/viewjob?jk=f8d009250174bc15
 https://in.indeed.com/viewjob?jk=f91ffd69985df56b
 https://in.indeed.com/viewjob?jk=f92c9e6b850a7a33
@@ -2609,6 +2613,7 @@ https://www.naukri.com/job-listings-business-analyst-coforge-bengaluru-4-to-7-ye
 https://www.naukri.com/job-listings-business-analyst-cognizant-hyderabad-chennai-bengaluru-10-to-20-years-101226020462
 https://www.naukri.com/job-listings-business-analyst-commercial-cards-payables-golden-opportunities-pvt-ltd-bengaluru-6-to-11-years-271126911095
 https://www.naukri.com/job-listings-business-analyst-commercial-corporate-lending-intellect-design-arena-mumbai-all-areas-6-to-11-years-310726021951
+https://www.naukri.com/job-listings-business-analyst-commercial-v-guard-mumbai-2-to-7-years-311226008026
 https://www.naukri.com/job-listings-business-analyst-concoct-human-resource-practitioners-hyderabad-3-to-5-years-240926033045
 https://www.naukri.com/job-listings-business-analyst-connexion-group-bengaluru-8-to-12-years-281126011029
 https://www.naukri.com/job-listings-business-analyst-contractual-role-crisil-mumbai-4-to-7-years-241226021707
@@ -3280,6 +3285,7 @@ https://www.naukri.com/job-listings-lead-business-analyst-energy-baud-resources-
 https://www.naukri.com/job-listings-lead-business-analyst-golden-opportunities-pvt-ltd-bengaluru-4-to-9-years-211226908639
 https://www.naukri.com/job-listings-lead-business-analyst-guidewire-epam-systems-chennai-gurugram-coimbatore-8-to-12-years-011226026444
 https://www.naukri.com/job-listings-lead-business-analyst-guidewire-epam-systems-chennai-gurugram-coimbatore-9-to-14-years-011226026444
+https://www.naukri.com/job-listings-lead-business-analyst-lending-domain-tech-mahindra-navi-mumbai-10-to-13-years-171126034836
 https://www.naukri.com/job-listings-lead-business-analyst-oil-gas-epam-systems-kochi-pune-coimbatore-10-to-13-years-061126025806
 https://www.naukri.com/job-listings-lead-business-analyst-oil-gas-epam-systems-kochi-pune-coimbatore-8-to-12-years-061126025806
 https://www.naukri.com/job-listings-lead-business-analyst-otc-derivatives-reconciliations-luxoft-india-llp-mumbai-10-to-15-years-031126918579
@@ -3852,6 +3858,7 @@ https://www.naukri.com/job-listings-product-manager-u-s-bancorp-india-private-li
 https://www.naukri.com/job-listings-product-manager-upi-cheq-digital-bengaluru-2-to-5-years-261126012515
 https://www.naukri.com/job-listings-product-manager-v-guard-kanpur-10-to-15-years-041226028423
 https://www.naukri.com/job-listings-product-manager-v-te-connectivity-india-private-limited-pune-10-to-15-years-111226926308
+https://www.naukri.com/job-listings-product-manager-valueone-retail-gurugram-6-to-10-years-311226010850
 https://www.naukri.com/job-listings-product-manager-ventures-hrd-centre-bengaluru-10-to-18-years-091226057932
 https://www.naukri.com/job-listings-product-manager-vivo-gurugram-4-to-9-years-041226029544
 https://www.naukri.com/job-listings-product-manager-vsons-distrbutors-nagpur-6-to-9-years-301226018561
