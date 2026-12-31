@@ -1403,6 +1403,7 @@ https://in.indeed.com/viewjob?jk=8bda233c6f0cf433
 https://in.indeed.com/viewjob?jk=8be247ebb6b95be5
 https://in.indeed.com/viewjob?jk=8bf174429b5f1345
 https://in.indeed.com/viewjob?jk=8c4ea8cf3888954e
+https://in.indeed.com/viewjob?jk=8c57a4b53ef14c03
 https://in.indeed.com/viewjob?jk=8c5fe5c840101970
 https://in.indeed.com/viewjob?jk=8c8693cd379722ef
 https://in.indeed.com/viewjob?jk=8ca62cf228bc67f3
@@ -1706,6 +1707,7 @@ https://in.indeed.com/viewjob?jk=bb14ca96cfdee5e8
 https://in.indeed.com/viewjob?jk=bb398291ff0144b7
 https://in.indeed.com/viewjob?jk=bb617bca0fd5d754
 https://in.indeed.com/viewjob?jk=bb79a15206f84037
+https://in.indeed.com/viewjob?jk=bbdf75969da6d41c
 https://in.indeed.com/viewjob?jk=bbef8fd4e90ac1fe
 https://in.indeed.com/viewjob?jk=bbf6e8a906754a4c
 https://in.indeed.com/viewjob?jk=bc605ee5afe46098
@@ -2056,6 +2058,7 @@ https://in.indeed.com/viewjob?jk=f8d009250174bc15
 https://in.indeed.com/viewjob?jk=f91ffd69985df56b
 https://in.indeed.com/viewjob?jk=f92c9e6b850a7a33
 https://in.indeed.com/viewjob?jk=f986b1fda46a4ae1
+https://in.indeed.com/viewjob?jk=f991d8995bbe3c83
 https://in.indeed.com/viewjob?jk=f9d01c05487ad367
 https://in.indeed.com/viewjob?jk=f9f3a327374de54a
 https://in.indeed.com/viewjob?jk=f9f8c0ad2a108aa1
@@ -2614,6 +2617,7 @@ https://www.naukri.com/job-listings-business-analyst-cognizant-hyderabad-chennai
 https://www.naukri.com/job-listings-business-analyst-commercial-cards-payables-golden-opportunities-pvt-ltd-bengaluru-6-to-11-years-271126911095
 https://www.naukri.com/job-listings-business-analyst-commercial-corporate-lending-intellect-design-arena-mumbai-all-areas-6-to-11-years-310726021951
 https://www.naukri.com/job-listings-business-analyst-commercial-v-guard-mumbai-2-to-7-years-311226008026
+https://www.naukri.com/job-listings-business-analyst-compliancequest-bengaluru-3-to-8-years-311226011511
 https://www.naukri.com/job-listings-business-analyst-concoct-human-resource-practitioners-hyderabad-3-to-5-years-240926033045
 https://www.naukri.com/job-listings-business-analyst-connexion-group-bengaluru-8-to-12-years-281126011029
 https://www.naukri.com/job-listings-business-analyst-contractual-role-crisil-mumbai-4-to-7-years-241226021707
@@ -2841,6 +2845,7 @@ https://www.naukri.com/job-listings-business-analyst-modern-ballistic-bengaluru-
 https://www.naukri.com/job-listings-business-analyst-money-honey-financial-services-mumbai-0-to-1-years-281226008263
 https://www.naukri.com/job-listings-business-analyst-moxieit-digital-bengaluru-3-to-7-years-301226925464
 https://www.naukri.com/job-listings-business-analyst-moxieit-digital-bengaluru-5-to-8-years-301226922160
+https://www.naukri.com/job-listings-business-analyst-moxieit-digital-navi-mumbai-3-to-7-years-301226925584
 https://www.naukri.com/job-listings-business-analyst-mumbai-drishti-consultants-mumbai-4-to-9-years-171226012431
 https://www.naukri.com/job-listings-business-analyst-mumbai-drishti-consultants-mumbai-5-to-10-years-181226010909
 https://www.naukri.com/job-listings-business-analyst-mumbai-immediate-retail-celebal-technologies-mumbai-navi-mumbai-mumbai-all-areas-7-to-12-years-081226056062
