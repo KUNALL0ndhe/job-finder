@@ -235,6 +235,7 @@ https://ie.indeed.com/viewjob?jk=4f6f418e272e0c73
 https://ie.indeed.com/viewjob?jk=50a11262ee1c61df
 https://ie.indeed.com/viewjob?jk=51a826ba53f673d4
 https://ie.indeed.com/viewjob?jk=523db3f96f33702b
+https://ie.indeed.com/viewjob?jk=5255c9de9365484e
 https://ie.indeed.com/viewjob?jk=527a78c1a2a53434
 https://ie.indeed.com/viewjob?jk=5343eeef2dcb47af
 https://ie.indeed.com/viewjob?jk=537dcbf18ea75c60
@@ -1140,6 +1141,7 @@ https://in.indeed.com/viewjob?jk=653020ea818931de
 https://in.indeed.com/viewjob?jk=653a2eb74817c0b6
 https://in.indeed.com/viewjob?jk=6557766fe0512c99
 https://in.indeed.com/viewjob?jk=659126536ced455b
+https://in.indeed.com/viewjob?jk=65a8fb187442ceba
 https://in.indeed.com/viewjob?jk=65c328f96c6667b4
 https://in.indeed.com/viewjob?jk=661c217cd30762ec
 https://in.indeed.com/viewjob?jk=66393921bd640734
@@ -1542,6 +1544,7 @@ https://in.indeed.com/viewjob?jk=9f294cc07d4060c9
 https://in.indeed.com/viewjob?jk=9fb364983ce185ea
 https://in.indeed.com/viewjob?jk=a04641c9c75a8921
 https://in.indeed.com/viewjob?jk=a06663a0d4f7464e
+https://in.indeed.com/viewjob?jk=a0795ddebd6fb83b
 https://in.indeed.com/viewjob?jk=a0a49d49229cd2cd
 https://in.indeed.com/viewjob?jk=a0b4cef035d778fa
 https://in.indeed.com/viewjob?jk=a117a27d2a461776
@@ -4151,6 +4154,7 @@ https://www.naukri.com/job-listings-quality-analyst-team-lead-webconnect-private
 https://www.naukri.com/job-listings-quality-analyst-tech-mahindra-mumbai-all-areas-2-to-7-years-151226036819
 https://www.naukri.com/job-listings-quality-analyst-telecaller-fernandez-foundation-hyderabad-3-to-5-years-281126009274
 https://www.naukri.com/job-listings-quality-analyst-teleperformance-global-business-private-limited-gurugram-0-to-5-years-281026925187
+https://www.naukri.com/job-listings-quality-analyst-teleperformance-global-business-private-limited-gurugram-0-to-5-years-311226924166
 https://www.naukri.com/job-listings-quality-analyst-teleperformance-global-business-private-limited-gurugram-1-to-2-years-091226946082
 https://www.naukri.com/job-listings-quality-analyst-teleperformance-global-business-private-limited-mumbai-thane-0-to-5-years-311226924137
 https://www.naukri.com/job-listings-quality-analyst-trukker-technologies-bengaluru-3-to-6-years-050726003517
