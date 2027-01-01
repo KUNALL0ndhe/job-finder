@@ -1240,6 +1240,7 @@ https://in.indeed.com/viewjob?jk=727cb060a141ec26
 https://in.indeed.com/viewjob?jk=72aa819004e86459
 https://in.indeed.com/viewjob?jk=72c7e6b9e975b253
 https://in.indeed.com/viewjob?jk=72f050093d992494
+https://in.indeed.com/viewjob?jk=731bae060a6284e9
 https://in.indeed.com/viewjob?jk=73258f096a98ae33
 https://in.indeed.com/viewjob?jk=7339ba3d5b2404ec
 https://in.indeed.com/viewjob?jk=734b988e9c9bf05a
@@ -2123,6 +2124,7 @@ https://in.indeed.com/viewjob?jk=f4b1bf0f7cec985b
 https://in.indeed.com/viewjob?jk=f4c212f31198e1ae
 https://in.indeed.com/viewjob?jk=f4d2379ce5427ac9
 https://in.indeed.com/viewjob?jk=f4d91b6d18688dc7
+https://in.indeed.com/viewjob?jk=f57480367b3b17b1
 https://in.indeed.com/viewjob?jk=f595f870d27b92aa
 https://in.indeed.com/viewjob?jk=f5b7d184f0f4d81a
 https://in.indeed.com/viewjob?jk=f5c26630c107dd9a
@@ -3628,6 +3630,7 @@ https://www.naukri.com/job-listings-hiring-for-kyb-analyst-salary-upto-6-5lpa-ri
 https://www.naukri.com/job-listings-hiring-for-kyb-analyst-salary-upto-6lpa-rivera-manpower-services-bengaluru-1-to-5-years-171226013678
 https://www.naukri.com/job-listings-hiring-for-media-research-analyst-cognizant-chennai-2-to-6-years-021226055462
 https://www.naukri.com/job-listings-hiring-for-non-voice-process-finance-analyst-vadodara-fresher-itdose-infosystems-vadodara-0-to-5-years-301226027228
+https://www.naukri.com/job-listings-hiring-for-performance-analyst-lead-solar-o-m-in-renewable-industry-sael-industries-limited-new-delhi-10-to-20-years-010127006407
 https://www.naukri.com/job-listings-hiring-for-reconciliation-analyst-hexaware-technologies-mumbai-suburban-navi-mumbai-1-to-3-years-231226029243
 https://www.naukri.com/job-listings-hiring-for-reconciliation-analyst-hexaware-technologies-mumbai-suburban-navi-mumbai-mumbai-all-areas-1-to-3-years-231226024157
 https://www.naukri.com/job-listings-hiring-for-senior-associate-executive-mutual-funds-kfin-technologies-hyderabad-1-to-5-years-111226014001
@@ -3724,6 +3727,7 @@ https://www.naukri.com/job-listings-internal-control-senior-analyst-hitachi-ener
 https://www.naukri.com/job-listings-international-kyc-analyst-tp-chennai-1-to-3-years-170826016139
 https://www.naukri.com/job-listings-international-kyc-analyst-tp-chennai-1-to-4-years-080926028698
 https://www.naukri.com/job-listings-international-kyc-analyst-tp-chennai-1-to-5-years-170826015797
+https://www.naukri.com/job-listings-international-voice-quality-analyst-team-lead-max-11-lpa-apply-outpace-consulting-services-kolkata-gurugram-mumbai-all-areas-2-to-7-years-071026019310
 https://www.naukri.com/job-listings-international-voice-senior-analyst-nlb-services-noida-0-to-5-years-080926015935
 https://www.naukri.com/job-listings-international-voice-sr-analyst-nlb-services-noida-1-to-6-years-231126007800
 https://www.naukri.com/job-listings-inventory-analyst-inventory-manager-cavinkare-chennai-2-to-4-years-211226010958

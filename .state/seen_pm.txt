@@ -1336,6 +1336,7 @@ https://in.indeed.com/viewjob?jk=7f25ee063fa54b97
 https://in.indeed.com/viewjob?jk=7f4b160bd84f29bc
 https://in.indeed.com/viewjob?jk=7f4c0a7834f81f2f
 https://in.indeed.com/viewjob?jk=7f7dca7643a468ab
+https://in.indeed.com/viewjob?jk=7fc3341a773f15da
 https://in.indeed.com/viewjob?jk=8036f998cd1fc97b
 https://in.indeed.com/viewjob?jk=8043bb08820df8a6
 https://in.indeed.com/viewjob?jk=80509333ca80af0c
@@ -1902,6 +1903,7 @@ https://in.indeed.com/viewjob?jk=d7c57d865eb44c1f
 https://in.indeed.com/viewjob?jk=d7f4189dd9c3eb6d
 https://in.indeed.com/viewjob?jk=d83f8a11dd47934b
 https://in.indeed.com/viewjob?jk=d85a2746735eaf2c
+https://in.indeed.com/viewjob?jk=d88044961238273b
 https://in.indeed.com/viewjob?jk=d8a0a39a0a61de7a
 https://in.indeed.com/viewjob?jk=d8adb0930358110d
 https://in.indeed.com/viewjob?jk=d8df24cfa15bfc8d
@@ -3123,6 +3125,7 @@ https://www.naukri.com/job-listings-business-analyst-with-stock-markets-securiti
 https://www.naukri.com/job-listings-business-analyst-with-swift-luxoft-india-llp-pune-3-to-8-years-031126918582
 https://www.naukri.com/job-listings-business-analyst-with-trade-finance-virtusa-bengaluru-5-to-12-years-291226009240
 https://www.naukri.com/job-listings-business-analyst-workfall-india-bengaluru-2-to-4-years-111226037852
+https://www.naukri.com/job-listings-business-analyst-yes-bank-mumbai-navi-mumbai-3-to-8-years-010127006451
 https://www.naukri.com/job-listings-business-analyst-yes-bank-navi-mumbai-mumbai-all-areas-7-to-12-years-010127006142
 https://www.naukri.com/job-listings-business-analyst-yesssworks-mumbai-3-to-5-years-211226014827
 https://www.naukri.com/job-listings-business-analyst-yutrix-labs-pune-3-to-5-years-101226023723
@@ -4501,6 +4504,7 @@ https://www.naukri.com/job-listings-technical-product-manager-ahu-gurugram-harya
 https://www.naukri.com/job-listings-technical-product-manager-ai-or-generative-ai-anlage-infotech-hyderabad-4-to-8-years-091226002604
 https://www.naukri.com/job-listings-technical-product-manager-ai-platforms-director-natwest-digital-services-india-pvt-ltd-chennai-gurugram-bengaluru-9-to-13-years-231126917737
 https://www.naukri.com/job-listings-technical-product-manager-data-ai-evnek-bengaluru-12-to-20-years-141226922637
+https://www.naukri.com/job-listings-technical-product-manager-dess-technologies-mumbai-all-areas-6-to-11-years-010127005617
 https://www.naukri.com/job-listings-technical-product-manager-dess-technologies-mumbai-all-areas-7-to-12-years-010127005617
 https://www.naukri.com/job-listings-technical-product-manager-early-joiners-only-bold-technology-systems-noida-6-to-10-years-170926021325
 https://www.naukri.com/job-listings-technical-product-manager-embark-services-private-limited-chennai-8-to-12-years-301126007333
