@@ -618,6 +618,7 @@ https://in.indeed.com/viewjob?jk=004be7bd8344b16d
 https://in.indeed.com/viewjob?jk=00504f4f4f6b8081
 https://in.indeed.com/viewjob?jk=010b699d5ef464ba
 https://in.indeed.com/viewjob?jk=0131e90807f96215
+https://in.indeed.com/viewjob?jk=013ddbef07cdbedf
 https://in.indeed.com/viewjob?jk=014500880ac3378d
 https://in.indeed.com/viewjob?jk=014ba7c244e8c581
 https://in.indeed.com/viewjob?jk=0189efd5e9ca808e
@@ -1162,6 +1163,7 @@ https://in.indeed.com/viewjob?jk=5fd613eecae4cb41
 https://in.indeed.com/viewjob?jk=5fe69eb6b2fda917
 https://in.indeed.com/viewjob?jk=5ff54d99138c1576
 https://in.indeed.com/viewjob?jk=60150c40310644c3
+https://in.indeed.com/viewjob?jk=60156e9d2fb80cb8
 https://in.indeed.com/viewjob?jk=601c4a47827c1c39
 https://in.indeed.com/viewjob?jk=605aa519889c9018
 https://in.indeed.com/viewjob?jk=606112de7ab5b805
@@ -1254,6 +1256,7 @@ https://in.indeed.com/viewjob?jk=71df0560854b8910
 https://in.indeed.com/viewjob?jk=720e68af192b551e
 https://in.indeed.com/viewjob?jk=722bb718c3bb7a6f
 https://in.indeed.com/viewjob?jk=72773fab44ef4343
+https://in.indeed.com/viewjob?jk=729ba8da3a5619cb
 https://in.indeed.com/viewjob?jk=72cc28c8c1df2060
 https://in.indeed.com/viewjob?jk=72fd523a60dc0f4b
 https://in.indeed.com/viewjob?jk=73258f096a98ae33
@@ -3120,6 +3123,7 @@ https://www.naukri.com/job-listings-business-analyst-with-stock-markets-securiti
 https://www.naukri.com/job-listings-business-analyst-with-swift-luxoft-india-llp-pune-3-to-8-years-031126918582
 https://www.naukri.com/job-listings-business-analyst-with-trade-finance-virtusa-bengaluru-5-to-12-years-291226009240
 https://www.naukri.com/job-listings-business-analyst-workfall-india-bengaluru-2-to-4-years-111226037852
+https://www.naukri.com/job-listings-business-analyst-yes-bank-navi-mumbai-mumbai-all-areas-7-to-12-years-010127006142
 https://www.naukri.com/job-listings-business-analyst-yesssworks-mumbai-3-to-5-years-211226014827
 https://www.naukri.com/job-listings-business-analyst-yutrix-labs-pune-3-to-5-years-101226023723
 https://www.naukri.com/job-listings-business-analyst-zartek-technologies-kochi-1-to-2-years-291226009904
@@ -4497,6 +4501,7 @@ https://www.naukri.com/job-listings-technical-product-manager-ahu-gurugram-harya
 https://www.naukri.com/job-listings-technical-product-manager-ai-or-generative-ai-anlage-infotech-hyderabad-4-to-8-years-091226002604
 https://www.naukri.com/job-listings-technical-product-manager-ai-platforms-director-natwest-digital-services-india-pvt-ltd-chennai-gurugram-bengaluru-9-to-13-years-231126917737
 https://www.naukri.com/job-listings-technical-product-manager-data-ai-evnek-bengaluru-12-to-20-years-141226922637
+https://www.naukri.com/job-listings-technical-product-manager-dess-technologies-mumbai-all-areas-7-to-12-years-010127005617
 https://www.naukri.com/job-listings-technical-product-manager-early-joiners-only-bold-technology-systems-noida-6-to-10-years-170926021325
 https://www.naukri.com/job-listings-technical-product-manager-embark-services-private-limited-chennai-8-to-12-years-301126007333
 https://www.naukri.com/job-listings-technical-product-manager-expleo-chennai-12-to-20-years-251126032507

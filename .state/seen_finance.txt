@@ -1395,6 +1395,7 @@ https://in.indeed.com/viewjob?jk=8a8a3908bb3c5250
 https://in.indeed.com/viewjob?jk=8abb8cfdd4778858
 https://in.indeed.com/viewjob?jk=8abfc6d960859ec1
 https://in.indeed.com/viewjob?jk=8acb5774f21a5d51
+https://in.indeed.com/viewjob?jk=8adbcd087309cde9
 https://in.indeed.com/viewjob?jk=8b0c2d9fe2109e2d
 https://in.indeed.com/viewjob?jk=8b229d422da19096
 https://in.indeed.com/viewjob?jk=8b455212dc08461f
@@ -1927,6 +1928,7 @@ https://in.indeed.com/viewjob?jk=d6359a0ce6f6cb17
 https://in.indeed.com/viewjob?jk=d65a63154b215359
 https://in.indeed.com/viewjob?jk=d683c32263758395
 https://in.indeed.com/viewjob?jk=d74093a7262b793e
+https://in.indeed.com/viewjob?jk=d748e97159fc82bd
 https://in.indeed.com/viewjob?jk=d755fafd002b487f
 https://in.indeed.com/viewjob?jk=d76903bd9d29443c
 https://in.indeed.com/viewjob?jk=d77e3dee0d142664
@@ -4930,6 +4932,7 @@ https://www.naukri.com/job-listings-sr-analyst-reg-reporting-invesco-hyderabad-p
 https://www.naukri.com/job-listings-sr-analyst-regulatory-compliance-sumitomo-mitsui-banking-corporation-smbc-mumbai-5-to-9-years-151026023088
 https://www.naukri.com/job-listings-sr-analyst-research-real-estate-jones-lang-lasalle-property-consultants-india-pv-t-ltd-hyderabad-2-to-4-years-071226923136
 https://www.naukri.com/job-listings-sr-analyst-sales-support-tata-communications-ltd-pune-4-to-6-years-281026913358
+https://www.naukri.com/job-listings-sr-analyst-sme-team-lead-us-tax-bangalore-max-11-lpa-apply-outpace-consulting-services-bengaluru-2-to-7-years-161226031734
 https://www.naukri.com/job-listings-sr-analyst-sr-sme-tl-am-rtr-ggn-imaginators-try-going-beyond-gurugram-delhi-ncr-5-to-10-years-240226022862
 https://www.naukri.com/job-listings-sr-analyst-supply-chain-analytics-infosun-technology-mumbai-chennai-3-to-5-years-091226029733
 https://www.naukri.com/job-listings-sr-analyst-tax-compliance-backfiling-avalara-technologies-pvt-ltd-pune-3-to-4-years-111226926254
