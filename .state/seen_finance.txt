@@ -1803,6 +1803,7 @@ https://in.indeed.com/viewjob?jk=c1a39478590b7ff3
 https://in.indeed.com/viewjob?jk=c1dfebcffaa8d1a9
 https://in.indeed.com/viewjob?jk=c1ed7eb531c8e9d7
 https://in.indeed.com/viewjob?jk=c1fa6cc71438b41a
+https://in.indeed.com/viewjob?jk=c207a6a74a3d1c57
 https://in.indeed.com/viewjob?jk=c20af630076d809f
 https://in.indeed.com/viewjob?jk=c275aa68e9945171
 https://in.indeed.com/viewjob?jk=c2b1615c2fac83c0
@@ -3093,6 +3094,7 @@ https://www.naukri.com/job-listings-digitial-product-management-sr-analyst-pepsi
 https://www.naukri.com/job-listings-director-fund-raising-investor-relations-promilo-pune-6-to-11-years-081226908132
 https://www.naukri.com/job-listings-dlp-analyst-ericsson-india-global-services-pvt-ltd-kolkata-3-to-8-years-221226501037
 https://www.naukri.com/job-listings-dlp-analyst-ericsson-india-global-services-pvt-ltd-noida-kolkata-3-to-8-years-181226500336
+https://www.naukri.com/job-listings-dm-business-analyst-ppc-waaree-energies-valsad-navsari-surat-8-to-13-years-010127007185
 https://www.naukri.com/job-listings-dp-operations-and-settlement-021-trade-diamond-hands-private-limited-mumbai-1-to-6-years-301226021873
 https://www.naukri.com/job-listings-dp-operations-trade-settlement-shriram-financial-services-mumbai-all-areas-2-to-7-years-051126024711
 https://www.naukri.com/job-listings-dvp-vp-structured-funding-premier-consultants-delhi-ncr-mumbai-all-areas-8-to-13-years-161226033104
