@@ -39,6 +39,7 @@ https://de.indeed.com/viewjob?jk=15c0e792f49a0bd9
 https://de.indeed.com/viewjob?jk=164148ce830e5674
 https://de.indeed.com/viewjob?jk=164f6c8843f7010e
 https://de.indeed.com/viewjob?jk=17ddbc6b449f0775
+https://de.indeed.com/viewjob?jk=183721f65356b88d
 https://de.indeed.com/viewjob?jk=1859733148bb2456
 https://de.indeed.com/viewjob?jk=191af424bf8fb916
 https://de.indeed.com/viewjob?jk=1942a77aaf707b04
@@ -3024,6 +3025,7 @@ https://www.naukri.com/job-listings-business-analyst-sapiens-billing-lib-cap-inf
 https://www.naukri.com/job-listings-business-analyst-saransh-software-solutions-hyderabad-bengaluru-delhi-ncr-6-to-10-years-211226002314
 https://www.naukri.com/job-listings-business-analyst-saransh-software-solutions-hyderabad-chennai-bengaluru-12-to-18-years-311226021313
 https://www.naukri.com/job-listings-business-analyst-sarda-energy-minerals-visakhapatnam-2-to-5-years-311226020379
+https://www.naukri.com/job-listings-business-analyst-sbi-payments-mumbai-2-to-6-years-020127003517
 https://www.naukri.com/job-listings-business-analyst-scrum-master-altimetrik-chennai-2-to-3-years-141226004823
 https://www.naukri.com/job-listings-business-analyst-scrum-master-medline-industries-india-private-limited-pune-4-to-8-years-121226011384
 https://www.naukri.com/job-listings-business-analyst-search-advisers-services-guj-mumbai-3-to-6-years-271126021886
@@ -3573,6 +3575,8 @@ https://www.naukri.com/job-listings-product-management-senior-analyst-accenture-
 https://www.naukri.com/job-listings-product-management-senior-staff-data-platform-equinix-india-professional-services-private-limited-bengaluru-8-to-13-years-261126913563
 https://www.naukri.com/job-listings-product-management-specialist-core-infra-services-development-tata-communications-ltd-bengaluru-5-to-10-years-261126912678
 https://www.naukri.com/job-listings-product-management-specialist-s-p-capital-iq-india-pvt-ltd-gurugram-5-to-10-years-101226932968
+https://www.naukri.com/job-listings-product-management-team-avsan-pharmaceuticals-new-delhi-2-to-5-years-020127003953
+https://www.naukri.com/job-listings-product-management-team-pmt-huminivex-hires-llp-ahmedabad-2-to-5-years-020127003444
 https://www.naukri.com/job-listings-product-management-team-rayax-drug-india-pvt-ltd-gurugram-2-to-5-years-301126007639
 https://www.naukri.com/job-listings-product-management-wealth-management-epam-systems-hyderabad-10-to-13-years-040926000176
 https://www.naukri.com/job-listings-product-manager-2-optum-hyderabad-9-to-14-years-041126022556
