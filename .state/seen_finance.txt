@@ -392,6 +392,7 @@ https://in.indeed.com/viewjob?jk=01e1e752372bb2f0
 https://in.indeed.com/viewjob?jk=0215ece7ce00fb3e
 https://in.indeed.com/viewjob?jk=022bcbed911be593
 https://in.indeed.com/viewjob?jk=025615f5f8a3390d
+https://in.indeed.com/viewjob?jk=02b4bc51a52a9fbc
 https://in.indeed.com/viewjob?jk=02cef1226e4cb063
 https://in.indeed.com/viewjob?jk=02d15b95cd8c5746
 https://in.indeed.com/viewjob?jk=02d742fccdff15de
@@ -510,6 +511,7 @@ https://in.indeed.com/viewjob?jk=10b182cda1a43c91
 https://in.indeed.com/viewjob?jk=10c9d45bf71c710a
 https://in.indeed.com/viewjob?jk=10e55d59e9c29e04
 https://in.indeed.com/viewjob?jk=10e622f89743d77b
+https://in.indeed.com/viewjob?jk=111683a5af8d0d77
 https://in.indeed.com/viewjob?jk=1132a14da07e3d3f
 https://in.indeed.com/viewjob?jk=11345b30ac66f559
 https://in.indeed.com/viewjob?jk=116841f27657eaa8
@@ -1791,6 +1793,7 @@ https://in.indeed.com/viewjob?jk=be66088c2b2602d6
 https://in.indeed.com/viewjob?jk=be82d72a09641fa4
 https://in.indeed.com/viewjob?jk=be99f32338593437
 https://in.indeed.com/viewjob?jk=beb1be5d06763d37
+https://in.indeed.com/viewjob?jk=bec57a89d36625d3
 https://in.indeed.com/viewjob?jk=beee3ac0dbf86021
 https://in.indeed.com/viewjob?jk=bf07948ade9565fe
 https://in.indeed.com/viewjob?jk=bf2317791a135251
@@ -2130,6 +2133,7 @@ https://in.indeed.com/viewjob?jk=f4390111fee14fff
 https://in.indeed.com/viewjob?jk=f43b512b8d0d6f70
 https://in.indeed.com/viewjob?jk=f446546ed07c9f6b
 https://in.indeed.com/viewjob?jk=f45196040af8b06a
+https://in.indeed.com/viewjob?jk=f466f7096de04890
 https://in.indeed.com/viewjob?jk=f49ac0a8d569b4e0
 https://in.indeed.com/viewjob?jk=f4b1bf0f7cec985b
 https://in.indeed.com/viewjob?jk=f4c212f31198e1ae
@@ -2570,6 +2574,7 @@ https://www.naukri.com/job-listings-application-development-senior-analyst-cigna
 https://www.naukri.com/job-listings-application-production-support-analyst-kiya-ai-bangalore-rural-bengaluru-2-to-5-years-181126026304
 https://www.naukri.com/job-listings-apprentice-fresher-financial-analyst-novateur-electrical-digital-systems-thane-0-to-0-years-081026029095
 https://www.naukri.com/job-listings-ar-analyst-rsb-systems-gurugram-3-to-6-years-211226023977
+https://www.naukri.com/job-listings-ar-analyst-senior-ar-analyst-fiducive-tech-gurugram-2-to-7-years-031126024877
 https://www.naukri.com/job-listings-ar-cash-application-analyst-enovis-hyderabad-1-to-3-years-021226020793
 https://www.naukri.com/job-listings-ar-sr-analyst-deluxe-media-bengaluru-3-to-8-years-080926029240
 https://www.naukri.com/job-listings-arm-credit-analyst-corporate-coverage-amogh-software-solutions-ahmedabad-mumbai-all-areas-0-to-7-years-291226020260
@@ -2739,6 +2744,7 @@ https://www.naukri.com/job-listings-business-analyst-recruise-india-consulting-b
 https://www.naukri.com/job-listings-business-analyst-securities-leading-payments-wissen-technology-pvt-ltd-bangalore-rural-8-to-12-years-271126041288
 https://www.naukri.com/job-listings-business-analyst-sme-bangalore-orcapod-consulting-services-bengaluru-4-to-7-years-051226015894
 https://www.naukri.com/job-listings-business-analyst-srs-infoway-mumbai-6-to-8-years-311226923247
+https://www.naukri.com/job-listings-business-analyst-srs-infoway-pune-6-to-8-years-311226922550
 https://www.naukri.com/job-listings-business-analyst-supply-chain-management-45k-ctc-us-shift-trigent-software-hyderabad-2-to-4-years-231226028328
 https://www.naukri.com/job-listings-business-analyst-techno-functional-mumbai-andheri-east-hybrid-intelli-search-services-mumbai-all-areas-3-to-8-years-131126010253
 https://www.naukri.com/job-listings-business-analyst-teleperformance-global-business-private-limited-gurugram-0-to-5-years-281026925193
@@ -3414,6 +3420,7 @@ https://www.naukri.com/job-listings-financial-planning-analyst-gp-strategies-che
 https://www.naukri.com/job-listings-financial-planning-analyst-hr-hai-ahmedabad-surat-vadodara-3-to-6-years-091226058331
 https://www.naukri.com/job-listings-financial-planning-analyst-husk-power-systems-noida-4-to-9-years-101126006929
 https://www.naukri.com/job-listings-financial-planning-analyst-imaginators-try-going-beyond-gurugram-1-to-6-years-251226008016
+https://www.naukri.com/job-listings-financial-planning-analyst-imaginators-try-going-beyond-gurugram-3-to-8-years-020127005226
 https://www.naukri.com/job-listings-financial-planning-analyst-imaginators-try-going-beyond-gurugram-5-to-7-years-290926014412
 https://www.naukri.com/job-listings-financial-planning-analyst-imaginators-try-going-beyond-gurugram-delhi-ncr-5-to-8-years-041226030803
 https://www.naukri.com/job-listings-financial-planning-analyst-imaginators-try-going-beyond-new-delhi-gurugram-5-to-7-years-231226013954
@@ -5159,6 +5166,7 @@ https://www.naukri.com/job-listings-vp-fund-raising-investor-relations-aquilon-c
 https://www.naukri.com/job-listings-vp-of-technology-fund-accounting-client-investment-management-team-computers-mumbai-all-areas-18-to-28-years-151226012349
 https://www.naukri.com/job-listings-walk-drive-for-senior-administrator-admin-sr-analyst-general-ledger-rain-hyderabad-2-to-6-years-071226022782
 https://www.naukri.com/job-listings-walk-in-any-fresher-s-exp-global-mncs-for-accounts-exe-finance-analyst-wisdom-bridge-consultants-devanahalli-nelamangala-bangalore-rural-bengaluru-anekal-0-to-5-years-261226005793
+https://www.naukri.com/job-listings-walk-in-any-fresher-s-exp-global-mncs-for-accounts-exe-finance-analyst-wisdom-bridge-consultants-haveri-dharwad-hassan-hubballi-gadag-arsikere-davanagere-harihar-hole-narsipur-0-to-5-years-020127005201
 https://www.naukri.com/job-listings-walk-in-drive-for-credit-analyst-on-22nd-december-at-bangalore-infosys-bpm-bengaluru-2-to-4-years-181226027576
 https://www.naukri.com/job-listings-walk-in-drive-for-credit-analyst-on-24th-december-at-bangalore-infosys-bpm-bengaluru-2-to-4-years-221226025197
 https://www.naukri.com/job-listings-walk-in-drive-for-it-operations-analyst-for-hyderabad-location-osi-digital-hyderabad-5-to-10-years-041226018594

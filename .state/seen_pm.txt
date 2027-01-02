@@ -1136,6 +1136,7 @@ https://in.indeed.com/viewjob?jk=57e386b7f117cd17
 https://in.indeed.com/viewjob?jk=580f03c453d8a553
 https://in.indeed.com/viewjob?jk=581f0585bd7f28ee
 https://in.indeed.com/viewjob?jk=585eda9e2cd9405a
+https://in.indeed.com/viewjob?jk=58666913e7f74660
 https://in.indeed.com/viewjob?jk=58bb6e686c3066f3
 https://in.indeed.com/viewjob?jk=5937045562900d29
 https://in.indeed.com/viewjob?jk=593f3ef7e3157f27
@@ -2712,6 +2713,7 @@ https://www.naukri.com/job-listings-business-analyst-databricks-analytics-ai-use
 https://www.naukri.com/job-listings-business-analyst-deloitte-shared-services-india-hyderabad-gurugram-delhi-ncr-6-to-11-years-071226034797
 https://www.naukri.com/job-listings-business-analyst-deloitte-shared-services-india-mumbai-all-areas-2-to-7-years-091226022815
 https://www.naukri.com/job-listings-business-analyst-deloitte-us-india-offices-hyderabad-bengaluru-6-to-10-years-031126014296
+https://www.naukri.com/job-listings-business-analyst-development-zlendo-technologies-mumbai-8-to-12-years-280826008988
 https://www.naukri.com/job-listings-business-analyst-digital-project-bka-infotech-mumbai-6-to-10-years-101226039414
 https://www.naukri.com/job-listings-business-analyst-digitalt3-chennai-6-to-11-years-171226023658
 https://www.naukri.com/job-listings-business-analyst-digtinctive-noida-pune-1-to-3-years-231226014048
@@ -3241,6 +3243,7 @@ https://www.naukri.com/job-listings-financial-analyst-business-analyst-banking-o
 https://www.naukri.com/job-listings-financial-business-analyst-mba-from-premier-institute-faridabad-icon-consultants-faridabad-6-to-11-years-301226022053
 https://www.naukri.com/job-listings-fintech-business-analyst-thoughts2binary-gurugram-1-to-3-years-030926012469
 https://www.naukri.com/job-listings-forward-deployed-product-manager-leadsquared-bengaluru-4-to-7-years-041226028765
+https://www.naukri.com/job-listings-founder-office-business-analyst-simlight-technologies-chennai-bengaluru-thiruvananthapuram-0-to-5-years-020127004948
 https://www.naukri.com/job-listings-franchise-business-analyst-franchisebazar-bengaluru-2-to-4-years-161226919264
 https://www.naukri.com/job-listings-fraud-tech-business-analyst-ba-capgemini-pune-chennai-bengaluru-6-to-11-years-041126010069
 https://www.naukri.com/job-listings-front-office-project-manager-business-analyst-head-hunters-mumbai-all-areas-13-to-19-years-111226012798
